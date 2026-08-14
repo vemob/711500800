@@ -1,32 +1,650 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>711500800</title>
-<style>
-body{
-font-family:Arial,sans-serif;
-background:#f5f5f5;
-text-align:center;
-padding-top:100px;
-}
-h1{font-size:42px;}
-p{font-size:28px;}
-a{
-display:inline-block;
-margin-top:20px;
-padding:15px 30px;
-background:#25D366;
-color:white;
-text-decoration:none;
-border-radius:8px;
-font-size:22px;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CargaTaxi | ¡Tu nueva forma de mudarte!</title>
+    <meta name="description" content="CargaTaxi - Transporte de personas, mercancías, muebles y mudanzas en España. ¡Tu nueva forma de mudarte!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚚</text></svg>">
 </head>
 <body>
-<h1>Transporte de mercancías</h1>
-<p>📞 +34 711 500 800</p>
-<a href="tel:+34711500800">Llamar</a>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo" aria-label="CargaTaxi - Inicio">
+                <span class="logo-icon"><i class="fas fa-truck-fast"></i></span>
+                <span class="logo-text">Carga<span class="logo-accent">Taxi</span></span>
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#como-funciona" class="nav-link">Cómo funciona</a></li>
+                    <li><a href="#zonas" class="nav-link">Zonas</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <a href="#contacto" class="btn btn-primary nav-cta">Solicitar presupuesto</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg-pattern"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge reveal">
+                    <i class="fas fa-bolt"></i> Transporte rápido y seguro
+                </span>
+                <h1 class="hero-title reveal">¡Tu nueva forma de <span class="text-accent">mudarte!</span></h1>
+                <p class="hero-subtitle reveal">
+                    Transportamos personas, muebles, mercancías y todo tipo de cargas con la máxima seguridad y puntualidad. Soluciones de transporte a medida para cada necesidad.
+                </p>
+                <div class="hero-actions reveal">
+                    <a href="#contacto" class="btn btn-primary btn-lg">
+                        <i class="fas fa-file-invoice"></i> Solicitar presupuesto
+                    </a>
+                    <a href="tel:+34711500800" class="btn btn-outline btn-lg">
+                        <i class="fas fa-phone"></i> Llamar ahora
+                    </a>
+                </div>
+                <div class="hero-stats reveal">
+                    <div class="hero-stat">
+                        <span class="stat-icon"><i class="fas fa-clock"></i></span>
+                        <div>
+                            <strong>Puntualidad</strong>
+                            <span>Garantizada</span>
+                        </div>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-icon"><i class="fas fa-shield-halved"></i></span>
+                        <div>
+                            <strong>Seguridad</strong>
+                            <span>Total</span>
+                        </div>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-icon"><i class="fas fa-handshake"></i></span>
+                        <div>
+                            <strong>Confianza</strong>
+                            <span>Profesional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="hero-image-wrapper">
+                    <img src="van.jpg" alt="Furgoneta CargaTaxi" class="hero-van" loading="eager">
+                    <div class="hero-image-overlay"></div>
+                    <div class="hero-float-card float-card-1">
+                        <i class="fas fa-truck-moving"></i>
+                        <div>
+                            <strong>Transporte</strong>
+                            <span>Rápido y seguro</span>
+                        </div>
+                    </div>
+                    <div class="hero-float-card float-card-2">
+                        <i class="fas fa-star"></i>
+                        <div>
+                            <strong>Servicio</strong>
+                            <span>Personalizado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator" aria-hidden="true">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- ===== TRUST / BENEFITS ===== -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item reveal">
+                    <div class="trust-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Puntualidad</h3>
+                    <p>Llegamos siempre a tiempo. Tu tiempo es valioso y lo respetamos.</p>
+                </div>
+                <div class="trust-item reveal">
+                    <div class="trust-icon">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3>Seguridad</h3>
+                    <p>Tus pertenencias y tu bienestar están protegidos en cada trayecto.</p>
+                </div>
+                <div class="trust-item reveal">
+                    <div class="trust-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Profesionalidad</h3>
+                    <p>Un servicio serio, responsable y con atención de calidad.</p>
+                </div>
+                <div class="trust-item reveal">
+                    <div class="trust-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Atención personalizada</h3>
+                    <p>Cada cliente es único. Adaptamos el servicio a tus necesidades.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Servicios</span>
+                <h2 class="section-title">Nuestros servicios</h2>
+                <p class="section-subtitle">Soluciones de transporte adaptadas a cada necesidad. Rápidas, seguras y profesionales.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-house-chimney"></i>
+                    </div>
+                    <h3>Mudanzas de hogar</h3>
+                    <p>Traslado completo de tu hogar con cuidado y eficiencia. Nos encargamos de todo.</p>
+                    <a href="#contacto" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Mudanzas de oficina</h3>
+                    <p>Traslado de tu oficina sin interrumpir tu negocio. Rápido y organizado.</p>
+                    <a href="#contacto" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3>Transporte de muebles</h3>
+                    <p>Muebles grandes o pequeños, los transportamos con el máximo cuidado.</p>
+                    <a href="#contacto" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-boxes-stacked"></i>
+                    </div>
+                    <h3>Transporte de mercancías</h3>
+                    <p>Todo tipo de mercancías y cargas, transportadas de forma segura.</p>
+                    <a href="#contacto" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-people-carry-box"></i>
+                    </div>
+                    <h3>Transporte de personas</h3>
+                    <p>Traslado de personas con comodidad y seguridad en cada trayecto.</p>
+                    <a href="#contacto" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-cart-shopping"></i>
+                    </div>
+                    <h3>Recogida en tiendas</h3>
+                    <p>Recogemos tus compras en IKEA, Leroy Merlin y otras tiendas.</p>
+                    <a href="#contacto" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card service-card-featured reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-sliders"></i>
+                    </div>
+                    <h3>Transporte personalizado</h3>
+                    <p>¿Necesitas algo especial? Creamos la solución perfecta para ti.</p>
+                    <a href="#contacto" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURED SECTION ===== -->
+    <section class="featured">
+        <div class="container featured-container">
+            <div class="featured-content reveal">
+                <span class="section-tag">Adaptabilidad</span>
+                <h2 class="section-title">Nos adaptamos a lo que necesitas</h2>
+                <p class="featured-text">
+                    En CargaTaxi entendemos que cada transporte es diferente. Por eso ofrecemos un servicio totalmente personalizado, adaptándonos a tus necesidades específicas para ofrecerte la mejor solución posible.
+                </p>
+                <ul class="featured-list">
+                    <li><i class="fas fa-check-circle"></i> Servicio personalizado</li>
+                    <li><i class="fas fa-check-circle"></i> Soluciones rápidas</li>
+                    <li><i class="fas fa-check-circle"></i> Transporte seguro</li>
+                    <li><i class="fas fa-check-circle"></i> Atención directa</li>
+                </ul>
+                <a href="#contacto" class="btn btn-primary">
+                    <i class="fas fa-comments"></i> Hablemos de tu transporte
+                </a>
+            </div>
+            <div class="featured-visual reveal">
+                <div class="featured-image-wrapper">
+                    <img src="person.jpg" alt="Personal de CargaTaxi" class="featured-image" loading="lazy">
+                    <div class="featured-badge">
+                        <i class="fas fa-thumbs-up"></i>
+                        <span>Servicio de confianza</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="how-it-works" id="como-funciona">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Proceso</span>
+                <h2 class="section-title">¿Cómo funciona?</h2>
+                <p class="section-subtitle">Tres pasos sencillos para resolver tu transporte.</p>
+            </div>
+            <div class="steps-container">
+                <div class="step reveal">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    <h3>Cuéntanos qué necesitas</h3>
+                    <p>Contacta con nosotros y explícanos qué necesitas transportar.</p>
+                </div>
+                <div class="step-connector reveal" aria-hidden="true">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="step reveal">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Te ofrecemos la mejor solución</h3>
+                    <p>Te proponemos la opción más adecuada para tu transporte.</p>
+                </div>
+                <div class="step-connector reveal" aria-hidden="true">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="step reveal">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3>Realizamos el transporte</h3>
+                    <p>Nos encargamos de todo con seguridad y puntualidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ZONAS ===== -->
+    <section class="zonas" id="zonas">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Zonas</span>
+                <h2 class="section-title">Zonas donde trabajamos</h2>
+                <p class="section-subtitle">Desde nuestra base en Santiago de la Ribera, ofrecemos servicios de transporte, mudanzas y mercancías en San Javier y en las principales localidades del Mar Menor y alrededores.</p>
+            </div>
+            <div class="zonas-grid">
+                <div class="zona-card zona-card-base reveal">
+                    <div class="zona-icon">
+                        <i class="fas fa-map-pin"></i>
+                    </div>
+                    <h3>Santiago de la Ribera</h3>
+                    <span class="zona-badge">Nuestra base</span>
+                </div>
+                <div class="zona-card reveal">
+                    <div class="zona-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>San Javier</h3>
+                </div>
+                <div class="zona-card reveal">
+                    <div class="zona-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>San Pedro del Pinatar</h3>
+                </div>
+                <div class="zona-card reveal">
+                    <div class="zona-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>Los Alcázares</h3>
+                </div>
+                <div class="zona-card reveal">
+                    <div class="zona-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>Pilar de la Horadada</h3>
+                </div>
+                <div class="zona-card reveal">
+                    <div class="zona-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>Torre-Pacheco</h3>
+                </div>
+                <div class="zona-card reveal">
+                    <div class="zona-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>La Manga del Mar Menor</h3>
+                </div>
+                <div class="zona-card reveal">
+                    <div class="zona-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>Cabo de Palos</h3>
+                </div>
+                <div class="zona-card reveal">
+                    <div class="zona-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>Cartagena</h3>
+                </div>
+                <div class="zona-card reveal">
+                    <div class="zona-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>Murcia</h3>
+                </div>
+            </div>
+            <div class="zonas-note reveal">
+                <i class="fas fa-circle-info"></i>
+                <p>¿Necesitas un servicio en otra localidad? Consúltanos y estudiaremos la disponibilidad y el desplazamiento según tus necesidades.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box reveal">
+                <div class="cta-content">
+                    <h2>¿Necesitas transportar algo?</h2>
+                    <p>Cuéntanos qué necesitas y encontraremos la mejor solución para ti.</p>
+                    <div class="cta-actions">
+                        <a href="#contacto" class="btn btn-white btn-lg">
+                            <i class="fas fa-file-invoice"></i> Solicitar presupuesto
+                        </a>
+                        <a href="tel:+34711500800" class="btn btn-outline-white btn-lg">
+                            <i class="fas fa-phone"></i> Llamar ahora
+                        </a>
+                    </div>
+                </div>
+                <div class="cta-phone">
+                    <a href="tel:+34711500800" class="cta-phone-link">
+                        <i class="fas fa-phone-volume"></i>
+                        <span>+34 711 500 800</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="nosotros">
+        <div class="container about-container">
+            <div class="about-visual reveal">
+                <div class="about-image-wrapper">
+                    <img src="van.jpg" alt="Furgoneta CargaTaxi" class="about-image" loading="lazy">
+                    <div class="about-image-badge">
+                        <i class="fas fa-truck-fast"></i>
+                        <span>CargaTaxi</span>
+                    </div>
+                </div>
+                <div class="about-image-secondary">
+                    <img src="images/referencia.jpg" alt="CargaTaxi en acción" class="about-image-2" loading="lazy">
+                </div>
+            </div>
+            <div class="about-content reveal">
+                <span class="section-tag">Nosotros</span>
+                <h2 class="section-title">Una forma más fácil de transportar</h2>
+                <p class="about-text">
+                    En CargaTaxi creemos que transportar no debería ser complicado. Ofrecemos un servicio cercano, profesional y adaptado a cada cliente, para que tu experiencia sea siempre sencilla y sin preocupaciones.
+                </p>
+                <div class="about-features">
+                    <div class="about-feature">
+                        <i class="fas fa-user-check"></i>
+                        <div>
+                            <h4>Atención personalizada</h4>
+                            <p>Te escuchamos y adaptamos el servicio a ti.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-shield-halved"></i>
+                        <div>
+                            <h4>Seguridad garantizada</h4>
+                            <p>Tus pertenencias viajan siempre protegidas.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-stopwatch"></i>
+                        <div>
+                            <h4>Puntualidad</h4>
+                            <p>Llegamos a tiempo, siempre.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-couch"></i>
+                        <div>
+                            <h4>Comodidad</h4>
+                            <p>Nos ocupamos de todo para que tú no te preocupes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Preguntas</span>
+                <h2 class="section-title">Preguntas frecuentes</h2>
+                <p class="section-subtitle">Resolvemos tus dudas sobre nuestros servicios.</p>
+            </div>
+            <div class="faq-container reveal">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Qué tipo de transportes realizáis?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Realizamos transporte de personas, mercancías, muebles, objetos durante mudanzas, compras de tiendas y otros transportes según las necesidades del cliente. Si necesitas algo especial, contáctanos y buscaremos la mejor solución.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Realizáis mudanzas?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, realizamos mudanzas de hogar y de oficina. Nos encargamos del transporte de tus muebles y pertenencias con la máxima seguridad y cuidado.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Transportáis muebles?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, transportamos todo tipo de muebles, desde pequeños hasta grandes piezas. Nos aseguramos de que lleguen en perfectas condiciones.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Podéis recoger compras en IKEA o Leroy Merlin?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, ofrecemos servicio de recogida de compras en IKEA, Leroy Merlin y otras tiendas. Solo tienes que contactarnos y coordinamos la recogida y entrega.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Realizáis transporte de personas?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, realizamos transporte de personas de forma cómoda y segura. Contáctanos para más información sobre este servicio.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Cómo puedo solicitar un presupuesto?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Puedes solicitar un presupuesto llamando al +34 711 500 800 o a través de WhatsApp. Cuéntanos qué necesitas y te ofreceremos la mejor solución.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Cómo puedo contactar con CargaTaxi?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Puedes contactar con nosotros llamando al +34 711 500 800, a través de WhatsApp o visitando nuestra web www.711500800.es. Estaremos encantados de ayudarte.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Contacto</span>
+                <h2 class="section-title">Contacta con CargaTaxi</h2>
+                <p class="section-subtitle">Estamos aquí para ayudarte. Elige la forma que prefieras.</p>
+            </div>
+            <div class="contact-grid reveal">
+                <div class="contact-card contact-card-phone">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Llámanos</h3>
+                    <a href="tel:+34711500800" class="contact-value">+34 711 500 800</a>
+                    <a href="tel:+34711500800" class="btn btn-primary btn-sm">
+                        <i class="fas fa-phone"></i> Llamar
+                    </a>
+                </div>
+                <div class="contact-card contact-card-whatsapp">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <a href="https://wa.me/34711500800" target="_blank" rel="noopener noreferrer" class="contact-value">Escríbenos</a>
+                    <a href="https://wa.me/34711500800" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                </div>
+                <div class="contact-card contact-card-web">
+                    <div class="contact-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Visita nuestra web</h3>
+                    <a href="https://www.711500800.es" target="_blank" rel="noopener noreferrer" class="contact-value">www.711500800.es</a>
+                    <a href="https://www.711500800.es" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                        <i class="fas fa-globe"></i> Visitar web
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#inicio" class="logo footer-logo">
+                        <span class="logo-icon"><i class="fas fa-truck-fast"></i></span>
+                        <span class="logo-text">Carga<span class="logo-accent">Taxi</span></span>
+                    </a>
+                    <p class="footer-tagline">¡Tu nueva forma de mudarte!</p>
+                    <p class="footer-desc">Transporte de personas, mercancías, muebles y mudanzas en España. Rápido, seguro y profesional.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#como-funciona">Cómo funciona</a></li>
+                        <li><a href="#zonas">Zonas</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Mudanzas de hogar</a></li>
+                        <li><a href="#servicios">Mudanzas de oficina</a></li>
+                        <li><a href="#servicios">Transporte de muebles</a></li>
+                        <li><a href="#servicios">Transporte de mercancías</a></li>
+                        <li><a href="#servicios">Transporte de personas</a></li>
+                        <li><a href="#servicios">Recogida en tiendas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <a href="tel:+34711500800">
+                                <i class="fas fa-phone"></i> +34 711 500 800
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.711500800.es" target="_blank" rel="noopener noreferrer">
+                                <i class="fas fa-globe"></i> www.711500800.es
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/34711500800" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CargaTaxi. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Política de privacidad</a>
+                    <a href="#">Aviso legal</a>
+                    <a href="#">Política de cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== WHATSAPP FLOAT ===== -->
+    <a href="https://wa.me/34711500800" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
 </body>
 </html>
