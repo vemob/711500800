@@ -274,3 +274,41 @@ footer a:hover {
     min-height: 46px;
   }
 }
+
+/* Keep the Netlify Free badge and the quick actions separately tappable. */
+@media (max-width: 599px) {
+  :root:has(#nl-badge-frame) {
+    --dock: calc(116px + env(safe-area-inset-bottom));
+  }
+  body:has(#nl-badge-frame) .quick {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 'quote chat' 'call call';
+    grid-template-rows: 46px 58px;
+  }
+  body:has(#nl-badge-frame) .quick a {
+    flex-direction: row;
+    gap: 7px;
+    font-size: clamp(0.78rem, 3.45vw, 0.94rem);
+    height: 100%;
+  }
+  body:has(#nl-badge-frame) .quick a:first-child {
+    grid-area: call;
+    margin-right: 202px;
+  }
+  body:has(#nl-badge-frame) .quick a.red {
+    grid-area: quote;
+  }
+  body:has(#nl-badge-frame) .quick a:last-child {
+    grid-area: chat;
+  }
+}
+@media (min-width: 600px) and (max-width: 899px) {
+  body:has(#nl-badge-frame) .quick {
+    padding-right: 216px;
+  }
+}
+@media (min-width: 900px) {
+  body:has(#nl-badge-frame) footer .bottom {
+    padding-right: 212px;
+  }
+}
