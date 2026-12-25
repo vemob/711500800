@@ -1,0 +1,108 @@
+---
+import {ArrowUpRight, MapPin, PackageCheck, MessagesSquare, Phone, Plus,ArrowRight} from '@lucide/astro';
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import DeferredPhoto from '../components/DeferredPhoto.astro';
+import Controls from '../components/Controls.astro';
+import Area from '../components/Area.astro';
+import Quote from '../components/Quote.astro';
+import WhatsApp from '../components/WhatsApp.astro';
+import {languages,translations,type Lang} from '../i18n';
+import {company,whatsapp,tel} from '../data/company';
+import {services} from '../data/services';
+import {faq} from '../data/faq';
+import {reviews} from '../data/reviews';
+import '../styles/home.css';
+
+export function getStaticPaths(){
+ return languages.map(lang=>({params:{lang:lang==='es'?undefined:lang},props:{lang}}));
+}
+const {lang}=Astro.props as {lang:Lang};
+const t=translations[lang];
+const icons=[MapPin, PackageCheck, MessagesSquare];
+---
+<Layout lang={lang}>
+ <Hero lang={lang}/>
+ <section id="servicios" class="section wrap" data-gallery>
+   <div class="sectionHead">
+    <div><span class="eyebrow">{t.services}</span><h2>{t.what}</h2></div>
+    <Controls lang={lang}/>
+   </div>
+   <div class="rail" data-track>
+    {services.map(({id,image})=>
+     <a class="service" data-service={id} href="#presupuesto">
+      <div class="frame"><DeferredPhoto name={image} lang={lang} sizes="(min-width: 1880px) 530px, (min-width: 960px) 30vw, (min-width: 600px) 45vw, 85vw"/></div>
+      <div class="serviceTitle"><h3>{t.offers[id][0]}</h3><span><ArrowUpRight/></span></div>
+      <p>{t.offers[id][1]}</p>
+      <span class="sr">{t.quote}</span>
+     </a>)}
+   </div>
+ </section>
+ <section class="section dark">
+  <div class="wrap split">
+   <div class="care frame" data-reveal><DeferredPhoto name="furniture-packing" lang={lang}/></div>
+   <div>
+    <span class="eyebrow">{t.why}</span><h2>{t.care}</h2>
+    {t.benefits.map(([name,body],i)=>{
+     const Icon=icons[i];
+     return <div class="benefit"><Icon size={26}/><div><h3>{name}</h3><p>{body}</p></div></div>
+    })}
+   </div>
+  </div>
+ </section>
+ <section id="proceso" class="wrap section">
+  <span class="eyebrow">{t.process}</span><h2>{t.stepsTitle}</h2>
+  <ol>{t.steps.map(([name,text],i)=><li data-reveal><span>0{i+1}</span><h3>{name}</h3><p>{text}</p></li>)}</ol>
+ </section>
+ <section class="wrap section split van" data-gallery>
+  <div>
+   <span class="eyebrow">{t.van}</span><h2>Mercedes Sprinter</h2><p>{t.vanText}</p>
+   {company.vehicleSpecs.map(spec=><p>{spec}</p>)}
+   <a class="textLink" href={whatsapp}><WhatsApp/>{t.chat}<ArrowUpRight size={19}/></a>
+  </div>
+  <div class="vehicle" data-reveal>
+   <div class="rail" data-track>
+    <div class="frame"><DeferredPhoto name="van-interior" lang={lang}/></div>
+    <div class="frame"><DeferredPhoto name="moving-chair" lang={lang}/></div>
+   </div>
+   <Controls lang={lang}/>
+  </div>
+ </section>
+ <Area lang={lang}/>
+ {reviews.profile && reviews.entries.length>0 &&
+ <section class="section wrap" data-gallery>
+   <div class="sectionHead"><h2>{t.reviews} · {reviews.rating} ★ ({reviews.count})</h2><Controls lang={lang}/></div>
+   <div class="rail" data-track>
+    {reviews.entries.map(r=><blockquote><a href={r.url}>{r.author} · {r.rating}/5</a><p lang={r.lang}>{r.text}</p></blockquote>)}
+   </div>
+   <a class="textLink" href={reviews.profile}>{t.all}<ArrowUpRight/></a>
+ </section>}
+ <Quote lang={lang}/>
+ <section id="faq" class="section wrap split">
+  <div><span class="eyebrow">FAQ</span><h2>{t.faq}</h2></div>
+  <div>
+   {faq[lang].map(([q,a])=><details><summary>{q}<Plus/></summary><div><p>{a}</p></div></details>)}
+  </div>
+ </section>
+ <section id="contacto" class="section dark">
+  <div class="wrap">
+   <h2>{t.contact}</h2>
+   <div><a class="btn red" href="#presupuesto">{t.quote}<ArrowRight size={19}/></a>
+   <a class="btn outline" href={whatsapp}><WhatsApp/>{t.chat}</a>
+   <a class="phone" href={tel}><Phone size={20}/>{company.number}</a></div>
+  </div>
+ </section>
+</Layout>
+<script>
+ import '../scripts/galleries';
+ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const first = document.querySelector('[data-reveal]')!;
+  const observer = new IntersectionObserver(([entry])=>{
+   if(entry.isIntersecting){
+    observer.disconnect();
+    import('../scripts/motion').then(module=>module.reveal());
+   }
+  },{rootMargin:'250px'});
+  observer.observe(first);
+ }
+</script>

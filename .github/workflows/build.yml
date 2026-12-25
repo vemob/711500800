@@ -1,0 +1,51 @@
+name: Build CargaTaxi
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.24.0
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cargataxi
+          path: dist/
+          retention-days: 7
+
+  deploy:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.CARGATAXI_NETLIFY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    environment: production
+    concurrency: netlify-production
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: cargataxi
+          path: dist
+      - run: zip -q -r ../site.zip .
+        working-directory: dist
+      - name: Deploy static archive to Netlify
+        env:
+          TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          SITE: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          test -n "$TOKEN" && test -n "$SITE" || exit 1
+          curl --fail-with-body --silent --show-error \
+            -H "Content-Type: application/zip" \
+            -H "Authorization: Bearer $TOKEN" \
+            --data-binary @site.zip \
+            "https://api.netlify.com/api/v1/sites/$SITE/deploys" > deploy.json
+          jq -er '.id' deploy.json

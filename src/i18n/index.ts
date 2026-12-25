@@ -1,0 +1,10 @@
+import { es } from './es';
+import { en } from './en';
+import { uk } from './uk';
+import { fr } from './fr';
+export const translations = { es, en, uk, fr };
+export type Lang = keyof typeof translations;
+export const languages = Object.keys(translations) as Lang[];
+export const names = { es: 'Español', en: 'English', uk: 'Українська', fr: 'Français' };
+export const home = (lang: Lang) => (lang === 'es' ? '/' : '/' + lang + '/');
+export const sections = ['servicios', 'proceso', 'zonas', 'faq', 'contacto'];

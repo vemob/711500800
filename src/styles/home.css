@@ -1,0 +1,292 @@
+.sectionHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+.sectionHead h2 {
+  margin-bottom: 0;
+}
+#servicios {
+  padding-top: clamp(44px, 4.35vw, 76px);
+}
+.rail {
+  display: flex;
+  gap: clamp(14px, 1.65vw, 28px);
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  position: relative;
+}
+.rail::-webkit-scrollbar {
+  display: none;
+}
+.rail > * {
+  flex: 0 0 87%;
+  min-width: 0;
+  scroll-snap-align: start;
+}
+.rail > :focus-visible {
+  outline-offset: -3px;
+}
+.service {
+  position: relative;
+  border-radius: var(--radius);
+}
+.frame {
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--radius);
+}
+.service .frame {
+  aspect-ratio: 1.42;
+}
+.service img {
+  object-position: center 43%;
+  transition: transform 0.5s;
+}
+.service[data-service='furniture'] img {
+  object-position: center 30%;
+}
+.service[data-service='appliances'] img {
+  object-position: center 28%;
+}
+.serviceTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 17px 0 8px;
+}
+.serviceTitle span {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: white;
+  color: var(--red);
+  transition:
+    color 0.25s,
+    background 0.25s;
+}
+.service p,
+li p,
+.benefit p {
+  margin: 0;
+  font-size: 1rem;
+}
+.care {
+  aspect-ratio: 1.3;
+  order: 1;
+}
+.benefit {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-top: 1px solid #ffffff30;
+}
+.benefit:last-child {
+  padding-bottom: 0;
+}
+.benefit svg {
+  color: #ff6672;
+}
+.benefit h3,
+li h3 {
+  margin-bottom: 8px;
+  font-size: 1.22rem;
+}
+ol {
+  list-style: none;
+  padding: 0;
+  margin-top: 36px;
+}
+li {
+  position: relative;
+  padding: 0 0 28px 66px;
+}
+li:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 22px;
+  top: 45px;
+  height: calc(100% - 45px);
+  width: 1px;
+  background: #bcc4cb;
+}
+li span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  color: var(--red);
+  border-radius: 50%;
+  border: 1px solid #c52d3c77;
+  font-weight: 800;
+}
+.van,
+#faq {
+  border-top: 1px solid var(--line);
+}
+.vehicle {
+  position: relative;
+}
+.vehicle .frame {
+  flex-basis: 100%;
+  aspect-ratio: 4/3;
+}
+.vehicle .controls {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+}
+#faq {
+  align-items: start;
+}
+#faq details {
+  border-bottom: 1px solid #c7cdd3;
+}
+#faq summary {
+  justify-content: space-between;
+  gap: 18px;
+  padding: 21px 0;
+  font-weight: 800;
+  font-size: 1.12rem;
+}
+#faq summary svg {
+  color: var(--red);
+  transition: transform 0.25s;
+}
+#faq [open] summary svg {
+  transform: rotate(45deg);
+}
+#faq [open] div {
+  animation: open 0.25s ease-out;
+}
+@supports (interpolate-size: allow-keywords) {
+  details {
+    interpolate-size: allow-keywords;
+  }
+  #faq details::details-content {
+    transition:
+      height 0.25s,
+      content-visibility 0.25s allow-discrete;
+    height: 0;
+    overflow: clip;
+  }
+  #faq details[open]::details-content {
+    height: auto;
+  }
+}
+#contacto {
+  background: linear-gradient(115deg, #303e4e, var(--ink) 72%);
+  text-align: center;
+}
+#contacto .wrap div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+#contacto .phone {
+  margin-inline: 8px;
+}
+blockquote {
+  background: white;
+  border-radius: var(--radius);
+  padding: 24px;
+}
+@media (hover: hover) {
+  .service:hover img {
+    transform: scale(1.04);
+  }
+  .service:hover .serviceTitle span {
+    background: var(--red);
+    color: white;
+  }
+}
+@media (max-width: 599px) {
+  .sectionHead {
+    align-items: start;
+    gap: 8px;
+    margin-bottom: 24px;
+    position: relative;
+  }
+  .sectionHead .controls {
+    position: absolute;
+    right: 0;
+    top: -14px;
+    gap: 5px;
+  }
+  .sectionHead .eyebrow {
+    margin-bottom: 24px;
+    letter-spacing: 0.085em;
+    font-size: 0.7rem;
+    gap: 8px;
+  }
+  .sectionHead .eyebrow:before {
+    width: 21px;
+  }
+  .sectionHead h2 {
+    font-size: clamp(1.8rem, 7.85vw, 2.35rem);
+  }
+  #servicios .rail {
+    margin-right: calc(-1 * var(--pad));
+    padding-right: var(--pad);
+  }
+  #contacto .btn {
+    width: 100%;
+  }
+}
+@media (min-width: 600px) {
+  .rail > * {
+    flex-basis: calc((100% - clamp(14px, 1.65vw, 28px)) / 2);
+  }
+}
+@media (min-width: 900px) {
+  .care {
+    order: 0;
+    aspect-ratio: auto;
+    height: 100%;
+    max-height: 580px;
+  }
+  .care deferred-photo {
+    position: absolute;
+    inset: 0;
+  }
+  .van {
+    grid-template-columns: 0.8fr minmax(0, 1.2fr);
+  }
+  ol {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 42px;
+  }
+  li {
+    padding: 0 24px 0 0;
+  }
+  li span {
+    position: static;
+    margin-bottom: 22px;
+  }
+  li:not(:last-child)::before {
+    top: 22px;
+    left: 45px;
+    width: calc(100% - 45px);
+    height: 1px;
+  }
+  #faq {
+    grid-template-columns: 0.75fr 1.25fr;
+  }
+  .rail > * {
+    flex-basis: calc((100% - 2 * clamp(14px, 1.65vw, 28px)) / 3);
+  }
+}

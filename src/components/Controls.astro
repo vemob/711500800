@@ -1,0 +1,10 @@
+---
+import {translations,type Lang} from '../i18n';
+import {ArrowLeft,ArrowRight} from '@lucide/astro';
+const {lang}=Astro.props as {lang:Lang};
+const t=translations[lang];
+---
+<div class="controls js">
+  <button type="button" aria-label={t.prev} data-dir="-1"><ArrowLeft/></button>
+  <button type="button" aria-label={t.next} data-dir="1"><ArrowRight/></button>
+</div>

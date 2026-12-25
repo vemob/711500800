@@ -1,0 +1,109 @@
+---
+import { ArrowRight, MapPin, Pause, Play, Route, ChevronRight } from '@lucide/astro';
+import { cities } from '../data/cities';
+import { translations, type Lang } from '../i18n';
+import '../styles/area.css';
+
+const {lang} = Astro.props as {lang:Lang};
+const t = translations[lang];
+const regions = ['murcia','alicante'] as const;
+const selected = cities.find(c=>c.name === 'Santiago de la Ribera')!;
+const shortLabels: Record<string,string> = {
+  'La Manga del Mar Menor':'La Manga',
+  'Guardamar del Segura':'Guardamar',
+
+};
+const routes = [
+  'M317 670 Q315 642 297 619 L269 557 234 472 Q232 459 201 424 L220 385 223 357',
+  'M223 357 L207 330 229 309 261 275 286 265 306 254 330 250 356 229 386 207 399 197 422 169 435 149 457 140 497 131 527 122 571 109 592 99 615 70 644 65',
+  'M223 357 L246 365 290 342 Q299 360 316 355 L340 396 334 422 348 449 379 464 410 501 436 519',
+  'M317 670 L330 667 373 625 395 615 392 574 412 540 410 511 431 500 453 479 465 432 485 421 516 370',
+];
+---
+<section id="zonas" class="dark section">
+ <div class="wrap">
+  <span class="eyebrow">{t.area}</span>
+  <h2>{t.areaTitle}</h2>
+  <div class="coverage">
+   <div class="region-map">
+    <div class="atlas">
+     <div class="cartography">
+      <img src="/murcia-alicante.webp" srcset="/murcia-alicante-small.webp 840w, /murcia-alicante.webp 1680w" sizes="(min-width: 960px) 53vw, (min-width: 600px) 90vw, 110vw" width="1680" height="1480" loading="lazy" decoding="async" alt=""/>
+      <svg viewBox="0 0 840 740" role="group" aria-label={t.map}>
+       <g aria-hidden="true" class="journeys">
+        {routes.map(d=><path class="road-edge" d={d}/>)}
+        {routes.map(d=><path class="route-motion" d={d}/>)}
+       </g>
+       <g aria-hidden="true" class="compass" transform="translate(130 73)">
+        <circle r="30" fill="#19212c" stroke="#7990a9"/>
+        <path d="M0 -21L-12 15 0 8Z" fill="#f45361"/>
+        <path d="M0 -21L12 15 0 8Z" fill="white"/>
+       </g>
+       {cities.map(({name,x,y,tx,ty})=>{
+        const anchor = tx>x?'start':'end';
+        const label = shortLabels[name] || name;
+        return (
+         <g class:list={['town-pin',{major:['Murcia','Cartagena','Alicante'].includes(name)}]}
+            data-city={name} role="button" tabindex="0" aria-pressed={name===selected.name} aria-label={name}>
+          <path d={'M'+x+' '+y+' L'+(tx+(tx>x?-6:6))+' '+ty} class="leader"/>
+          <circle class="target" cx={x} cy={y} r="10" fill="transparent"/>
+          <circle class="halo" cx={x} cy={y} r="18"/>
+          <circle class="dot" cx={x} cy={y} r="8"/>
+          <circle class="core" cx={x} cy={y} r="3" fill="white"/>
+          <text x={tx} y={ty} dominant-baseline="central" text-anchor={anchor}>{label}</text>
+         </g>
+        )
+       })}
+      </svg>
+     </div>
+     <div class="credits">
+      <a href="https://openfreemap.org/">OpenFreeMap</a> ·
+      <a href="https://openmaptiles.org/">OpenMapTiles</a> ·
+      <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+     </div>
+    </div>
+    <div class="map-key">
+     <span>{t.routes}</span>
+     <button class="js" type="button" data-motion aria-label={t.pause} data-pause={t.pause} data-play={t.resume}>
+      <Pause size={17}/><Play size={17}/>
+     </button>
+    </div>
+    <div class="pick">
+      <input id="city" type="hidden" value={selected.name}/>
+      <div aria-live="polite" aria-atomic="true">
+       <MapPin size={24}/><div><small>{t.from}</small><strong id="town">{selected.name}</strong></div>
+      </div>
+      <a class="btn red" id="use-city" href="#presupuesto">{t.quote}<ArrowRight size={19}/></a>
+    </div>
+   </div>
+   <div class="directory">
+    <p>{t.areaText}</p>
+    {regions.map(region=>(
+      <div class="province">
+       <h3>{t[region]}</h3>
+       <ul>
+        {cities.filter(city=>city.region===region).map(({name})=>
+         <li><button type="button" data-town={name} aria-pressed={name===selected.name}>
+          {name}<ChevronRight size={16}/>
+         </button></li>
+        )}
+       </ul>
+      </div>
+    ))}
+   </div>
+  </div>
+  <div class="national">
+    <div class="route-badge"><Route size={38} stroke-width={1.7}/></div>
+    <div>
+     <span class="eyebrow">{t.distance}</span>
+     <h3>{t.title}</h3>
+     <p>{t.spain}</p>
+    </div>
+    <a class="btn red" href="#presupuesto">{t.quote}<ArrowRight size={19}/></a>
+  </div>
+ </div>
+</section>
+<script>
+ import {initMap} from '../scripts/map';
+ initMap(document.querySelector<HTMLElement>('#zonas')!);
+</script>

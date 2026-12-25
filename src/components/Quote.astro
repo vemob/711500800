@@ -1,0 +1,50 @@
+---
+import {services} from '../data/services';
+import {cities} from '../data/cities';
+import {company, tel, whatsapp} from '../data/company';
+import {translations,type Lang,home} from '../i18n';
+import {Phone} from '@lucide/astro';
+import WhatsApp from './WhatsApp.astro';
+const {lang}=Astro.props as {lang:Lang};
+const t=translations[lang];
+---
+<section class="section" id="presupuesto">
+ <div class="wrap split">
+  <div>
+   <span class="eyebrow">{t.estimate}</span><h2>{t.quote}</h2><p>{t.formText}</p>
+   <a href={tel} class="phone"><Phone size={20}/>{company.number}</a>
+   <noscript><a class="btn red" href={whatsapp}>{t.chat}</a></noscript>
+  </div>
+  <form class="js" id="quote" data-invalid={t.invalid} data-greeting={t.greeting} data-wa={whatsapp} novalidate>
+    <label for="service">{t.service}</label>
+    <select id="service">{services.map(s=><option value={s.id}>{t.offers[s.id][0]}</option>)}{t.other.map(name=><option>{name}</option>)}</select>
+    <datalist id="cities">{cities.map(c=><option value={c.name}/>)}</datalist>
+    <div class="route">
+     {['from','to'].map((field,i)=><div>
+      <label for={field}>{i?t.to:t.from}</label>
+      <input id={field} required maxlength="140" placeholder={i?'Cartagena':'San Javier'} list="cities" aria-describedby={field+'-error'} />
+      <small role="alert" id={field+'-error'}></small>
+     </div>)}
+    </div>
+    <label for="details">{t.details} <span>({t.optional})</span></label>
+    <textarea id="details" maxlength="700" rows="3" placeholder={t.example}></textarea>
+    <button class="btn red" type="submit"><WhatsApp/>{t.send}</button>
+    <a class="policy" href={home(lang)+'privacy/'}>{t.privacy}</a>
+  </form>
+ </div>
+</section>
+<style>
+ form{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(16px,3vw,40px);box-shadow:0 12px 40px #19212c0a}
+ label{display:block;margin:0 0 8px}
+ label span{font-weight:500}
+ .route{margin:18px 0;display:grid;gap:16px}
+ small{color:#ae192c;font-weight:700}
+ [aria-invalid=true]{border:2px solid var(--red)}
+ .btn{width:100%;margin-top:16px}
+ .policy{display:block;text-align:center;margin-top:18px;font-size:.875rem;text-decoration:underline}
+ @media(min-width:560px){.route{grid-template-columns:1fr 1fr}}
+</style>
+<script>
+ import {initQuote} from '../scripts/whatsapp';
+ initQuote(document.querySelector<HTMLFormElement>('#quote')!);
+</script>

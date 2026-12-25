@@ -1,0 +1,114 @@
+{
+  "customer-delivery": {
+    "width": 1152,
+    "height": 864,
+    "widths": [
+      480,
+      800,
+      960
+    ]
+  },
+  "furniture-packing": {
+    "width": 1152,
+    "height": 864,
+    "widths": [
+      480,
+      800,
+      1152
+    ]
+  },
+  "furniture-transport": {
+    "width": 1152,
+    "height": 864,
+    "widths": [
+      480,
+      800,
+      960
+    ]
+  },
+  "hero-van": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      720,
+      800,
+      1200,
+      1672
+    ]
+  },
+  "loading-boxes": {
+    "width": 1152,
+    "height": 864,
+    "widths": [
+      480,
+      800,
+      960
+    ]
+  },
+  "loading-sofa": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      800,
+      1200,
+      1672
+    ]
+  },
+  "moving-chair": {
+    "width": 1152,
+    "height": 864,
+    "widths": [
+      480,
+      800,
+      1152
+    ]
+  },
+  "moving-fridge": {
+    "width": 1152,
+    "height": 864,
+    "widths": [
+      480,
+      800,
+      960
+    ]
+  },
+  "sofa-apartment": {
+    "width": 1152,
+    "height": 864,
+    "widths": [
+      480,
+      800,
+      960
+    ]
+  },
+  "van-interior": {
+    "width": 1152,
+    "height": 864,
+    "widths": [
+      480,
+      800,
+      1152
+    ]
+  },
+  "van-mountain": {
+    "width": 1344,
+    "height": 756,
+    "widths": [
+      480,
+      800,
+      1200,
+      1344
+    ]
+  },
+  "warehouse-loading": {
+    "width": 1152,
+    "height": 864,
+    "widths": [
+      480,
+      800,
+      960
+    ]
+  }
+}

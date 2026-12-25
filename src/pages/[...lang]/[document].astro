@@ -1,0 +1,30 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import {languages,translations,home,type Lang} from '../../i18n';
+import {company,tel} from '../../data/company';
+import {notices} from '../../data/legal';
+export function getStaticPaths(){
+ return languages.flatMap(lang=>['legal','privacy'].map(page=>({
+  params:{lang:lang==='es'?undefined:lang,document:page},props:{lang,page}
+ })));
+}
+const {lang,page}=Astro.props as {lang:Lang;page:'legal'|'privacy'};
+const t=translations[lang];
+---
+<Layout lang={lang} page={page}>
+ <article class="wrap section">
+  <a href={home(lang)}>← {t.home}</a>
+  <h1>{t[page]}</h1>
+  <p><strong>{company.legalName || company.name}</strong><br/>
+   {[company.taxId,company.address,company.registration,company.email].filter(Boolean).map(value=><>{value}<br/></>)}
+   <a href={tel}>{company.number}</a>
+  </p>
+  {notices[lang][page].map(text=><p>{text}</p>)}
+  {page==='privacy'&& <p><a href="https://www.whatsapp.com/legal/privacy-policy-eea">WhatsApp</a> · <a href="https://www.aepd.es/">AEPD</a></p>}
+ </article>
+</Layout>
+<style>
+ article{max-width:760px;overflow-wrap:anywhere}
+ h1{font-size:clamp(2rem,4vw,3rem);margin-block:24px;line-height:1.16}
+ article a{color:var(--red);font-weight:750;text-decoration:underline}
+</style>

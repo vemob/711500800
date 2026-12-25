@@ -1,0 +1,100 @@
+---
+import {ArrowUpRight, Menu, X, Globe, ChevronDown, Phone, FileText} from '@lucide/astro';
+import {languages, translations, names, home, sections, type Lang} from '../i18n';
+import {company, tel, whatsapp} from '../data/company';
+import {cities} from '../data/cities';
+import WhatsApp from '../components/WhatsApp.astro';
+import '@fontsource-variable/manrope';
+import latinFont from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url';
+import images from '../data/images.json';
+import '../styles/global.css';
+import '../styles/header.css';
+interface Props {lang:Lang; page?:'legal'|'privacy'|'missing'}
+const {lang,page}=Astro.props;
+const t=translations[lang];
+const base=home(lang);
+const url=(path:string)=>new URL(path,Astro.site).href;
+const route=(l:Lang)=>home(l)+(page && page!=='missing'?page+'/':'');
+const title=(page?t[page]:t.title)+' | '+company.name;
+const description=page?title+' · '+company.number:t.description;
+const schema={
+ '@context':'https://schema.org','@type':'MovingCompany','@id':url('/#company'),
+ name:company.name,telephone:tel.slice(4),url:url(base),logo:url('/logo.png'),
+ image:url('/share.jpg'),description:t.description,
+ address:{'@type':'PostalAddress',addressLocality:company.base,addressRegion:'Murcia',addressCountry:'ES'},
+ areaServed:[{'@type':'Country',name:'España'}, ...cities.map(c=>({'@type':'City',name:c.name}))],
+};
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+ <meta charset="UTF-8"/>
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+ <link rel="preload" href={latinFont} as="font" type="font/woff2" crossorigin="anonymous" />
+ {!page && <link rel="preload" as="image" type="image/avif" fetchpriority="high"
+    imagesrcset={images['hero-van'].widths.map(w=>'/images/hero-van-'+w+'.avif '+w+'w').join(', ')}
+    imagesizes="(min-width: 900px) 65vw, 100vw"/>}
+ <meta name="theme-color" content="#19212c"/>
+ <title>{title}</title>
+ <meta name="description" content={description}/>
+ <link rel="icon" type="image/png" href="/favicon.png"/>
+ {page==='missing'? <meta name="robots" content="noindex"/> : <>
+   <link rel="canonical" href={url(route(lang))}/>
+   {languages.map(l=><link rel="alternate" hreflang={l} href={url(route(l))}/>)}
+   <link rel="alternate" hreflang="x-default" href={url(route('es'))}/>
+ </>}
+ <meta property="og:type" content="website"/>
+ <meta property="og:title" content={title}/>
+ <meta property="og:description" content={description}/>
+ <meta property="og:site_name" content={company.name}/>
+ <meta property="og:locale" content={{es:'es_ES',en:'en_GB',fr:'fr_FR',uk:'uk_UA'}[lang]}/>
+ <meta property="og:url" content={url(route(lang))}/>
+ <meta property="og:image" content={url('/share.jpg')}/>
+ <meta name="twitter:card" content="summary_large_image"/>
+ {!page && <script type="application/ld+json" set:html={JSON.stringify(schema)}/>}
+ <noscript><style>.js{display:none!important}</style></noscript>
+</head>
+<body>
+ <a class="skip" href="#main">{t.skip}</a>
+ <header>
+  <div class="wrap bar">
+    <a class="brand" href={base} aria-label={company.name+' · '+t.home}><img src="/logo.png" width="528" height="113" alt={company.name}/></a>
+    <nav class="desktop">{sections.map((key,i)=><a href={base+'#'+key}>{t.nav[i]}</a>)}</nav>
+    <a class="headerTel" href={tel}><Phone size={17}/>{company.number}</a>
+    <details class="lang">
+     <summary aria-label={(lang==='uk'?'UA':lang.toUpperCase())+' · '+t.language+' · '+names[lang]}><Globe size={18}/>{lang==='uk'?'UA':lang.toUpperCase()}<ChevronDown size={15}/></summary>
+     <div>{languages.map(l=><a href={route(l)} lang={l} hreflang={l} aria-current={lang===l?'page':undefined}>{names[l]}</a>)}</div>
+    </details>
+    <a class="btn red headerQuote" href={base+'#presupuesto'}>{t.short}<ArrowUpRight size={19}/></a>
+    <details class="mobileMenu">
+     <summary aria-label={t.menu}><Menu/><X/></summary>
+     <nav>
+      {sections.map((key,i)=><a href={base+'#'+key}>{t.nav[i]}<ArrowUpRight size={18}/></a>)}
+      <a href={tel} class="phone"><Phone size={19}/>{company.number}</a>
+      <a class="btn red" href={base+'#presupuesto'}>{t.quote}<ArrowUpRight/></a>
+     </nav>
+    </details>
+  </div>
+ </header>
+ <div class="progress js" aria-hidden="true"><div></div></div>
+ <main id="main"><slot/></main>
+ <footer class="dark">
+  <div class="wrap">
+   <div class="foot">
+    <div><a class="brand" href={base}><img src="/logo-dark.png" loading="lazy" width="528" height="113" alt={company.name}/></a>
+    <p>{company.base}<br/>{t.areaTitle}</p></div>
+    <nav>{sections.map((key,i)=><a href={base+'#'+key}>{t.nav[i]}</a>)}</nav>
+    <div><a class="phone" href={tel}><Phone size={18}/>{company.number}</a><a href={whatsapp}><WhatsApp/> WhatsApp</a></div>
+   </div>
+   <div class="bottom"><span>© {new Date().getFullYear()} {company.name}</span><a href={base+'legal/'}>{t.legal}</a><a href={base+'privacy/'}>{t.privacy}</a></div>
+  </div>
+ </footer>
+ <div class="quick">
+   <a href={tel}><Phone/>{t.call}</a>
+   <a class="red" href={base+'#presupuesto'}><FileText/>{t.short}</a>
+   <a href={whatsapp}><WhatsApp/>WhatsApp</a>
+ </div>
+ <script>
+  import '../scripts/layout';
+ </script>
+</body></html>

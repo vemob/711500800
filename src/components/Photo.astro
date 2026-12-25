@@ -1,0 +1,15 @@
+---
+import photos from '../data/images.json';
+import {alt} from '../data/alt';
+import type {Lang} from '../i18n';
+interface Props {name:keyof typeof photos; lang:Lang; sizes?:string; priority?:boolean}
+const {name,lang,sizes='(min-width: 900px) 45vw, 100vw',priority=false}=Astro.props;
+const {width,height,widths}=photos[name];
+const sources = (ext:string) => widths.map(w=>'/images/'+name+'-'+w+'.'+ext+' '+w+'w').join(', ');
+---
+<picture>
+  <source type="image/avif" srcset={sources('avif')} sizes={sizes}/>
+  <img src={'/images/'+name+'-'+widths.at(-1)+'.webp'} srcset={sources('webp')} sizes={sizes}
+       width={width} height={height} alt={alt[name][lang]} loading={priority?'eager':'lazy'}
+       fetchpriority={priority?'high':'auto'} decoding="async" />
+</picture>

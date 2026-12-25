@@ -1,0 +1,27 @@
+---
+import Photo from './Photo.astro';
+import type {ComponentProps} from 'astro/types';
+type Props = ComponentProps<typeof Photo>;
+---
+<deferred-photo>
+ <template><Photo {...Astro.props}/></template>
+ <noscript><Photo {...Astro.props}/></noscript>
+</deferred-photo>
+<style>
+ deferred-photo{display:block;width:100%;height:100%;background:#e1e4e8}
+</style>
+<script>
+ // Native lazy loading may fetch an entire horizontal gallery on slow networks.
+ const observer=new IntersectionObserver(entries=>{
+   for(const entry of entries){
+     if(!entry.isIntersecting) continue;
+     const template=entry.target.querySelector('template')!;
+     entry.target.replaceChildren(template.content);
+     observer.unobserve(entry.target);
+   }
+ },{rootMargin:'350px 300px'});
+ customElements.define('deferred-photo',class extends HTMLElement{
+   connectedCallback(){observer.observe(this)}
+   disconnectedCallback(){observer.unobserve(this)}
+ });
+</script>

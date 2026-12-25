@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+import {languages,translations,home} from '../i18n';
+---
+<Layout lang="es" page="missing">
+ <section class="section wrap">
+   <div class="eyebrow">404</div>
+   <h1>{translations.es.missing}</h1>
+   {languages.map(lang=><p lang={lang}><a class="textLink" href={home(lang)}>← {translations[lang].home}</a></p>)}
+ </section>
+</Layout>

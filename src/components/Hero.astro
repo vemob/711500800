@@ -1,0 +1,93 @@
+---
+import {MapPin, ArrowRight, Phone} from '@lucide/astro';
+import {translations,type Lang} from '../i18n';
+import {company,tel,whatsapp} from '../data/company';
+import Photo from './Photo.astro';
+import Controls from './Controls.astro';
+import WhatsApp from './WhatsApp.astro';
+const {lang}=Astro.props as {lang:Lang};
+const t=translations[lang];
+const slides=['hero-van','van-mountain','loading-sofa'] as const;
+---
+<section class="hero dark" data-gallery>
+ <div class="scenery" data-track>
+  {slides.map((name,i)=><div class="slide" hidden={i!==0}><Photo name={name} lang={lang} priority={i===0} sizes="(min-width: 900px) 65vw, 100vw"/></div>)}
+ </div>
+ <div class="wrap heroContent">
+  <div class="copy">
+   <span class="place"><MapPin size={18} stroke-width="2.5"/>{company.base} · Murcia</span>
+   <h1>{t.headline.map((line,i)=><span>{line}{i===2 && <b aria-hidden="true"></b>} </span>)}</h1>
+   <p>{t.intro}</p>
+   <div class="actions">
+    <a class="btn red" href="#presupuesto">{t.quote}<ArrowRight size={20}/></a>
+    <a class="btn outline" href={whatsapp} aria-label={t.chat}><WhatsApp/>WhatsApp</a>
+   </div>
+   <a class="phone" href={tel}><Phone size={19} />{company.number}</a>
+  </div>
+  <div class="viewer js">
+   <span aria-live="polite" class="current">01</span><span class="meter"></span><span>03</span>
+   <Controls lang={lang}/>
+  </div>
+ </div>
+</section>
+<style>
+ .hero{position:relative;isolation:isolate;display:flex;flex-direction:column-reverse;--hero:#141f2b}
+ .scenery{position:relative;aspect-ratio:1672/941;touch-action:pan-y pinch-zoom}
+ .slide,.scenery::after{position:absolute;inset:0}
+ .scenery::after{content:'';background:linear-gradient(180deg,var(--hero),transparent 16%,transparent 73%,#0d162383)}
+ .heroContent{padding:34px 0 12px}
+ .copy{position:relative}
+ .place,.viewer{display:flex;align-items:center;gap:8px;font-size:.73rem;font-weight:800}
+ .place{letter-spacing:.09em;text-transform:uppercase;color:#f5f5f3}
+ .place :global(svg),b{color:#ef4453}
+ h1{font-size:clamp(1.86rem,9.25vw,3.8rem);letter-spacing:-.049em;line-height:1.075;margin:18px 0;font-weight:800}
+ h1 span{display:block}
+ h1 b::before{content:'.'}
+ :global(html[lang="fr"]) h1{font-size:min(8.7vw,3.8rem)}
+ p{color:#e1e4e8;font-size:clamp(1rem,1.36vw,1.25rem);max-width:29em;margin:0 0 24px;line-height:1.55}
+ .actions{display:flex;gap:10px;flex-wrap:wrap}
+ .actions .btn{font-size:clamp(.84rem,3.55vw,1rem);padding:0 12px;gap:7px;flex:auto}
+ .copy .phone{display:none}
+ .viewer{position:absolute;right:var(--pad);bottom:12px;gap:12px;font-variant-numeric:tabular-nums;color:#e1e4e8;text-shadow:0 1px 5px #000}
+ .current{color:white;font-size:1rem}
+ .meter{width:64px;height:2px;background:#ffffff75}
+ .meter::before{content:'';display:block;width:var(--portion,33.33%);background:#ed394e;height:100%;transition:width .25s}
+ .viewer :global(.controls){margin-left:8px}
+ .hero.dark{background:var(--hero)}
+ @media(max-width:374px){.actions .btn{padding:0 8px;gap:4px;font-size:.775rem}.actions :global(svg){width:17px}.place{font-size:.64rem}}
+ @media(min-width:600px) and (max-width:899px){.heroContent{padding-top:48px}h1 span{display:inline}h1{max-width:12em;font-size:6.4vw}.actions .btn{flex:none;padding:0 22px}}
+ @media(min-width:900px){
+ .hero{display:block}
+ .scenery{position:absolute;inset:0 0 0 auto;width:64%;aspect-ratio:auto;z-index:-1;overflow:hidden}
+ .slide{display:flex;align-items:flex-start}
+ .slide :global(picture){height:100%;max-height:38vw}
+ .slide :global(img){object-position:68% 50%;mask-image:linear-gradient(180deg,#000 89%,transparent 100%)}
+ .scenery::after{background:linear-gradient(90deg,var(--hero),rgba(20,31,43,.86) 6%,rgba(20,31,43,.36) 18%,transparent 34%),linear-gradient(0deg,#101a2799,transparent 23%)}
+ .heroContent{position:relative;padding:clamp(36px,3.8vw,82px) 0}
+ .copy{width:48%}
+ .place{font-size:clamp(.75rem,.9vw,.91rem);gap:10px}
+ h1{font-size:clamp(2.42rem,4.12vw,5.1rem);margin:1.6vw 0 1.3vw}
+ p{width:95%;margin-bottom:2vw;max-width:24em}
+ .actions{gap:14px}
+ .actions .btn{flex:none;padding:0 clamp(14px,1.55vw,28px);gap:10px;font-size:clamp(.87rem,1.08vw,1.08rem)}
+ .copy .phone{display:inline-flex;margin-top:1.8vw;gap:12px;font-size:clamp(1rem,1.28vw,1.24rem)}
+ .viewer{right:0;bottom:2.1vw;font-size:.88rem}
+ .meter{width:88px}
+ }
+ @media(max-width:599px){
+  .hero{padding-bottom:22px}
+  .viewer{bottom:7px}
+  .scenery::after{background:linear-gradient(180deg,var(--hero),transparent 14%,transparent 73%,var(--hero))}
+ }
+ @media(min-width:900px) and (max-width:1100px){
+  .actions{gap:9px}
+  .actions .btn{font-size:.84rem;gap:6px;padding:0 12px}
+  p{max-width:91%}
+ }
+ @media(min-width:900px){
+   :global(html[lang="uk"]) h1{font-size:min(3.83vw,4.6rem)}
+ }
+ @media(min-width:600px) and (max-width:899px){:global(html[lang="fr"]) h1{font-size:6.4vw;max-width:none}}
+ @media(min-width:900px){:global(html[lang="fr"]) h1{font-size:min(3.47vw,4.35rem)}}
+ @media(min-width:2000px){.scenery{width:calc(50% + 250px)}}
+</style>
