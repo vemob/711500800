@@ -1,0 +1,76 @@
+{
+  "title": "Mudanzas y portes en La Unión, Roche y Portmán",
+  "headline": "Mudanzas y portes entre casas",
+  "description": "¿Repartes los muebles de una casa en La Unión entre varios domicilios? Consulta con CargaTaxi el traslado de enseres a Roche, Portmán o Cartagena.",
+  "teaser": "Muebles familiares y mudanzas entre La Unión, Roche y Portmán.",
+  "cta": "Cuéntanos qué va a cada casa",
+  "photo": "moving-chair",
+  "order": "elsr",
+  "alt": "Casa del Piñón en la esquina de la calle Mayor y Jacinto Conesa, en La Unión",
+  "intro": "CargaTaxi en La Unión te ayuda a repartir los muebles de una vivienda entre varias casas. Si la mesa del comedor se queda en el pueblo y la cómoda va a Portmán, podemos valorar el traslado de cada pieza y acordar contigo el orden de las entregas.",
+  "local": {
+    "heading": "Una calle, dos portales y una cuesta",
+    "text": [
+      "La Casa del Piñón hace esquina entre la calle Mayor y Jacinto Conesa. Cerca del antiguo Mercado Público, conocido por el Festival del Cante de las Minas, se mezclan las entradas de comercios y viviendas. Para localizar un piso en el centro de La Unión suele bastar una referencia así. Para bajar un mueble necesitamos ver también qué hay detrás de la puerta.",
+      "Mira si el primer tramo de escalera arranca justo en la entrada o si hay un vestíbulo donde girar. En una casa con salida por dos calles, comprueba a qué altura queda cada puerta respecto a la habitación que vas a vaciar. A veces, sacar un aparador por el patio evita tener que bajarlo por una escalera interior."
+    ]
+  },
+  "example": {
+    "heading": "La cómoda de la abuela va a Portmán",
+    "text": [
+      "Habéis decidido conservar varios muebles de la casa familiar. Tu hermano se lleva las sillas a Roche, tú quieres la cómoda para el dormitorio de Portmán y una vecina se queda con la mesa. Antes de mover nada, haz una foto del comedor y escribe junto a cada pieza el nombre de quien la recibe. Envía esa imagen al grupo familiar para que todos podáis comprobar el reparto.",
+      "Ahora prepara *una lista por dirección*. En la de Portmán, por ejemplo, apunta si la cómoda viaja con un espejo separado y cuántos cajones tiene. Si hay dos mesitas iguales y solo se mueve una, coloca una tarjeta encima de la elegida. Así, quien abra la casa el día de la recogida sabrá señalar exactamente lo que debe salir."
+    ]
+  },
+  "services": {
+    "heading": "Del salón al pequeño negocio",
+    "cards": [
+      {
+        "id": "move",
+        "heading": "Mudanzas parciales",
+        "text": "Cuando alguien sigue viviendo en la casa, interesa dejar libres las zonas de paso y conservar los muebles que utiliza. Señala las habitaciones incluidas en el traslado y las que quedan fuera."
+      },
+      {
+        "id": "furniture",
+        "heading": "Muebles con historia",
+        "text": "Una mesa extensible puede guardar sus alas bajo el tablero o tenerlas aparte en el trastero. Comprueba dónde están y añade las piezas sueltas al inventario del comedor."
+      },
+      {
+        "id": "goods",
+        "heading": "Material de un local",
+        "text": "Si cambias el mostrador de una tienda de la calle Mayor, indica si sale entero o en módulos. Confirma con la persona responsable cuándo puede quedar despejada la entrada."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "De la sierra minera a la costa",
+    "text": [
+      "La N-332 es una referencia para los desplazamientos entre La Unión y @cartagena@. Si un familiar vive en la ciudad y solo puede recibir a última hora, empieza por indicarnos esa limitación. Tal vez se pueda acordar primero la entrega más cercana. Estudiaremos qué orden encaja con las direcciones, el volumen y la disponibilidad de quienes abren.",
+      "Hacia @cabo-de-palos@, la conexión con la RM-12 por El Algar permite continuar al litoral. Portmán, en cambio, queda al otro lado de la sierra minera. Si vas a trasladar enseres a una casa junto a la bahía, envíanos la ubicación de la entrada y una foto de la pendiente. Para una entrega en Roche, añade la referencia del cruce si el destino está en un camino."
+    ]
+  },
+  "sample": "Querríamos recoger una cómoda con espejo y cuatro sillas en el centro de La Unión. Las sillas se quedan en Roche y la cómoda va a Portmán. Tenemos las medidas y las fotos de los portales. ¿Podéis valorar las dos entregas para la misma mañana?",
+  "faq": [
+    {
+      "question": "¿Podemos pedir un presupuesto si aún estamos repartiendo los muebles?",
+      "answer": "Sí. Empieza por las piezas cuyo destino ya conocéis. Cuando hayáis terminado el reparto, confirma la lista completa para que podamos ajustar el recorrido antes de cerrar el precio."
+    },
+    {
+      "question": "¿Necesito acompañar a la furgoneta en cada parada?",
+      "answer": "Puedes coordinarte con una persona en cada casa. Acordad quién identificará los muebles en origen y quién comprobará la entrega en cada domicilio. Cuéntanos cómo contactar con ellos ese día."
+    },
+    {
+      "question": "¿Os lleváis también lo que nadie quiere conservar?",
+      "answer": "Este servicio está pensado para trasladar objetos a otra dirección. Para desprenderte de muebles inservibles, consulta al ayuntamiento las opciones de recogida de enseres antes de vaciar la vivienda."
+    }
+  ],
+  "near": [
+    "cartagena",
+    "cabo-de-palos"
+  ],
+  "tips": [
+    "Podéis designar a una sola persona para hablar con CargaTaxi. Con la lista delante, revisaremos juntos qué recoge cada familiar y qué horario tiene disponible.",
+    "Si conservas una cómoda antigua, avísanos de los tiradores salientes o del acabado más delicado. Protegemos los muebles y sujetamos la carga para el trayecto.",
+    "Acordamos los puntos de recogida y descarga de cada pieza. Puedes incluir en la consulta tanto el porte entre calles del centro como las entregas en las pedanías."
+  ]
+}

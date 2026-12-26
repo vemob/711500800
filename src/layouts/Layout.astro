@@ -53,7 +53,7 @@ const structured=local?{
  <title>{title}</title>
  <meta name="description" content={description}/>
  <link rel="icon" type="image/png" href="/favicon.png"/>
- <meta name="robots" content="noindex, nofollow, noarchive"/>
+ {page==='missing' && <meta name="robots" content="noindex"/>}
  {page!=='missing' && <>
    <link rel="canonical" href={url(route(lang))}/>
    {!local && languages.map(l=><link rel="alternate" hreflang={l} href={url(route(l))}/>)}

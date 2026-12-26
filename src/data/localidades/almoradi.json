@@ -1,0 +1,77 @@
+{
+  "title": "Transporte de muebles en Almoradí y la Vega Baja",
+  "headline": "Recogidas en la Ruta del Mueble",
+  "description": "¿Has comprado un comedor en Almoradí? Organizamos la recogida en tienda o almacén y la entrega de tus muebles en la Vega Baja y la Costa Blanca.",
+  "teaser": "Recogidas en La Eralta y entregas de mobiliario en la Vega Baja.",
+  "cta": "Pide precio con la ficha del comedor",
+  "photo": "furniture-packing",
+  "order": "slre",
+  "alt": "Ficus y bancos de la plaza de la Constitución de Almoradí",
+  "intro": "CargaTaxi en Almoradí recoge tus compras en las tiendas de muebles de la Vega Baja y las lleva a casa. Si has elegido la mesa en una exposición y las sillas en otra, podemos estudiar las dos recogidas antes de que reserves una fecha con cada vendedor.",
+  "local": {
+    "heading": "Dónde se retira realmente el pedido",
+    "text": [
+      "En La Eralta, junto a la carretera de Dolores, se encuentra la conocida Ruta del Mueble de Almoradí. Es una zona en la que puedes comparar acabados, probar sillas y elegir el tamaño de una mesa de comedor en una misma visita. Antes de salir de cada exposición, pregunta dónde se entrega la mercancía y pide una referencia de tu compra.",
+      "En el centro, la plaza de la Constitución y los grandes ficus son un punto de encuentro junto a la iglesia de San Andrés. Los sábados, el mercado semanal atrae compradores a las calles del entorno. Si vives cerca de los puestos, consulta qué entrada a tu calle queda disponible ese día. Podemos tenerlo en cuenta al acordar la hora de llegada."
+    ]
+  },
+  "example": {
+    "heading": "La mesa de exposición y las seis sillas nuevas",
+    "text": [
+      "En la tienda has visto una mesa extensible montada, pero vas a recibir el modelo que tienen en almacén. Pregunta si el tablero viene en una caja, las patas en otra y las extensiones en un tercer paquete. *El dato que más ayuda a preparar el porte es la medida del bulto más largo*. Puede ser distinta de la longitud que tiene la mesa cerrada.",
+      "Para las sillas, averigua si vienen montadas por parejas o si ocupan seis paquetes independientes. Pide al segundo comercio que confirme cuándo estará listo el último par. Con esos datos puedes comparar el interés de esperar al pedido completo con el de recibir primero la mesa. Si prefieres estudiar ambas opciones, indícalo al escribirnos por WhatsApp."
+    ]
+  },
+  "services": {
+    "heading": "Tres encargos habituales al amueblar una casa",
+    "cards": [
+      {
+        "id": "shop",
+        "heading": "Recogida en exposición",
+        "text": "Si compras la pieza que has visto en tienda, pregunta quién la dejará preparada y si conserva su caja. Coméntanos si hay que sacarla por la sala de ventas."
+      },
+      {
+        "id": "furniture",
+        "heading": "Comedores y aparadores",
+        "text": "Antes de elegir un aparador largo, mide el ancho del rellano frente a la puerta. Dinos si la pieza tiene una base continua o patas independientes y si lleva partes de cristal."
+      },
+      {
+        "id": "goods",
+        "heading": "Entregas para comercios",
+        "text": "También puedes consultarnos como vendedor. Facilita la cantidad de paquetes que salen de tu almacén, las características del pedido y las condiciones de recepción en casa de tu cliente."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Hacia el Segura o hacia el mar",
+    "text": [
+      "La CV-91 enlaza la zona de @orihuela@ con la N-332 a la altura de @guardamar-del-segura@. Para organizar una entrega en la huerta, añade al nombre del camino una ubicación junto al acceso de la finca. En un apartamento de playa suele interesarnos más la distancia desde la entrada del residencial hasta el ascensor.",
+      "Si tu compra va a @torrevieja@, comprueba cuándo hay alguien en la vivienda. Una buena forma de preparar el viaje desde Almoradí es empezar por la hora a la que puedes recibir y contrastarla con los turnos de salida de los almacenes. Cuéntanos si alguna tienda cierra a mediodía o requiere que el titular esté presente para autorizar la retirada."
+    ]
+  },
+  "sample": "He comprado una mesa extensible en La Eralta y seis sillas en otra tienda de Almoradí. Las dos compras están listas el viernes. El tablero embalado mide dos metros y el piso de destino tiene ascensor. ¿Podéis valorar la recogida conjunta?",
+  "faq": [
+    {
+      "question": "¿Necesito conocer el peso exacto del tablero?",
+      "answer": "Si es de piedra, cerámica u otro material pesado, pide la ficha al fabricante o al vendedor. Para estudiar cómo moverlo necesitamos saber tanto el peso como las medidas del paquete."
+    },
+    {
+      "question": "¿Qué hago si las tiendas me ofrecen horarios incompatibles?",
+      "answer": "Anota las alternativas que propone cada una. Si hay margen para cambiar un turno podemos estudiar un recorrido común. También puedes pedirnos que valoremos los traslados por separado."
+    },
+    {
+      "question": "¿El transporte incluye montar la mesa al llegar?",
+      "answer": "El porte cubre la recogida, la carga, el traslado y la descarga en las condiciones acordadas. Si necesitas montaje, pregunta al comercio quién lo realiza y coordina esa cita con la entrega."
+    }
+  ],
+  "near": [
+    "orihuela",
+    "guardamar-del-segura",
+    "torrevieja"
+  ],
+  "tips": [
+    "Puedes llamarnos mientras consultas la compra con el vendedor. Es un buen momento para aclarar los datos del paquete y las condiciones de salida del almacén.",
+    "Al organizar la carga distinguimos los paquetes planos de los asientos tapizados. Protegemos el mobiliario y lo sujetamos en la furgoneta para que viaje estable.",
+    "Concretamos el recorrido desde los puntos de retirada hasta tu domicilio. Si las tiendas preparan sus pedidos en fechas diferentes, revisaremos contigo cuándo conviene hacer el viaje."
+  ]
+}

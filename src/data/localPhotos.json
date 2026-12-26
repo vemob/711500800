@@ -204,5 +204,31 @@
       800,
       1440
     ]
+  },
+  "la-union": {
+    "file": "Casa_del_Piñón,_La_Unión.jpg",
+    "author": "B.N.Sanchez.",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 4000,
+    "height": 2256,
+    "widths": [
+      440,
+      800,
+      1440
+    ]
+  },
+  "almoradi": {
+    "file": "Plaza_de_la_Constitucion_Almoradi.jpg",
+    "author": "Asdflkjh",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 3106,
+    "height": 2330,
+    "widths": [
+      440,
+      800,
+      1440
+    ]
   }
 }

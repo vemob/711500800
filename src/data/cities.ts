@@ -11,6 +11,7 @@ export const cities = [
   { name: 'Murcia', region: 'murcia', lat: 37.9924, lon: -1.1306, tx: 195, ty: 356 },
   { name: 'Torre-Pacheco', region: 'murcia', lat: 37.7429, lon: -0.9538, tx: 309, ty: 548 },
   { name: 'Cabo de Palos', region: 'murcia', lat: 37.635, lon: -0.701, tx: 545, ty: 662 },
+  { name: 'La Unión', region: 'murcia', lat: 37.6191, lon: -0.8755, tx: 399, ty: 687 },
   {
     name: 'Pilar de la Horadada',
     region: 'alicante',
@@ -25,6 +26,7 @@ export const cities = [
   { name: 'Santa Pola', region: 'alicante', lat: 38.1923, lon: -0.5555, tx: 620, ty: 190 },
   { name: 'Elche', region: 'alicante', lat: 38.2653, lon: -0.6988, tx: 478, ty: 127 },
   { name: 'Alicante', region: 'alicante', lat: 38.3437, lon: -0.4882, tx: 608, ty: 66 },
+  { name: 'Almoradí', region: 'alicante', lat: 38.1097, lon: -0.7894, tx: 426, ty: 204 },
 ].map((city) => ({
   ...city,
   slug: city.name.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replaceAll(' ', '-'),

@@ -45,7 +45,7 @@
   "routes": {
     "heading": "Desde la RM-12 hasta la puerta del local",
     "text": [
-      "La carretera de La Manga, la RM-12, permite llegar a Cabo de Palos desde el entorno de @cartagena@. Si haces una compra en la ciudad, pregunta por el punto de retirada antes de organizar el viaje. No siempre coincide con la dirección que aparece en el escaparate o en el justificante de pago.",
+      "La carretera de La Manga, la RM-12, permite llegar a Cabo de Palos desde el entorno de @cartagena@. Si recoges mobiliario en @la-union@, indica la calle de salida y la hora a la que estará listo. Si haces una compra en la ciudad, pregunta por el punto de retirada antes de organizar el viaje. No siempre coincide con la dirección que aparece en el escaparate o en el justificante de pago.",
       "A veces el traslado es mucho más corto. Para pasar un juego de terraza desde @la-manga-del-mar-menor@ a una casa junto a Levante necesitamos el kilómetro de origen, el bloque y los datos del patio de destino. Si hay que entrar por un lateral, una foto del paso entre la pared y el jardín puede resolver la duda sobre la mesa más ancha."
     ]
   },
@@ -66,7 +66,8 @@
   ],
   "near": [
     "cartagena",
-    "la-manga-del-mar-menor"
+    "la-manga-del-mar-menor",
+    "la-union"
   ],
   "tips": [
     "Antes de hablar con el proveedor puedes consultarnos las dos opciones de entrega de las mesas. Revisamos contigo qué medidas necesitamos para comparar los conjuntos preparados.",

@@ -2,13 +2,11 @@
 
 Sitio estático en Astro. Las versiones en español, inglés, ucraniano y francés se generan en `/`, `/en/`, `/uk/` y `/fr/`.
 
-## Vista previa de las localidades
+## Páginas de localidades
 
-Esta rama contiene 16 páginas en español en `/transporte/{slug}/`. Las cuatro portadas mantienen el mapa como selector del origen. El directorio enlaza a las guías en español. Las fotografías proceden de Wikimedia Commons, con autor, título, licencia y tamaños en `src/data/localPhotos.json`. Las versiones WebP conservan la licencia indicada para cada original. Los archivos de texto de cada localidad están en `src/data/localidades/`.
+El sitio contiene 18 páginas en español en `/transporte/{slug}/`. Las cuatro portadas mantienen el mapa como selector del origen. El directorio enlaza a las guías en español. Las fotografías proceden de Wikimedia Commons, con autor, título, licencia y tamaños en `src/data/localPhotos.json`. Las versiones WebP conservan la licencia indicada para cada original. Los archivos de texto de cada localidad están en `src/data/localidades/`.
 
-La vista previa se protege mediante `X-Robots-Tag`, una etiqueta robots en el layout y `Disallow: /` en `public/robots.txt`. Los enlaces canónicos y el sitemap apuntan al dominio definitivo. No publicar esta rama en producción. Cuando se apruebe el lanzamiento, retirar las restricciones de la vista previa para las páginas indexables, mantener el 404 sin indexar y restaurar la referencia al sitemap en robots.txt.
-
-Tras compilar, ejecuta `node scripts/check-local.mjs` para comprobar los enlaces, las imágenes, los metadatos y las protecciones de la vista previa.
+Los enlaces canónicos y el sitemap apuntan a https://711500800.es. Solo la página de error 404 lleva noindex. Tras compilar, ejecuta `node scripts/check-local.mjs` para comprobar los enlaces, las imágenes, los metadatos y la indexabilidad.
 
 ### Referencias geográficas y fotografías
 
@@ -28,6 +26,8 @@ Tras compilar, ejecuta `node scripts/check-local.mjs` para comprobar los enlaces
 - [Santa Pola](https://es.wikipedia.org/wiki/Santa_Pola) · [Foto de Cookie (atribución de Commons)](https://commons.wikimedia.org/wiki/File:Puerto-Sta-Pola.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 - [Elche](https://es.wikipedia.org/wiki/Elche) · [Foto de Joanbanjo](https://commons.wikimedia.org/wiki/File:Vista_de_la_bas%C3%ADlica_de_santa_Maria_des_del_palau_d'Altamira%2C_Elx_edited.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - [Alicante](https://es.wikipedia.org/wiki/Alicante) · [Foto de Diego Delso](https://commons.wikimedia.org/wiki/File:Vista_de_Alicante%2C_Espa%C3%B1a%2C_2014-07-04%2C_DD_49.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [La Unión](https://www.ayto-launion.org/turismo/el-modernismo-en-la-union/casa-del-pinon/) · [Foto de B.N.Sanchez.](https://commons.wikimedia.org/wiki/File:Casa_del_Pi%C3%B1%C3%B3n%2C_La_Uni%C3%B3n.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [Almoradí](https://www.almoradi.es/pedanias/la-eralta/) · [Foto de Asdflkjh](https://commons.wikimedia.org/wiki/File:Plaza_de_la_Constitucion_Almoradi.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Otras referencias para los ejemplos de recogida y entrega incluyen [Dos Mares](https://dosmaresshopping.com/sobre-nosotros/), [IFEPA](https://ifepa.es/recinto/) y [Turismo de la Región de Murcia](https://www.turismoregiondemurcia.es/es/playa/playa-la-veneziola-%28veneciola%29-673/). Los ejemplos de solicitudes son ilustrativos. No implican encargos previos ni acuerdos comerciales con los establecimientos mencionados.
 

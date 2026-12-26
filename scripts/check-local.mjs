@@ -8,13 +8,17 @@ const slugs = readdirSync('src/data/localidades').map(f => f.replace(/\.json$/, 
 const site = 'https://711500800.es';
 const sitemap = read('sitemap.xml');
 const titles = new Set(), descriptions = new Set(), paragraphs = new Set();
-assert.match(read('_headers'), /X-Robots-Tag: noindex/);
-assert.match(read('robots.txt'), /Disallow: \//);
+assert.doesNotMatch(read('_headers'), /X-Robots-Tag:.*noindex/i);
+assert.doesNotMatch(read('robots.txt'), /Disallow:\s*\//i);
+assert(read('robots.txt').includes('Sitemap: ' + site + '/sitemap.xml'));
+assert.equal(slugs.length, 18);
+assert.equal(sitemap.match(/<loc>/g)?.length, 30);
 
 for (const page of paths) {
   if (!page.endsWith('.html')) continue;
   const html = read(page);
-  assert.match(html, /<meta name="robots" content="noindex/);
+  if (page === '404.html') assert.match(html, /<meta name="robots" content="noindex/);
+  else assert.doesNotMatch(html, /<meta [^>]*noindex/i);
   for (const [,value] of html.matchAll(/(?:href|src|srcset)="([^"]+)"/g)) {
     if (value.startsWith('tel:')) assert.equal(value, 'tel:+34711500800');
     if (value.startsWith('https://wa.me/')) assert.equal(value, 'https://wa.me/34711500800');
@@ -34,6 +38,7 @@ for (const slug of slugs) {
   for (const prefix of ['', 'en/', 'uk/', 'fr/']) {
     assert(read(prefix + 'index.html').includes('href="' + route + '"'), prefix + route);
   }
+  assert(read('index.html').includes('data-city="' + page.match(/<h1>CargaTaxi en (.+?) <span>/)[1] + '"'));
   assert(sitemap.includes('<loc>' + site + route + '</loc>'));
   assert(page.includes('rel="canonical" href="' + site + route + '"'));
   assert.equal(page.match(/<h1\b/g)?.length, 1);
