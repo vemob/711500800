@@ -4,7 +4,7 @@ Sitio estático en Astro. Las versiones en español, inglés, ucraniano y franc�
 
 ## Páginas de localidades
 
-El sitio contiene 18 páginas en español en `/transporte/{slug}/`. Las cuatro portadas mantienen el mapa como selector del origen. El directorio enlaza a las guías en español. Las fotografías proceden de Wikimedia Commons, con autor, título, licencia y tamaños en `src/data/localPhotos.json`. Las versiones WebP conservan la licencia indicada para cada original. Los archivos de texto de cada localidad están en `src/data/localidades/`.
+El directorio y el mapa muestran 18 localidades, incluida La Zenia. La guía de Almoradí sigue disponible por su enlace original. El sitio contiene 19 páginas en español en `/transporte/{slug}/`. Las cuatro portadas mantienen el mapa como selector del origen. El directorio enlaza a las guías en español. Las fotografías proceden de Wikimedia Commons, con autor, título, licencia y tamaños en `src/data/localPhotos.json`. Las versiones WebP conservan la licencia indicada para cada original. Los archivos de texto de cada localidad están en `src/data/localidades/`.
 
 Los enlaces canónicos y el sitemap apuntan a https://711500800.es. Solo la página de error 404 lleva noindex. Tras compilar, ejecuta `node scripts/check-local.mjs` para comprobar los enlaces, las imágenes, los metadatos y la indexabilidad.
 
@@ -28,6 +28,7 @@ Los enlaces canónicos y el sitemap apuntan a https://711500800.es. Solo la pág
 - [Alicante](https://es.wikipedia.org/wiki/Alicante) · [Foto de Diego Delso](https://commons.wikimedia.org/wiki/File:Vista_de_Alicante%2C_Espa%C3%B1a%2C_2014-07-04%2C_DD_49.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 - [La Unión](https://www.ayto-launion.org/turismo/el-modernismo-en-la-union/casa-del-pinon/) · [Foto de B.N.Sanchez.](https://commons.wikimedia.org/wiki/File:Casa_del_Pi%C3%B1%C3%B3n%2C_La_Uni%C3%B3n.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [Almoradí](https://www.almoradi.es/pedanias/la-eralta/) · [Foto de Asdflkjh](https://commons.wikimedia.org/wiki/File:Plaza_de_la_Constitucion_Almoradi.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- [La Zenia](https://zeniaboulevard.es/como-llegar) · [Foto de Kent Wang](https://commons.wikimedia.org/wiki/File:La_Zenia_Boulevard_%2849287363646%29.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
 
 Otras referencias para los ejemplos de recogida y entrega incluyen [Dos Mares](https://dosmaresshopping.com/sobre-nosotros/), [IFEPA](https://ifepa.es/recinto/) y [Turismo de la Región de Murcia](https://www.turismoregiondemurcia.es/es/playa/playa-la-veneziola-%28veneciola%29-673/). Los ejemplos de solicitudes son ilustrativos. No implican encargos previos ni acuerdos comerciales con los establecimientos mencionados.
 

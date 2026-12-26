@@ -1,13 +1,13 @@
 ---
 import { ArrowRight, MapPin, Pause, Play, Route, ArrowUpRight } from '@lucide/astro';
-import { cities, cityPath } from '../data/cities';
+import { featuredCities, cityPath } from '../data/cities';
 import { translations, type Lang } from '../i18n';
 import '../styles/area.css';
 
 const {lang} = Astro.props as {lang:Lang};
 const t = translations[lang];
 const regions = ['murcia','alicante'] as const;
-const selected = cities.find(c=>c.name === 'Santiago de la Ribera')!;
+const selected = featuredCities.find(c=>c.name === 'Santiago de la Ribera')!;
 const shortLabels: Record<string,string> = {
   'La Manga del Mar Menor':'La Manga',
   'Guardamar del Segura':'Guardamar',
@@ -39,7 +39,7 @@ const routes = [
         <path d="M0 -21L-12 15 0 8Z" fill="#f45361"/>
         <path d="M0 -21L12 15 0 8Z" fill="white"/>
        </g>
-       {cities.map(({name,x,y,tx,ty})=>{
+       {featuredCities.map(({name,x,y,tx,ty})=>{
         const anchor = tx>x?'start':'end';
         const label = shortLabels[name] || name;
         return (
@@ -82,7 +82,7 @@ const routes = [
       <div class="province">
        <h3>{t[region]}</h3>
        <ul>
-        {cities.filter(city=>city.region===region).map(({name,slug})=>
+        {featuredCities.filter(city=>city.region===region).map(({name,slug})=>
          <li><a href={cityPath(slug)} lang="es" hreflang="es">
           <MapPin size={16}/><span>{name}</span><ArrowUpRight size={16}/>
          </a></li>

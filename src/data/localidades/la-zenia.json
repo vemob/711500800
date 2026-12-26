@@ -1,0 +1,77 @@
+{
+  "title": "Transporte de muebles y portes en La Zenia, Orihuela Costa",
+  "headline": "De la tienda a tu urbanización",
+  "description": "¿Has comprado muebles en La Zenia? Consulta con CargaTaxi la recogida de tus pedidos y su entrega en apartamentos y residenciales de Orihuela Costa.",
+  "teaser": "Compras en Zenia Boulevard y portes a urbanizaciones de Orihuela Costa.",
+  "cta": "Organiza la recogida de tus compras",
+  "photo": "customer-delivery",
+  "order": "lesr",
+  "alt": "Rotonda y viviendas de Orihuela Costa con el mar al fondo, vistas desde Zenia Boulevard",
+  "intro": "CargaTaxi en La Zenia lleva tus compras voluminosas desde la tienda hasta tu vivienda en Orihuela Costa. Si has elegido un banco para la terraza y varios muebles auxiliares, cuéntanos qué te entregan hoy y qué queda pendiente. Podemos ayudarte a decidir cuándo organizar el porte.",
+  "local": {
+    "heading": "Entre Zenia Boulevard y las calas",
+    "text": [
+      "La carretera de Villamartín es una buena referencia para situar una recogida en la zona comercial de La Zenia. Para localizar un apartamento junto al mar, en cambio, quizá te orientes por Cala Bosque o Cala Cerrada. Entre la entrada de la tienda y la puerta de casa hay un detalle fácil de pasar por alto al hacer la compra. ¿Por dónde se retira el pedido?",
+      "Si compras en Zenia Boulevard, pregunta en cada establecimiento si el artículo sale por la propia tienda o se recoge en otro punto. Pide la dirección de retirada por escrito y averigua si necesitas acudir personalmente. Conocer la entrada que usa el público para ir de compras no siempre basta para encontrar el lugar donde esperan los paquetes."
+    ]
+  },
+  "example": {
+    "heading": "Una terraza lista para la primera visita",
+    "text": [
+      "Has quedado en recibir a la familia el sábado y quieres aprovechar mejor la terraza del apartamento. En una tienda encuentras un banco con arcón y en otra dos sillones de exterior. El banco viene en un paquete largo. Los sillones se venden montados y el dependiente te explica que no se pueden encajar uno dentro del otro.",
+      "Para pedir presupuesto, apunta el tamaño de la caja del banco y mide un sillón de brazo a brazo. Comprueba también el fondo del asiento y la altura del respaldo. Si la terraza se comunica con el salón por una puerta corredera, mide *el hueco que queda realmente abierto*. El ancho total de la cristalera puede hacerte pensar que hay mucho más espacio de paso."
+    ]
+  },
+  "services": {
+    "heading": "Qué podemos llevar a tu residencial",
+    "cards": [
+      {
+        "id": "shop",
+        "heading": "Pedidos de varias tiendas",
+        "text": "Separa las compras por establecimiento. Anota en cada grupo el número de paquetes, cuándo se pueden retirar y si necesitan justificante. Podemos valorar si las recogidas encajan en el mismo viaje."
+      },
+      {
+        "id": "furniture",
+        "heading": "Muebles para exterior",
+        "text": "Las tumbonas de estructura fija y las butacas de respaldo alto requieren más espacio del que parece en una foto de catálogo. Mándanos una vista lateral junto a las medidas."
+      },
+      {
+        "id": "boxes",
+        "heading": "Enseres para una estancia",
+        "text": "Si ya tienes vajilla, ropa de cama y pequeños electrodomésticos en otra casa, agrupa las cajas por habitación. Dinos cuáles contienen objetos delicados y dónde están preparadas para salir."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Cómo explicar el camino hasta el portal",
+    "text": [
+      "La AP-7 y la N-332 conectan La Zenia con otras localidades de la Costa Blanca. Para un porte desde @torrevieja@, por ejemplo, puede que tengas guardada la ubicación del centro comercial porque es donde sueles quedar con las visitas. Envíanos mejor la de la puerta de la urbanización que conduce a tu escalera.",
+      "Si los muebles salen de una vivienda de @orihuela@ o de una tienda de @pilar-de-la-horadada@, especifica quién estará en cada extremo del trayecto. Una persona puede entregar la compra y otra abrir en La Zenia. Si el acceso al bloque pasa por un patio comunitario, calcula la distancia desde la entrada y señala si hay escalones. Con estos datos podemos acordar el lugar de descarga antes de salir."
+    ]
+  },
+  "sample": "Hola, necesito recoger un banco embalado y dos sillones en La Zenia para un apartamento cerca de Cala Bosque. Los sillones están disponibles y el banco llega el jueves. Desde la puerta de la urbanización hay un tramo de jardín. ¿Podemos hacer una sola recogida el viernes?",
+  "faq": [
+    {
+      "question": "¿Puedo consultar el porte desde la tienda sin tener aún los paquetes?",
+      "answer": "Sí. Pide las medidas de los artículos tal como salen del almacén. Una foto de la ficha del embalaje nos sirve para empezar a valorar el espacio junto con las direcciones."
+    },
+    {
+      "question": "¿Y si llego a La Zenia el mismo día de la entrega?",
+      "answer": "Dinos a qué hora tendrás las llaves y si hay alguien que pueda recibir antes en caso necesario. Conviene acordar una franja realista con la tienda y con quien abra la vivienda."
+    },
+    {
+      "question": "¿Lleváis muebles desde La Zenia a otro apartamento de la costa?",
+      "answer": "También puedes solicitar el recorrido de salida. Indica el destino, la planta de ambas viviendas y si tienes que devolver las llaves del apartamento de origen a una hora concreta."
+    }
+  ],
+  "near": [
+    "torrevieja",
+    "orihuela",
+    "pilar-de-la-horadada"
+  ],
+  "tips": [
+    "Si mientras eliges los muebles tienes dudas sobre una pieza, llámanos. Podemos repasar contigo las preguntas que interesa hacer al vendedor antes de reservar la retirada.",
+    "Protegemos el mobiliario y sujetamos los bultos durante el traslado. Avísanos si los sillones salen de exposición sin envoltorio o si hay piezas con acabado delicado.",
+    "Desde el punto de recogida hasta la vivienda, concretamos contigo la carga y la descarga. Si el residencial tiene varias fases, aclara cuál da acceso directo al bloque."
+  ]
+}

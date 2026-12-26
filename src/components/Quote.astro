@@ -1,6 +1,6 @@
 ---
 import {services} from '../data/services';
-import {cities} from '../data/cities';
+import {featuredCities} from '../data/cities';
 import {company, tel, whatsapp} from '../data/company';
 import {translations,type Lang,home} from '../i18n';
 import {Phone} from '@lucide/astro';
@@ -18,7 +18,7 @@ const t=translations[lang];
   <form class="js" id="quote" data-invalid={t.invalid} data-greeting={t.greeting} data-wa={whatsapp} novalidate>
     <label for="service">{t.service}</label>
     <select id="service">{services.map(s=><option value={s.id}>{t.offers[s.id][0]}</option>)}{t.other.map(name=><option>{name}</option>)}</select>
-    <datalist id="cities">{cities.map(c=><option value={c.name}/>)}</datalist>
+    <datalist id="cities">{featuredCities.map(c=><option value={c.name}/>)}</datalist>
     <div class="route">
      {['from','to'].map((field,i)=><div>
       <label for={field}>{i?t.to:t.from}</label>

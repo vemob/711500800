@@ -230,5 +230,18 @@
       800,
       1440
     ]
+  },
+  "la-zenia": {
+    "file": "La_Zenia_Boulevard_(49287363646).jpg",
+    "author": "Kent Wang",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "width": 4032,
+    "height": 3024,
+    "widths": [
+      440,
+      800,
+      1440
+    ]
   }
 }

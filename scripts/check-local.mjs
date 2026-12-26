@@ -11,8 +11,10 @@ const titles = new Set(), descriptions = new Set(), paragraphs = new Set();
 assert.doesNotMatch(read('_headers'), /X-Robots-Tag:.*noindex/i);
 assert.doesNotMatch(read('robots.txt'), /Disallow:\s*\//i);
 assert(read('robots.txt').includes('Sitemap: ' + site + '/sitemap.xml'));
-assert.equal(slugs.length, 18);
-assert.equal(sitemap.match(/<loc>/g)?.length, 30);
+const featured = slugs.filter(slug => slug !== 'almoradi');
+assert(slugs.includes('almoradi') && featured.includes('la-zenia'));
+assert.equal(featured.length, 18);
+assert.equal(sitemap.match(/<loc>/g)?.length, 12 + slugs.length);
 
 for (const page of paths) {
   if (!page.endsWith('.html')) continue;
@@ -36,9 +38,10 @@ for (const slug of slugs) {
   const route = '/transporte/' + slug + '/';
   const page = read(route.slice(1) + 'index.html');
   for (const prefix of ['', 'en/', 'uk/', 'fr/']) {
-    assert(read(prefix + 'index.html').includes('href="' + route + '"'), prefix + route);
+    const html = read(prefix + 'index.html');
+    assert.equal(html.includes('href="' + route + '"'), featured.includes(slug), prefix + route);
+    assert.equal(html.includes('data-city="' + page.match(/<h1>CargaTaxi en (.+?) <span>/)[1] + '"'), featured.includes(slug));
   }
-  assert(read('index.html').includes('data-city="' + page.match(/<h1>CargaTaxi en (.+?) <span>/)[1] + '"'));
   assert(sitemap.includes('<loc>' + site + route + '</loc>'));
   assert(page.includes('rel="canonical" href="' + site + route + '"'));
   assert.equal(page.match(/<h1\b/g)?.length, 1);

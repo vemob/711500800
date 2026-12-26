@@ -46,7 +46,7 @@
     "heading": "Compras a lo largo de la N-332",
     "text": [
       "La N-332 recorre el municipio y comunica Torrevieja con @guardamar-del-segura@. Cuando alguien vende un aparato en esa zona y el comprador vive en La Mata, es útil acordar primero cuándo se puede retirar. Para calcular el porte, dinos si el vendedor lo entregará en la planta baja o si hay que sacarlo del piso.",
-      "Hacia el sur, también puedes consultarnos una compra en @orihuela@, especialmente si el comercio está en Orihuela Costa, o una entrega en @pilar-de-la-horadada@. Ten a mano el justificante para consultar el número de bultos y la fecha. Para el primer mensaje evita enviar datos de pago o documentos personales que no sean necesarios."
+      "Hacia el sur, también puedes consultarnos una compra en @la-zenia@, en Orihuela Costa, o una entrega en @pilar-de-la-horadada@. Ten a mano el justificante para consultar el número de bultos y la fecha. Para el primer mensaje evita enviar datos de pago o documentos personales que no sean necesarios."
     ]
   },
   "sample": "Quiero llevar una lavadora desde una tienda de Torrevieja a un apartamento de La Mata. El portal tiene tres peldaños y después hay ascensor. Puedo recibirla entre la entrega de las llaves y la llegada del instalador. ¿Revisamos la fecha?",
@@ -66,7 +66,7 @@
   ],
   "near": [
     "guardamar-del-segura",
-    "orihuela",
+    "la-zenia",
     "pilar-de-la-horadada"
   ],
   "tips": [

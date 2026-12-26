@@ -26,6 +26,7 @@ export const cities = [
   { name: 'Santa Pola', region: 'alicante', lat: 38.1923, lon: -0.5555, tx: 620, ty: 190 },
   { name: 'Elche', region: 'alicante', lat: 38.2653, lon: -0.6988, tx: 478, ty: 127 },
   { name: 'Alicante', region: 'alicante', lat: 38.3437, lon: -0.4882, tx: 608, ty: 66 },
+  { name: 'La Zenia', region: 'alicante', lat: 37.9245, lon: -0.72524, tx: 540, ty: 418 },
   { name: 'Almoradí', region: 'alicante', lat: 38.1097, lon: -0.7894, tx: 426, ty: 204 },
 ].map((city) => ({
   ...city,
@@ -33,5 +34,8 @@ export const cities = [
   x: Math.round(420 + (city.lon + 0.83) * 655),
   y: Math.round(370 + (mercator(37.977) - mercator(city.lat)) * 655),
 }));
+
+// Keep published guides accessible even when they leave the home map and directory.
+export const featuredCities = cities.filter(city => city.slug !== 'almoradi');
 
 export const cityPath = (slug: string) => '/transporte/' + slug + '/';
