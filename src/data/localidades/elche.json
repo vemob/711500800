@@ -1,0 +1,77 @@
+{
+  "title": "Transporte de mercancías y muestrarios en Elche",
+  "headline": "Del taller al punto de venta",
+  "description": "Lleva muestrarios, cajas de calzado y expositores desde Elche con CargaTaxi. Portes para comercios, oficinas y viviendas del Baix Vinalopó.",
+  "teaser": "Muestrarios y pedidos entre talleres, oficinas y tiendas.",
+  "cta": "Detalla tu pedido de temporada",
+  "photo": "warehouse-loading",
+  "order": "esrl",
+  "alt": "Basílica de Santa María de Elche desde el Palacio de Altamira",
+  "intro": "CargaTaxi en Elche traslada muestrarios, cajas de producto y expositores entre talleres, almacenes y puntos de venta. Para preparar una presentación comercial puedes reunir las colecciones por destino y consultarnos el porte del material que ya está listo.",
+  "local": {
+    "heading": "Una ciudad de palmeras y de calzado",
+    "text": [
+      "La basílica de Santa María, el Palacio de Altamira y los huertos del Palmeral sitúan el centro histórico de Elche. Al cruzar el Vinalopó, barrios como Carrús tienen su propia actividad comercial. Más allá del casco urbano, en el entorno de Torrellano, Elche Parque Empresarial reúne oficinas, almacenes y firmas relacionadas con el sector del calzado.",
+      "Una misma marca puede tener su tienda en el centro y el producto en una nave. Al solicitar transporte de mercancías en Elche, comprueba dónde está preparado el pedido y quién tiene permiso para entregarlo. Si dispones de un número de expedición, indica que existe y averigua si hay que presentarlo en recepción antes de acercarse a la zona de carga."
+    ]
+  },
+  "example": {
+    "heading": "Cómo preparar una colección para enseñarla fuera",
+    "text": [
+      "Un comercial va a enseñar dos líneas de calzado en una tienda. Parte del material son cajas con pares de muestra, pero también lleva un pequeño expositor, catálogos y paneles con acabados. Separa las piezas que se van a quedar en destino de las que deben volver al taller después de la presentación.",
+      "Numera las cajas por colección y comprueba cuánto mide el expositor cuando está preparado para viajar. Si la tienda tiene poco espacio de recepción, acuerda dónde dejar temporalmente el material. Un *inventario corto por colección* facilita entregar los bultos correctos y calcular qué volumen tendrás que recuperar si quieres consultar el viaje de vuelta."
+    ]
+  },
+  "services": {
+    "heading": "Lo que podemos trasladar desde Elche",
+    "cards": [
+      {
+        "id": "goods",
+        "heading": "Pedidos de calzado",
+        "text": "Cuenta las cajas exteriores que agrupan los pares. Para preparar la carga necesitamos las dimensiones de esos bultos, no las de cada caja de zapatos que llevan dentro."
+      },
+      {
+        "id": "boxes",
+        "heading": "Muestrarios y material gráfico",
+        "text": "Identifica los paquetes de cada colección y los tubos largos que contienen material de exposición. Indica si alguna pieza debe viajar plana para evitar dobleces."
+      },
+      {
+        "id": "move",
+        "heading": "Cambio de estudio",
+        "text": "Para trasladar una oficina de diseño, prepara una relación de mesas, sillas y cajoneras. Si hay maquinaria o equipos delicados, consulta sus características antes de incluirlos."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Desde Torrellano hasta el mostrador",
+    "text": [
+      "La N-340 y la A-7 son referencias para las conexiones entre Elche y @alicante@. Si el destino es una tienda de un centro comercial, consulta al responsable si los proveedores deben utilizar un acceso de servicio o una franja concreta. Pasa esa información al solicitar el presupuesto para poder encajarla con la salida del almacén.",
+      "Hacia @santa-pola@, la CV-865 enlaza el interior con el litoral. También atendemos consultas particulares para llevar muebles comprados en Elche a una vivienda de @guardamar-del-segura@. Si la retirada se hace en una tienda de la zona de L’Aljub, confirma dónde se entrega el pedido voluminoso y si todos sus componentes estarán disponibles al mismo tiempo."
+    ]
+  },
+  "sample": "Tenemos una colección preparada en Torrellano. Son cinco cajas exteriores, un panel rígido y dos expositores pequeños para una tienda. El almacén entrega por la mañana y el comprador recibe a primera hora de la tarde. ¿Podéis revisar el recorrido?",
+  "faq": [
+    {
+      "question": "¿Qué información os paso si el pedido aún se está cerrando?",
+      "answer": "Envía el número provisional de bultos y las dimensiones habituales. Confirma la cantidad final cuando expediciones termine de preparar el lote para revisar la propuesta."
+    },
+    {
+      "question": "¿Hace falta una cuenta de empresa para un envío puntual?",
+      "answer": "Puedes plantear un porte concreto por teléfono o WhatsApp. Cuéntanos qué vas a enviar, desde qué nave y quién va a recibirlo en el establecimiento."
+    },
+    {
+      "question": "¿Puedo consultar la devolución de los expositores vacíos?",
+      "answer": "Sí. Indica cuántos regresan, si se pliegan y en qué fecha podrás retirarlos. El volumen de vuelta puede cambiar bastante respecto al material de salida."
+    }
+  ],
+  "near": [
+    "alicante",
+    "santa-pola",
+    "guardamar-del-segura"
+  ],
+  "tips": [
+    "Coméntanos si el equipo comercial se desplaza por separado. Revisar la hora prevista de recepción permite coordinar la entrega del muestrario con la llegada de quien va a presentarlo.",
+    "Distribuimos el material en la furgoneta teniendo en cuenta la estabilidad del conjunto. Si hay paneles con acabados impresos, indica qué caras necesitan quedar libres de presión.",
+    "Retiramos los bultos en el punto pactado con tu taller y los entregamos en el destino acordado. Para una presentación dentro de una tienda, identifica al responsable de recepción."
+  ]
+}

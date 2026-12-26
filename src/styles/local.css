@@ -1,0 +1,98 @@
+.localHero { background: linear-gradient(115deg,#121b26,#233243); padding-bottom:clamp(34px,5vw,84px) }
+.crumbs,.localActions,.localBanner .wrap,.serviceCard>div,.place h3,.questions summary,.sample,.routePanel a,.cityScene span {display:flex;align-items:center;gap:12px}
+.crumbs {padding:24px 0 34px;flex-wrap:wrap;font-size:.81rem;gap:6px;color:#cad3dd}
+.crumbs a:hover,.creditsLocal a,.opening figcaption a:hover {text-decoration:underline}
+.crumbs span {color:white}
+.opening,.story,.questions {display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:32px}
+.local h1 {margin:0 0 20px;letter-spacing:-.05em;line-height:1.04;font-size:clamp(2.15rem,6.6vw,4.75rem);font-weight:850;text-wrap:balance}
+.local h1 span {color:#ffd7da;display:block;font-size:.61em;line-height:1.14;margin-top:12px;letter-spacing:-.03em}
+.opening p {margin-bottom:10px;font-size:clamp(1rem,1.25vw,1.22rem);max-width:57ch}
+.opening .phone {font-size:clamp(1.25rem,1.85vw,1.85rem);letter-spacing:.01em}
+.localActions {margin-top:16px;flex-wrap:wrap}
+.localActions .btn {padding:0 16px;gap:8px;font-size:.94rem}
+.localActions .outline svg {color:#63e69c}
+.opening figure {margin:0}
+.cityScene,.story picture,.place>div {position:relative;overflow:hidden;border-radius:var(--radius)}
+.cityScene {aspect-ratio:1.42}
+.cityScene span {position:absolute;bottom:16px;left:16px;max-width:calc(100% - 32px);font-size:.87rem;font-weight:750;border-radius:30px;background:#111b26e8;padding:9px 14px;gap:7px}
+.cityScene svg,.routePanel>svg {color:#ff8490}
+.opening figcaption,.creditsLocal {font-size:.73rem;color:#c1cbd6;margin-top:10px}
+.opening figcaption {text-align:right}
+.local h2,.nearby h2 {max-width:25ch;font-size:clamp(1.8rem,3vw,3rem)}
+.story picture {aspect-ratio:1.38}
+.story p:last-child,.sample p,.place p,.request p,.serviceCard p,.localBanner h2 {margin:0}
+.story p a {color:#a82031;text-decoration:underline;text-underline-offset:3px;font-weight:750}
+.story strong {color:var(--ink)}
+.story+.story {border-top:1px solid var(--line)}
+.localServices,.request {background:#fff}
+.localGrid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:clamp(16px,2vw,32px)}
+.serviceCard,.routePanel,.sample {border-radius:var(--radius);padding:clamp(20px,2.4vw,36px)}
+.serviceCard {background:var(--paper);border:1px solid #e6e8eb;transition:transform .24s,border-color .24s}
+.serviceCard>div,.place h3,.questions summary,.localBanner .wrap {justify-content:space-between}
+.serviceCard>div,.strengths svg,.sample svg {color:var(--red)}
+.serviceCard h3,.strengths h3,.place h3 {margin:18px 0 10px}
+.serviceCard p,.strengths p,.place p {font-size:.96rem}
+.routePanel {background:linear-gradient(125deg,#253446,#141d28)}
+.routePanel h3 {font-size:1.6rem;margin:14px 0 22px}
+.routePanel a {border-top:1px solid #ffffff36;min-height:56px;font-weight:700}
+.routePanel a svg:last-child {margin-left:auto}
+.localBanner {padding-block:clamp(32px,4vw,72px);background:linear-gradient(110deg,#991e30,#c52d3c)}
+.localBanner .wrap {flex-wrap:wrap;gap:24px}
+.localBanner .eyebrow:before {background:#fff}
+.localBanner .red {background:white;color:#951c2b}
+.localBanner .localActions {margin:0}
+.localBanner .outline svg {color:white}
+.sample {margin-top:32px;background:#f3f5f7;gap:18px;align-items:flex-start}
+.sample h2 {font-size:1.25rem;max-width:none;margin-bottom:10px}
+.questions {align-items:start;padding-bottom:0}
+.questions h2 {margin-bottom:0}
+.questions details {border-top:1px solid #c9cfd6}
+.questions details:last-child {border-bottom:1px solid #c9cfd6}
+.questions summary {font-weight:800;line-height:1.4;padding:20px 0;font-size:1.04rem}
+.questions summary svg {color:var(--red);transition:transform .2s}
+.questions details[open] svg {transform:rotate(45deg)}
+.nearby h2 {max-width:34ch}
+.place {display:block}
+.place>div {aspect-ratio:2}
+.place img {transition:transform .4s}
+.place svg {color:#ff8490}
+.creditsLocal {margin-top:32px;line-height:1.8}
+.creditsLocal summary {width:fit-content;padding:9px 0}
+.creditsLocal summary:after {content:'+';padding-left:10px}
+.creditsLocal[open] summary:after {content:'−'}
+@media (hover:hover) {
+ .serviceCard:hover {transform:translateY(-4px);border-color:#dc8790}
+ .place:hover img {transform:scale(1.045)}
+ .place:hover h3,.routePanel a:hover {color:#ff9ea9}
+}
+@media (max-width:540px) {
+ .opening>div {display:flex;flex-direction:column;align-items:flex-start}
+ .opening p {order:1;margin:18px 0 0}
+ .opening h1 {margin-bottom:10px}
+ .opening .localActions {width:100%;margin-top:10px}
+ .opening .eyebrow {font-size:.72rem}
+ .localActions {display:grid;grid-template-columns:1fr;gap:9px}
+ .localActions .btn {min-height:48px}
+ .localBanner .localActions {width:100%}
+ .crumbs {padding:18px 0 26px;font-size:.76rem}
+ .sample {display:grid;gap:12px}
+}
+@media (min-width:900px) {
+ .opening,.story,.questions {grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,94px)}
+ .local h1 {font-size:clamp(2.7rem,4.2vw,4.8rem)}
+ .cityScene {aspect-ratio:1.1}
+ .story.reverse>div {order:2}
+ .story.e:not(.reverse) picture {order:-1}
+ .story.l.reverse>div {order:0}
+ .story.l picture {aspect-ratio:1.55}
+ .questions {grid-template-columns: .8fr 1.2fr}
+}
+@media (min-width:800px) {
+ .localGrid:has(> :nth-child(3)) {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:no-preference) {
+ @supports (animation-timeline:view()) {
+  .story picture,.serviceCard,.place>div,.sample {animation:local-rise linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+  @keyframes local-rise {from{translate:0 14px;opacity:.65}to{translate:0 0;opacity:1}}
+ }
+}

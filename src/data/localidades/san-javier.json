@@ -1,0 +1,77 @@
+{
+  "title": "Transporte y recogida de muebles en San Javier",
+  "headline": "Portes de tienda a casa",
+  "description": "¿Has comprado un sofá en San Javier? CargaTaxi recoge muebles, electrodomésticos y cajas y organiza la entrega en tu domicilio o negocio.",
+  "teaser": "Compras voluminosas y entregas en el Campo de Cartagena.",
+  "cta": "Cuéntanos qué has comprado",
+  "photo": "furniture-transport",
+  "order": "lser",
+  "alt": "Fachada del Ayuntamiento de San Javier y explanada de acceso",
+  "intro": "CargaTaxi en San Javier recoge tus compras voluminosas y las lleva hasta donde las necesitas. Si ya tienes elegido un sofá, una lavadora o una mesa para el comedor, podemos preparar el porte antes de que salgas de la tienda.",
+  "local": {
+    "heading": "Una compra, dos direcciones y una fecha",
+    "text": [
+      "El Ayuntamiento y la iglesia de San Francisco Javier sitúan el centro de San Javier. Las tiendas a las que acudes para amueblar una vivienda pueden estar bastante más lejos, por ejemplo, en el entorno del centro comercial Dos Mares. Para una recogida en un comercio conviene distinguir la dirección del escaparate de la entrada por la que se retiran los pedidos.",
+      "Si te han dado un resguardo, busca el apartado de *recogida de mercancías*. ¿Hay que llamar al llegar? ¿El pedido saldrá en una sola pieza o en varios paquetes? Anota también si te exigen estar presente. Con esos datos podemos acordar la recogida y calcular cuándo tendrá sentido que alguien esté en casa para abrir."
+    ]
+  },
+  "example": {
+    "heading": "Antes de elegir el sofá, mide la vuelta de la escalera",
+    "text": [
+      "Imagina un sofá con chaise longue para un piso del centro. Has medido la pared y queda sitio de sobra junto al balcón. La duda aparece en el rellano, donde la escalera cambia de dirección y hay un radiador. Haz una foto desde el último peldaño y otra desde la puerta del piso. Mide el espacio libre entre la barandilla y la pared.",
+      "Pregunta al vendedor qué módulos vienen separados y cuánto mide el mayor *con su embalaje*. Puede que los cojines y las patas vengan aparte. Saberlo ayuda a prever tanto el espacio en la Mercedes Sprinter como la forma de entrar en la vivienda. En CargaTaxi protegemos los muebles y sujetamos la carga para que las piezas viajen estables."
+    ]
+  },
+  "services": {
+    "heading": "Qué podemos recoger por ti",
+    "cards": [
+      {
+        "id": "shop",
+        "heading": "Pedidos en tienda",
+        "text": "Un escritorio puede salir del almacén en dos cajas largas y una pequeña. Pide la relación de paquetes para identificar el pedido completo al organizar la retirada."
+      },
+      {
+        "id": "appliances",
+        "heading": "Electrodomésticos",
+        "text": "Para llevar una lavadora a una galería necesitamos saber si se entra desde la cocina o por un patio. Indica si hay escalones después del ascensor."
+      },
+      {
+        "id": "goods",
+        "heading": "Material para tu local",
+        "text": "Si cambias el mobiliario de una tienda, separa las estanterías del género que sigue a la venta. Podemos acordar el traslado de los bultos preparados fuera de tu momento de mayor actividad."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Del casco urbano a la orilla del Mar Menor",
+    "text": [
+      "En un encargo con destino en @santiago-de-la-ribera@, la dirección puede incluir San Javier como municipio aunque la puerta esté junto a la playa. Escribe la localidad tal como aparece en el pedido y añade la calle de acceso. Así evitamos confundir una entrega en el núcleo urbano con otra en la costa.",
+      "Para continuar hacia @san-pedro-del-pinatar@ o bajar a @los-alcazares@, la AP-7 sirve de referencia regional. El tramo que más información nos pide suele ser el último. Si la vivienda está en una urbanización con varias entradas, indica cuál conduce al portal y si hace falta que alguien abra la barrera. Puedes enviar la ubicación por WhatsApp después de la primera consulta."
+    ]
+  },
+  "sample": "Hola, necesito retirar un sofá en dos módulos en San Javier y llevarlo a un primero con ascensor. La tienda entrega por almacén el viernes por la mañana. Tengo las medidas de las dos cajas y una foto del rellano. ¿Podemos concretar la recogida?",
+  "faq": [
+    {
+      "question": "¿Puedo pedir precio antes de pagar la compra?",
+      "answer": "Sí. Pasa la ficha del producto, las direcciones previstas y la planta de entrega. Si aún desconoces las medidas del embalaje, coméntalo para saber qué dato queda por confirmar."
+    },
+    {
+      "question": "¿Qué ocurre si el pedido se retrasa?",
+      "answer": "Avísanos en cuanto cambie la fecha de disponibilidad. Revisaremos contigo cuándo se puede hacer el porte antes de que vuelvas a concertar la retirada con el comercio."
+    },
+    {
+      "question": "¿Hace falta una mudanza completa para contrataros?",
+      "answer": "Puedes pedir el traslado de una sola pieza. Una mesa que has comprado a un particular también puede recogerse en su casa y entregarse en la tuya."
+    }
+  ],
+  "near": [
+    "santiago-de-la-ribera",
+    "san-pedro-del-pinatar",
+    "los-alcazares"
+  ],
+  "tips": [
+    "Desde la propia tienda puedes llamarnos con la ficha delante. Si falta un dato sobre la retirada, todavía tendrás al vendedor cerca para consultarlo.",
+    "Al organizar la carga distinguimos las piezas tapizadas de los paquetes rígidos. Dinos si alguna parte del sofá viene sin envolver para prever su protección.",
+    "Concretamos dónde recoger el pedido y hasta qué punto llevarlo en tu casa. Te explicamos el alcance del porte antes de que aceptes el presupuesto."
+  ]
+}

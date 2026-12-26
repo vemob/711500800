@@ -1,0 +1,77 @@
+{
+  "title": "Transporte de cajas y muebles en Guardamar del Segura",
+  "headline": "Portes para estrenar vivienda",
+  "description": "Organiza tus cajas, estanterías y muebles con CargaTaxi en Guardamar del Segura. Entregas desde el centro hasta los apartamentos de la playa.",
+  "teaser": "Cajas, estanterías y enseres para instalarte junto al mar.",
+  "cta": "Haz la lista de tu primer viaje",
+  "photo": "loading-boxes",
+  "order": "elrs",
+  "alt": "Muralla del castillo de Guardamar y casco urbano frente al mar",
+  "intro": "CargaTaxi en Guardamar del Segura te permite instalarte por etapas. Si todavía estás decidiendo la distribución del piso, podemos llevar primero las cajas y los muebles imprescindibles y estudiar el resto cuando hayas tomado las medidas de cada habitación.",
+  "local": {
+    "heading": "Entre el castillo, la pinada y el mar",
+    "text": [
+      "Desde el castillo se aprecia cómo desciende el casco urbano hacia la costa. Al norte, el parque Alfonso XIII forma parte del paisaje de dunas y pinos próximo a la desembocadura del Segura. El parque Reina Sofía y la playa Centro son referencias cercanas al paseo y a las calles donde se concentran apartamentos y comercios.",
+      "Al planificar un traslado, ten en cuenta los desniveles. La planta que se ve desde una fachada puede no coincidir con la entrada que vas a utilizar por la otra calle. Pregunta por el acceso al ascensor y si hay escalones intermedios. En la zona de La Roqueta también ayuda saber cuál de las entradas del residencial queda junto a tu escalera."
+    ]
+  },
+  "example": {
+    "heading": "Una biblioteca que viaja por partes",
+    "text": [
+      "Los libros son un buen ejemplo de por qué el número de cajas cuenta solo una parte de la historia. Una caja grande llena de novelas puede costar mucho de levantar. Reparte los volúmenes en cajas pequeñas y resistentes y señala cuáles llevan libros. Para recomponer tu biblioteca, numera los paquetes según la balda de la que salen.",
+      "Si también trasladas la estantería, comprueba cómo está unida a la pared y qué preparación necesita para quedar lista el día del porte. Anota la longitud de los laterales y cuántas baldas van sueltas. Cuando llegues al piso nuevo te resultará útil tener *las piezas de la estantería accesibles* antes de empezar a abrir las cajas."
+    ]
+  },
+  "services": {
+    "heading": "Cómo agrupar el contenido de tu casa",
+    "cards": [
+      {
+        "id": "boxes",
+        "heading": "Libros y documentos",
+        "text": "Usa una referencia corta por estancia y otra por número de caja. Puedes guardar en el móvil una lista más detallada sin pegarla al exterior."
+      },
+      {
+        "id": "furniture",
+        "heading": "Estantes y librerías",
+        "text": "Distingue los paneles largos de las baldas pequeñas. Si los herrajes ya están separados, identifica la bolsa que corresponde a cada conjunto de muebles."
+      },
+      {
+        "id": "move",
+        "heading": "Primer día en casa",
+        "text": "Reserva una caja con lo imprescindible para pasar la noche. Explícanos si quieres localizarla en cuanto lleguemos para tenerla en cuenta al preparar la carga."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "De la Vega Baja a las playas de Guardamar",
+    "text": [
+      "La carretera N-332 conecta Guardamar con @santa-pola@ hacia el norte y con @torrevieja@ al sur. Si guardas parte de tus pertenencias en un trastero de otra localidad, averigua su horario y si se accede mediante llave, código o acompañamiento del titular. Coméntanos el procedimiento sin incluir claves privadas en la solicitud.",
+      "Para una mudanza que empieza en @orihuela@ y termina cerca de la playa, envía el inventario por grupos. Puedes adjuntar una foto general de cada habitación y otra de los objetos más grandes. En CargaTaxi revisamos contigo el volumen previsto, cómo se accede a las dos viviendas y la fecha que necesitas para instalarte."
+    ]
+  },
+  "sample": "Estoy preparando una mudanza a Guardamar del Segura. Tengo dieciséis cajas pequeñas de libros, dos estanterías separadas en paneles y varias bolsas de ropa. La calle de abajo tiene entrada directa al ascensor. ¿Podemos organizar un primer viaje con eso?",
+  "faq": [
+    {
+      "question": "¿Me sirve contar cajas de tamaños diferentes juntas?",
+      "answer": "Para orientarnos es mejor agruparlas por dimensiones. Añade el peso aproximado de una de las más densas para distinguir las de libros de las de ropa."
+    },
+    {
+      "question": "¿Qué pasa si la librería sigue fijada a la pared?",
+      "answer": "Aclara cómo estará preparada en la fecha acordada. El presupuesto de transporte no presupone trabajos en la pared ni el desmontaje de estructuras."
+    },
+    {
+      "question": "¿Podéis llevar cajas que ya tengo en un guardamuebles?",
+      "answer": "Estudiaremos la retirada si tienes autorización de acceso. Confirma la planta del trastero, el recorrido hasta la salida y si hay un ascensor de carga disponible."
+    }
+  ],
+  "near": [
+    "santa-pola",
+    "torrevieja",
+    "orihuela"
+  ],
+  "tips": [
+    "Puedes consultar el transporte antes de terminar de embalar la biblioteca. Cuando cierres la última caja, actualiza el recuento para que podamos confirmar el volumen previsto.",
+    "Aseguramos las cajas para que se mantengan estables junto a los paneles de la librería. Coméntanos si trasladarás también puertas de cristal o elementos decorativos delicados.",
+    "Acordamos el recorrido desde el punto de recogida hasta la vivienda. Explica si la entrada que da al paseo conduce a un vestíbulo diferente del que tiene ascensor."
+  ]
+}

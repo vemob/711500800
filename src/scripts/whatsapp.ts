@@ -17,7 +17,7 @@ export function initQuote(form: HTMLFormElement) {
   document.querySelectorAll<HTMLElement>('[data-service]').forEach((link) => {
     link.addEventListener('click', () => (service.value = link.dataset.service!));
   });
-  document.querySelector('#use-city')!.addEventListener('click', () => {
+  document.querySelector('#use-city')?.addEventListener('click', () => {
     from.value = document.querySelector<HTMLInputElement>('#city')!.value;
     validate(from);
   });

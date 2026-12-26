@@ -1,0 +1,77 @@
+{
+  "title": "Transporte de mercancías y mudanzas en Murcia",
+  "headline": "Logística para el comercio urbano",
+  "description": "Desde Espinardo hasta el barrio del Carmen, CargaTaxi traslada mobiliario, pedidos y oficinas en Murcia. Pide precio con origen, destino y volumen.",
+  "teaser": "Mercancías, despachos y pisos a ambos lados del Segura.",
+  "cta": "Calcula el traslado de tu oficina",
+  "photo": "loading-boxes",
+  "order": "slre",
+  "alt": "Puente Viejo sobre el río Segura en Murcia",
+  "intro": "CargaTaxi en Murcia te ayuda a mover tu negocio mientras sigues atendiendo a tus clientes. Trasladamos mesas de trabajo, archivos en cajas y mercancía preparada. También puedes llamarnos si cambias de piso o necesitas recoger una compra grande.",
+  "local": {
+    "heading": "El Segura como punto de referencia",
+    "text": [
+      "Al sur del Puente Viejo se encuentra el barrio del Carmen, con el jardín de Floridablanca y el entorno de la estación. Al otro lado del río, la Gran Vía y las calles que desembocan en la plaza de Santo Domingo concentran tiendas, oficinas y actividad peatonal. Un traslado corto entre estas zonas puede incluir dos tipos de edificio muy diferentes.",
+      "Cuando pidas transporte en Murcia, fíjate en el recorrido interior de ambos inmuebles. Un despacho puede tener acceso desde una galería que se cierra al terminar la jornada. Otro quizá comparta un ascensor con los vecinos. Pregunta en administración si hace falta reservarlo y qué acceso se utiliza para llevar material a las oficinas."
+    ]
+  },
+  "example": {
+    "heading": "Un despacho que cambia de barrio",
+    "text": [
+      "Un estudio se traslada desde el Carmen a Espinardo. Los tres puestos parecen idénticos, pero una mesa tiene un ala lateral, otra está unida a una cajonera y la tercera lleva un tablero de una sola pieza. En vez de apuntar solamente «tres mesas», envíanos una fotografía de cada modelo y la longitud de los tableros.",
+      "Asigna una letra a cada puesto y repítela en las cajas que le corresponden. Puedes marcar los archivos por departamento sin escribir información personal en el exterior. Separa lo que necesitas seguir utilizando mientras dura el cambio. Con *un inventario por puestos* resulta más sencillo comprobar al llegar si cada conjunto está completo y qué debe quedar accesible para volver al trabajo."
+    ]
+  },
+  "services": {
+    "heading": "Qué necesitas mover hoy",
+    "cards": [
+      {
+        "id": "goods",
+        "heading": "Pedidos de comercio",
+        "text": "Si vendes artículos que no caben en un turismo, consulta una entrega desde tu almacén al domicilio del comprador. Te pediremos el volumen y el horario de recepción."
+      },
+      {
+        "id": "move",
+        "heading": "Mobiliario de oficina",
+        "text": "Las sillas con ruedas y respaldo alto ocupan espacio aunque pesen poco. Cuenta cuántas viajan montadas y si hay biombos o paneles que requieran especial atención."
+      },
+      {
+        "id": "boxes",
+        "heading": "Enseres de estudiantes",
+        "text": "Una habitación en Espinardo puede resolverse con cajas, maletas y una silla. Enumera también los objetos largos, como un perchero de pie o una lámpara."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Cuando la mercancía sale de la capital",
+    "text": [
+      "La A-7 conecta el entorno de Murcia con la Vega Baja y la A-30 permite continuar hacia @cartagena@. Un pedido que se prepara en un polígono puede salir por una puerta distinta a la de atención al público. Incluye la razón comercial de la nave, su número y las instrucciones de entrada que te facilite el proveedor.",
+      "Si el cliente está en @orihuela@, confirma si espera la mercancía en el casco urbano o en la costa. Para una segunda vivienda en @san-javier@ quizá solo disponga de unas horas para recibirla. Cuéntanos qué parte del horario es fija y cuál se puede ajustar. El contacto directo con CargaTaxi permite resolver esas cuestiones antes de cerrar el precio."
+    ]
+  },
+  "sample": "Cambiamos de oficina en Murcia. Tenemos tres tableros de diferentes medidas, seis sillas, dos cajoneras y doce cajas de archivo. El edificio nuevo tiene montacargas de uso compartido. ¿Qué franja os propongo para coordinar la reserva con administración?",
+  "faq": [
+    {
+      "question": "¿Puedo consultar el precio por una parte de la oficina?",
+      "answer": "Claro. Delimita el encargo indicando los puestos que se trasladan ahora y lo que se queda. Si necesitas una segunda fase podemos estudiarla por separado."
+    },
+    {
+      "question": "¿Recogéis pedidos en el polígono Industrial Oeste?",
+      "answer": "Consúltanos la dirección de la nave, la hora de expedición y el tipo de mercancía. Con esa información podemos valorar el traslado a Murcia o a otra localidad."
+    },
+    {
+      "question": "¿Qué hago si el comprador vive en un tercero sin ascensor?",
+      "answer": "Pídele que confirme la anchura de la escalera y si hay giros cerrados. Es mejor conocer ese recorrido antes de ofrecerle una fecha para la entrega."
+    }
+  ],
+  "near": [
+    "cartagena",
+    "orihuela",
+    "san-javier"
+  ],
+  "tips": [
+    "Háblanos de los puestos que tienen que estar operativos primero. Revisar la secuencia del traslado con una persona de tu oficina evita confundir muebles que se parecen.",
+    "Protegemos el mobiliario y fijamos los bultos para el desplazamiento. Si algún paquete contiene equipos informáticos, comunica sus necesidades de manejo antes de incluirlo en la carga.",
+    "Puedes contratar el cambio de oficina con recogida en el despacho actual y entrega en la nueva dirección. Definimos las tareas de carga y descarga para ambas sedes."
+  ]
+}

@@ -154,7 +154,7 @@
 .map-key,
 .map-key span,
 .pick > div,
-.directory button {
+.directory a {
   display: flex;
   align-items: center;
 }
@@ -201,8 +201,7 @@
 .pick > div {
   gap: 12px;
 }
-.pick svg,
-.directory button[aria-pressed='true'] svg {
+.pick svg {
   color: #ff737f;
 }
 .pick .btn svg {
@@ -237,18 +236,12 @@
   padding: 0;
   margin: 0;
 }
-.province li {
-  padding: 0;
-}
-.province li::before {
-  display: none;
-}
-.directory button {
+.directory a {
   width: 100%;
   height: 100%;
   padding: 9px 10px;
   justify-content: space-between;
-  gap: 4px;
+  gap: 6px;
   border-radius: 8px;
   min-height: 46px;
   color: #eff3f7;
@@ -262,14 +255,15 @@
     border-color 0.2s,
     background 0.2s;
 }
-.directory button svg {
+.directory a svg {
   color: #a7b3c2;
 }
-.directory button[aria-pressed='true'] {
-  background: #442934;
-  border-color: #ec5766;
-  font-weight: 800;
-  box-shadow: inset 3px 0 #ed465a;
+.directory a span { flex: 1; text-wrap: balance; }
+.directory a svg:first-child { color: #ff8490; }
+.directory a svg:last-child { transition: transform .2s; }
+.province li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 380px), (min-width: 600px) and (max-width: 760px), (min-width: 960px) and (max-width: 1170px) {
+  .directory a svg:first-child { display: none; }
 }
 .national {
   margin-top: clamp(38px, 4vw, 70px);
@@ -301,8 +295,13 @@
   color: #ff727e;
 }
 @media (hover: hover) {
-  .directory button:hover {
+  .directory a:hover {
+    background: #354456;
     border-color: #f18793;
+  }
+  .directory a:hover svg:last-child {
+    color: white;
+    transform: translate(2px,-2px);
   }
   .town-pin:hover .halo {
     opacity: 0.6;
@@ -339,7 +338,7 @@
   .major text {
     font-size: 26px;
   }
-  .directory button {
+  .directory a {
     padding: 12px;
   }
   .map-key {
@@ -381,7 +380,7 @@
   .province {
     margin-top: clamp(24px, 2.25vw, 40px);
   }
-  .directory button {
+  .directory a {
     min-height: clamp(46px, 4vw, 64px);
   }
 }
@@ -393,12 +392,12 @@
   .town-pin text {
     font-size: 23px;
   }
-  .directory button {
+  .directory a {
     padding: 9px;
   }
 }
 @media (min-width: 1440px) {
-  .directory button {
+  .directory a {
     padding: 14px 16px;
   }
   .province ul {

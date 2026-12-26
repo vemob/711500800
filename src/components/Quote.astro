@@ -5,7 +5,7 @@ import {company, tel, whatsapp} from '../data/company';
 import {translations,type Lang,home} from '../i18n';
 import {Phone} from '@lucide/astro';
 import WhatsApp from './WhatsApp.astro';
-const {lang}=Astro.props as {lang:Lang};
+const {lang,origin}=Astro.props as {lang:Lang;origin?:string};
 const t=translations[lang];
 ---
 <section class="section" id="presupuesto">
@@ -22,7 +22,7 @@ const t=translations[lang];
     <div class="route">
      {['from','to'].map((field,i)=><div>
       <label for={field}>{i?t.to:t.from}</label>
-      <input id={field} required maxlength="140" placeholder={i?'Cartagena':'San Javier'} list="cities" aria-describedby={field+'-error'} />
+      <input id={field} value={i ? undefined : origin} required maxlength="140" placeholder={i?'Cartagena':'San Javier'} list="cities" aria-describedby={field+'-error'} />
       <small role="alert" id={field+'-error'}></small>
      </div>)}
     </div>

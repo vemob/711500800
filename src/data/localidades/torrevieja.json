@@ -1,0 +1,77 @@
+{
+  "title": "Transporte de electrodomésticos y muebles en Torrevieja",
+  "headline": "Portes para equipar tu piso",
+  "description": "¿Lavadora nueva en Torrevieja o La Mata? CargaTaxi organiza la recogida y el transporte hasta tu vivienda. Consulta también portes de muebles y cajas.",
+  "teaser": "Electrodomésticos y entregas en edificios de apartamentos.",
+  "cta": "Comprueba el recorrido hasta la cocina",
+  "photo": "moving-fridge",
+  "order": "selr",
+  "alt": "Paseo marítimo de Torrevieja al anochecer",
+  "intro": "CargaTaxi en Torrevieja recoge tu lavadora, frigorífico o mueble de cocina y organiza el traslado al piso. Si vas a equipar una vivienda de alquiler entre dos estancias, dinos en qué momento tendrás acceso y qué compras están listas para retirar.",
+  "local": {
+    "heading": "Una ciudad que se extiende por la costa",
+    "text": [
+      "El paseo Juan Aparicio enlaza el entorno del dique de Levante con la zona de la playa del Cura. Más al norte quedan Los Locos y La Mata. Muchas direcciones conocidas por quienes pasan aquí el verano se explican con el nombre de una playa. Para pedir un porte conviene distinguir entre la fachada del paseo y la calle donde se encuentra el portal.",
+      "Torrevieja también crece hacia el interior, en dirección a las lagunas. Un pedido para una urbanización de esa zona puede llevar el mismo nombre de municipio que un piso del centro. Incluye la ubicación de la entrada, los datos de la fase si la hay y una indicación sobre el espacio disponible para acercar la furgoneta."
+    ]
+  },
+  "example": {
+    "heading": "El hueco de la lavadora es solo una medida",
+    "text": [
+      "Has encontrado un modelo que cabe bajo la encimera. Antes de encargar la entrega, consulta cuánto mide el aparato embalado y sigue el recorrido desde el portal. Quizá tengas que cruzar dos puertas de ascensor, pasar junto al frigorífico y girar hacia una galería que se cierra con una corredera. Mide la abertura que queda al abrirla por completo.",
+      "Si la lavadora viene de tu vivienda anterior, consulta las instrucciones de transporte del fabricante y deja resuelta la desconexión antes de la recogida. Dinos si conserva el embalaje original. El trabajo que acordamos contigo es el *traslado del electrodoméstico*. Si necesitas instalación, coordínala con el profesional que vaya a realizarla una vez recibido el aparato."
+    ]
+  },
+  "services": {
+    "heading": "Tres formas de completar una cocina",
+    "cards": [
+      {
+        "id": "appliances",
+        "heading": "Aparatos de gran tamaño",
+        "text": "Facilita el modelo o una foto de la ficha de medidas. Indica si el frigorífico tiene puertas o tiradores que sobresalen de la carcasa."
+      },
+      {
+        "id": "shop",
+        "heading": "Retirada de compras",
+        "text": "Si vas a recoger en una gran superficie, confirma la sección que expide el pedido. Puede que debas presentar una autorización para que otra persona lo retire."
+      },
+      {
+        "id": "furniture",
+        "heading": "Mesas y alacenas",
+        "text": "Cuenta las sillas plegables por separado y especifica si la mesa tiene extensiones. Un sobre de cristal debe identificarse antes de preparar el transporte."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Compras a lo largo de la N-332",
+    "text": [
+      "La N-332 recorre el municipio y comunica Torrevieja con @guardamar-del-segura@. Cuando alguien vende un aparato en esa zona y el comprador vive en La Mata, es útil acordar primero cuándo se puede retirar. Para calcular el porte, dinos si el vendedor lo entregará en la planta baja o si hay que sacarlo del piso.",
+      "Hacia el sur, también puedes consultarnos una compra en @orihuela@, especialmente si el comercio está en Orihuela Costa, o una entrega en @pilar-de-la-horadada@. Ten a mano el justificante para consultar el número de bultos y la fecha. Para el primer mensaje evita enviar datos de pago o documentos personales que no sean necesarios."
+    ]
+  },
+  "sample": "Quiero llevar una lavadora desde una tienda de Torrevieja a un apartamento de La Mata. El portal tiene tres peldaños y después hay ascensor. Puedo recibirla entre la entrega de las llaves y la llegada del instalador. ¿Revisamos la fecha?",
+  "faq": [
+    {
+      "question": "¿Podéis retirar mi vieja lavadora como residuo?",
+      "answer": "Nuestra propuesta es de transporte. Para desechar el aparato consulta el servicio de retirada del vendedor o el punto limpio que corresponda a tu domicilio."
+    },
+    {
+      "question": "¿Se puede llevar un aparato usado a otro piso?",
+      "answer": "Sí, podemos estudiar ese traslado. Cuéntanos si está preparado para salir y qué instrucciones de manejo tiene, además de las condiciones de ambos edificios."
+    },
+    {
+      "question": "¿Sirve una foto del portal para calcular el precio?",
+      "answer": "Ayuda mucho, pero necesitamos también las direcciones, el aparato concreto, las plantas y la fecha prevista. Añade una foto de la galería si el paso es estrecho."
+    }
+  ],
+  "near": [
+    "guardamar-del-segura",
+    "orihuela",
+    "pilar-de-la-horadada"
+  ],
+  "tips": [
+    "Habla con nosotros cuando el vendedor confirme la salida de almacén. Puedes comentar el horario del instalador para que valoremos el margen previsto antes de concertar el porte.",
+    "La posición y el embalaje del aparato importan tanto como el volumen. Aseguramos la carga siguiendo las condiciones de transporte que hayas comunicado y hayamos confirmado contigo.",
+    "Acordamos contigo el lugar de recogida y el punto de entrega en el apartamento. Si hay una galería de acceso complicado, revisamos ese último tramo antes del viaje."
+  ]
+}

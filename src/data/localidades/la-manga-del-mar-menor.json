@@ -1,0 +1,77 @@
+{
+  "title": "Portes y transporte en La Manga del Mar Menor",
+  "headline": "Entregas en urbanizaciones",
+  "description": "Indica el kilómetro de la Gran Vía, la urbanización y el bloque. CargaTaxi organiza el transporte de muebles y aparatos en La Manga del Mar Menor.",
+  "teaser": "Entregas por kilómetro, urbanización y bloque en La Manga.",
+  "cta": "Dinos en qué kilómetro estás",
+  "photo": "moving-fridge",
+  "order": "rles",
+  "alt": "La Manga entre los dos mares desde el mirador de Monte Blanco",
+  "intro": "CargaTaxi en La Manga del Mar Menor lleva electrodomésticos, muebles y cajas a tu apartamento. Para empezar a organizar la entrega nos vienen bien tres referencias que posiblemente conozcas de memoria. El kilómetro de la Gran Vía, el nombre de la urbanización y tu bloque.",
+  "local": {
+    "heading": "Una franja de tierra entre dos mares",
+    "text": [
+      "La Manga separa el Mediterráneo del Mar Menor y se reparte entre los municipios de Cartagena y San Javier. La Gran Vía recorre la franja longitudinalmente. Entre la entrada, la zona de la plaza Bohemia, el puente del Estacio y el extremo de Veneziola hay un buen número de edificios con accesos diferentes. La localidad por sí sola resulta poco precisa.",
+      "Si tu apartamento mira hacia la Cala del Pino, puede que la entrada de vehículos esté al otro lado de la parcela. Indica en qué sentido queda el desvío al llegar desde tierra firme. En los meses con más visitantes interesa consultar a la comunidad qué horarios reserva para las entregas y cómo se abre el recinto."
+    ]
+  },
+  "example": {
+    "heading": "El último tramo de un frigorífico",
+    "text": [
+      "Has comprado un frigorífico alto para sustituir el del apartamento. La ficha de la tienda recoge las medidas del aparato, pero al sacarlo del almacén todavía llevará cartón y protecciones. Comprueba las dimensiones del paquete y pregúntanos cómo preparar la entrega. También necesitamos conocer las indicaciones del fabricante para su transporte.",
+      "Mide la altura útil del ascensor, el ancho de la puerta y la distancia al fondo de la cabina. Sigue después el trayecto desde el rellano hasta la cocina. Una barra de desayuno puede estrechar el giro final. Con esos datos podemos valorar la entrada antes de que llegue la compra. *La consulta cubre el transporte*, así que acuerda aparte con tu proveedor la instalación o la retirada del aparato antiguo."
+    ]
+  },
+  "services": {
+    "heading": "Qué va en cada viaje",
+    "cards": [
+      {
+        "id": "appliances",
+        "heading": "Aparatos grandes",
+        "text": "Una lavadora y un frigorífico pueden salir de almacenes diferentes. Comprueba la referencia de recogida de cada uno y si estarán preparados el mismo día."
+      },
+      {
+        "id": "boxes",
+        "heading": "Menaje del apartamento",
+        "text": "Anota el número de cajas de platos y cristalería. Marca las que necesitan permanecer en una posición concreta y avisa si contienen objetos delicados."
+      },
+      {
+        "id": "furniture",
+        "heading": "Muebles de terraza",
+        "text": "Si el destino es un ático, revisa si el ascensor llega a la planta de la terraza o queda un último tramo de escalera."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Cómo llegar desde el continente",
+    "text": [
+      "El acceso por la RM-12 pasa junto a @cabo-de-palos@. Un mueble comprado allí puede estar cerca de la entrada de La Manga y, sin embargo, tener un recorrido considerable hasta el bloque de destino. Al solicitar el presupuesto incluye los dos puntos completos y el horario de quien te vende la pieza.",
+      "Algo parecido ocurre con una compra en @cartagena@ o una recogida en @san-javier@. La distancia que se ve en un mapa a través del agua puede llevar a engaño. Para acordar la entrega tendremos en cuenta el trayecto por carretera, el kilómetro de salida y la disponibilidad de la persona que recibe. Si vienes solo el fin de semana, avísanos antes de cerrar la cita con el comercio."
+    ]
+  },
+  "sample": "Necesito llevar un frigorífico embalado hasta La Manga, pasando el puente del Estacio. El bloque está en el lado del Mediterráneo. El conserje me ha indicado por dónde se descarga. ¿Os envío las dimensiones del aparato y una foto del ascensor?",
+  "faq": [
+    {
+      "question": "¿Basta con indicar el nombre del edificio?",
+      "answer": "Añade el kilómetro aproximado y el bloque. Si hay varias fases, la ubicación de la barrera correcta nos ayuda a localizar la entrada que corresponde a tu vivienda."
+    },
+    {
+      "question": "¿Y si el ascensor es demasiado bajo?",
+      "answer": "Pasa las medidas de la escalera y la planta exacta. Estudiaremos si el traslado es viable por ese acceso antes de confirmar la recogida del aparato."
+    },
+    {
+      "question": "¿Podéis coordinaros con la recepción de la urbanización?",
+      "answer": "Dinos qué gestión te pide la comunidad y si has avisado de la llegada. Acordaremos contigo la forma de acceder y quién se hace cargo de la entrega."
+    }
+  ],
+  "near": [
+    "cabo-de-palos",
+    "cartagena",
+    "san-javier"
+  ],
+  "tips": [
+    "Si la administración te facilita instrucciones para la entrada de proveedores, puedes resumirlas por WhatsApp. Las tendremos presentes cuando acordemos la llegada a tu bloque.",
+    "Revisamos las indicaciones que nos facilites sobre el aparato y su posición de transporte. La sujeción durante el recorrido forma parte de nuestro trabajo.",
+    "Desde la salida del comercio hasta el punto de entrega acordado, coordinamos el trayecto con la persona que recibe para que pueda abrir los accesos necesarios."
+  ]
+}

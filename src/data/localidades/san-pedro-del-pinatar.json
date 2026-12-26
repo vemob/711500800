@@ -1,0 +1,76 @@
+{
+  "title": "Transporte en San Pedro del Pinatar y Lo Pagán",
+  "headline": "Muebles y entregas en Lo Pagán",
+  "description": "Organiza con CargaTaxi un porte entre San Pedro del Pinatar, Lo Pagán y localidades cercanas. Recogidas en comercios y viviendas por teléfono o WhatsApp.",
+  "teaser": "Mobiliario para viviendas y comercios de Lo Pagán.",
+  "cta": "Consulta el porte de tu vitrina",
+  "photo": "customer-delivery",
+  "order": "sler",
+  "alt": "Charcas de las salinas de San Pedro del Pinatar al atardecer",
+  "intro": "CargaTaxi en San Pedro del Pinatar pone en contacto los dos extremos de una entrega. Si vendes una vitrina en el centro y el comprador vive en Lo Pagán, podemos acordar con vosotros cuándo recogerla, cómo protegerla y dónde descargarla.",
+  "local": {
+    "heading": "Una localidad con dos fachadas al agua",
+    "text": [
+      "Los molinos y las charcas de las salinas ayudan a reconocer San Pedro del Pinatar desde lejos. Hacia el Mar Menor, Villananitos y La Puntica concentran buena parte de la vida de playa de Lo Pagán. Hacia el Mediterráneo quedan las playas de la Llana. Son referencias muy distintas aunque compartan municipio.",
+      "En el casco urbano, la plaza de la Constitución es un buen punto para orientarse. En la costa, el nombre de una cafetería del paseo puede guiar al visitante, pero para organizar una entrega buscamos una calle, un número y un lugar de acceso permitido. En un comercio con dos puertas conviene preguntar por cuál suele entrar el mobiliario."
+    ]
+  },
+  "example": {
+    "heading": "Una vitrina que pasa de una casa a otra",
+    "text": [
+      "Antes de cerrar una compra de segunda mano, pide al propietario que fotografíe el interior. Una vitrina puede llevar baldas de cristal simplemente apoyadas, cajones extraíbles y una parte superior independiente. Cuenta los elementos que viajarán sueltos y comprueba si el mueble sale entero por la puerta. Es la mejor ocasión para preguntar cómo entró en casa.",
+      "En destino haz la comprobación en sentido inverso. Mide el portal, la cabina del ascensor y el hueco de paso hasta el salón. Si las puertas del mueble sobresalen, incluye los tiradores en la medida. *CargaTaxi protege el mobiliario durante el traslado*. Antes de la recogida concretamos qué partes estarán preparadas por separado y si hay algún punto delicado."
+    ]
+  },
+  "services": {
+    "heading": "Tres encargos que requieren preparaciones distintas",
+    "cards": [
+      {
+        "id": "furniture",
+        "heading": "Muebles con cristal",
+        "text": "Indica cuántas hojas acristaladas tiene el aparador y qué elementos se pueden sacar. Agradecemos una imagen de las esquinas y de las piezas desmontadas."
+      },
+      {
+        "id": "shop",
+        "heading": "Compras para una vivienda",
+        "text": "Si has adquirido varios artículos en el mismo establecimiento, averigua si todos salen del mismo almacén. El vendedor puede confirmarte cuándo estará disponible el último paquete."
+      },
+      {
+        "id": "goods",
+        "heading": "Reformas de escaparate",
+        "text": "Al renovar una tienda de Lo Pagán, separa expositores, cajas de género y elementos decorativos. Identifica el material que debe trasladarse al almacén y el que permanece en el local."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Una venta que cruza el límite provincial",
+    "text": [
+      "Por la N-332 se llega hacia el norte a @pilar-de-la-horadada@, ya en la provincia de Alicante. Una venta entre particulares puede cerrarse allí y terminar en San Pedro. Hablad antes de quién solicita el servicio y quién estará presente en la recogida. La persona que abre debe poder identificar el mueble.",
+      "En la otra dirección, si llevas una mesa a @santiago-de-la-ribera@ y los asientos se quedan en origen, envíanos una foto del conjunto con las piezas señaladas. Para pedir presupuesto basta con explicar el tramo que efectivamente quieres contratar. También puedes consultarnos un traslado más largo desde el Mar Menor hacia otra región de España."
+    ]
+  },
+  "sample": "He comprado una vitrina en San Pedro del Pinatar para llevarla a Lo Pagán. Tiene tres estantes de cristal que el vendedor dejará separados. Sale de una planta baja y llega a un segundo. Os paso fotos de las dos entradas para valorar el porte.",
+  "faq": [
+    {
+      "question": "¿Podéis hablar conmigo si todavía no tengo la calle exacta?",
+      "answer": "Podemos empezar por la zona y las medidas. Necesitaremos concretar las dos direcciones y los accesos antes de acordar el servicio."
+    },
+    {
+      "question": "¿En qué momento se paga el mueble al vendedor?",
+      "answer": "El pago de la compraventa lo acordáis directamente entre vosotros. La consulta a CargaTaxi se refiere al transporte y a las condiciones de entrega de la pieza."
+    },
+    {
+      "question": "¿Y si al final añado una cómoda a juego?",
+      "answer": "Dinos las medidas antes de la recogida. Revisaremos el espacio disponible, la manipulación y si cambia el presupuesto acordado para la vitrina."
+    }
+  ],
+  "near": [
+    "pilar-de-la-horadada",
+    "santiago-de-la-ribera"
+  ],
+  "tips": [
+    "Podemos revisar las fotografías que te envíe el vendedor antes de que te comprometas con la fecha. Una llamada permite aclarar cómo se entregarán las piezas sueltas.",
+    "El vidrio y la madera requieren atenciones diferentes. Identificar con antelación las superficies expuestas nos permite valorar la preparación y proteger el conjunto durante el porte.",
+    "Si las dos viviendas están ocupadas, coordinamos la retirada y la entrega contigo para que nadie tenga que trasladar la vitrina por su cuenta hasta un punto intermedio."
+  ]
+}

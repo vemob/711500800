@@ -1,0 +1,76 @@
+{
+  "title": "Mudanzas en Orihuela y transporte a Orihuela Costa",
+  "headline": "De la Vega Baja al litoral",
+  "description": "Planifica con CargaTaxi una mudanza entre Orihuela, sus pedanías y Orihuela Costa. Traslado de mobiliario, cajas y enseres por carretera.",
+  "teaser": "Mudanzas entre el valle del Segura y Orihuela Costa.",
+  "cta": "Traza tu mudanza entre interior y costa",
+  "photo": "van-mountain",
+  "order": "rlse",
+  "alt": "Vista de Orihuela al pie de la sierra",
+  "intro": "CargaTaxi en Orihuela conecta viviendas del casco histórico, las pedanías y la costa. Si cambias una casa en la Vega Baja por un apartamento junto al mar, te ayudamos a organizar qué sale de cada dirección y quién recibe los muebles.",
+  "local": {
+    "heading": "Dos puntos de un municipio muy extenso",
+    "text": [
+      "El río Segura atraviesa la ciudad de Orihuela, al pie de la sierra. La catedral y el colegio de Santo Domingo son dos referencias del casco histórico. La avenida de Teodomiro y las calles de su entorno forman parte de la vida comercial de la ciudad. Allí una recogida puede empezar en un piso, un despacho o un local a pie de calle.",
+      "En Orihuela Costa encontrarás direcciones como Playa Flamenca, La Zenia o Cabo Roig. Aunque el municipio sea el mismo, el recorrido desde el centro urbano es muy diferente de un porte entre dos calles cercanas. *Indicar el núcleo y el código postal de cada extremo* es especialmente útil cuando se prepara una mudanza aquí."
+    ]
+  },
+  "example": {
+    "heading": "Qué llevar a una casa más pequeña",
+    "text": [
+      "Una familia deja una vivienda con comedor independiente para instalarse en un apartamento con cocina abierta. La mesa grande quizá encaje, pero hay que tener espacio para sacar las sillas y abrir las puertas de los armarios. Marca sus dimensiones en el suelo de la nueva casa antes de decidir si compensa trasladarla.",
+      "Haz dos listas. En la primera apunta los muebles que tienen un lugar asignado. En la segunda, los que dependen de una medición o de que los acepte un familiar. Puedes pedirnos que valoremos inicialmente la primera lista y avisarnos de los cambios antes de confirmar. Así tendrás claro qué incluye el presupuesto que estás revisando."
+    ]
+  },
+  "services": {
+    "heading": "Qué sale de cada inmueble",
+    "cards": [
+      {
+        "id": "move",
+        "heading": "Vivienda principal",
+        "text": "Indica cuántas habitaciones se trasladan y si la casa tiene varias plantas interiores. Una escalera privada también cuenta cuando se baja un armario del primer piso."
+      },
+      {
+        "id": "boxes",
+        "heading": "Cajas de una pedanía",
+        "text": "Agrupa los enseres en un punto identificable. Si hay casas sin numeración visible, aporta una ubicación y explica dónde puede esperar la persona que entrega."
+      },
+      {
+        "id": "furniture",
+        "heading": "Piezas para otra casa",
+        "text": "Si una parte del comedor va a un familiar, identifica cada bulto con su destino. Consulta ese segundo tramo antes de incluirlo en los planes del día."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "La CV-95 y los recorridos hacia el mar",
+    "text": [
+      "La CV-95 sirve de enlace entre Orihuela y el entorno de @torrevieja@. Por eso, al pedir un traslado hacia el litoral, merece la pena diferenciar el trayecto principal del acceso final a la urbanización. Pregunta si hay que comunicar la matrícula o reservar una entrada de servicio. Podemos comentar los detalles por teléfono.",
+      "En dirección al interior, @murcia@ es otro destino natural para un cambio de residencia o de oficina. Si una parte de los enseres viene de allí mientras el resto está en Orihuela, prepara una relación por procedencia. Una sola conversación puede servir para plantear las dos necesidades y decidir cómo conviene organizar los portes."
+    ]
+  },
+  "sample": "Quiero mudarme del centro de Orihuela a Playa Flamenca. Llevo el dormitorio y el salón, excepto la mesa grande. Hay seis cajas más en casa de mis padres en una pedanía. Os puedo pasar la ubicación de los tres puntos. ¿Cómo lo valoraríais?",
+  "faq": [
+    {
+      "question": "¿Se considera un traslado local si todo está en Orihuela?",
+      "answer": "Calculamos la propuesta según el recorrido real y el trabajo de carga y descarga. Para eso hacen falta las dos direcciones, incluso dentro del mismo municipio."
+    },
+    {
+      "question": "¿Puedo dejar fuera del presupuesto los muebles que voy a vender?",
+      "answer": "Por supuesto. Señálalos en las fotografías o indica qué estancias quedan excluidas. Si finalmente hay que llevarlos, consulta el cambio antes del viaje."
+    },
+    {
+      "question": "¿Aceptáis consultas desde fuera de España?",
+      "answer": "Puedes escribir por WhatsApp al número español de CargaTaxi para coordinar un transporte dentro de España. Indica quién tendrá las llaves en cada punto y cuándo podrá abrir."
+    }
+  ],
+  "near": [
+    "torrevieja",
+    "murcia"
+  ],
+  "tips": [
+    "Desde el casco urbano o desde la costa puedes mandarnos las dos ubicaciones y una lista de muebles. Te ayudamos a identificar los datos pendientes de cada casa.",
+    "Protegemos los muebles para el recorrido por carretera. Si viajan piezas de varias habitaciones, explica qué partes pertenecen al mismo conjunto y cuáles necesitan un cuidado específico.",
+    "El traslado incluye las tareas de carga y descarga acordadas. Si otra persona abre la casa de destino, confírmale qué objetos recibirá y en qué punto."
+  ]
+}

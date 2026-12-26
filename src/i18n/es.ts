@@ -65,7 +65,7 @@ export const es = {
   area: 'Zonas de servicio',
   areaTitle: 'Murcia y Alicante',
   areaText:
-    'Elige la localidad de recogida en el mapa o en la lista. Para otras rutas, escribe el origen en el formulario.',
+    'Abre la guía de transporte de cada localidad. Para elegir el origen del presupuesto, toca el mapa o escribe en el formulario.',
   map: 'Mapa regional de Murcia y Alicante',
   routes: 'Rutas ilustrativas, sin seguimiento en directo',
   pause: 'Pausar animación',

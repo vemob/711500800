@@ -1,0 +1,77 @@
+{
+  "title": "Transporte para comercios y viviendas en Santa Pola",
+  "headline": "Entregas junto al puerto",
+  "description": "Coordina con CargaTaxi el traslado de pedidos, cajas y mobiliario en Santa Pola, Playa Lisa o Gran Alacant. Contacto directo para comercios y particulares.",
+  "teaser": "Portes para comercios del puerto y viviendas de Gran Alacant.",
+  "cta": "Prepara una entrega para tu cliente",
+  "photo": "customer-delivery",
+  "order": "srle",
+  "alt": "Barcos amarrados en el puerto de Santa Pola",
+  "intro": "CargaTaxi en Santa Pola lleva las compras de tu tienda hasta la puerta del cliente. Si una pieza de exposición ya tiene comprador, podemos recogerla en el local y coordinar la entrega en una vivienda del centro, la playa o Gran Alacant.",
+  "local": {
+    "heading": "Del muelle a la plaza de la Glorieta",
+    "text": [
+      "El puerto y la lonja marcan el carácter marinero de Santa Pola. La calle del Muelle conduce hacia el centro, donde el castillo fortaleza y la Glorieta reúnen a vecinos y visitantes. Para quienes trabajan en esta zona, recibir mercancía o sacar un artículo voluminoso requiere cierta coordinación con el funcionamiento del establecimiento.",
+      "En el extremo occidental, Playa Lisa y Tamarit ofrecen otro tipo de escenario, con apartamentos y calles que desembocan en el mar. Hacia el este y en el entorno de Gran Alacant, los desniveles y los accesos a los residenciales pueden cambiar el recorrido final. Pregunta al destinatario dónde suele recibir las entregas grandes."
+    ]
+  },
+  "example": {
+    "heading": "Vender el mueble que está en el escaparate",
+    "text": [
+      "Un cliente ha elegido la consola que tienes expuesta. Para sacarla hay que apartar dos sillas y abrir la segunda hoja de la puerta. Comprueba quién puede hacerlo y cuándo hay menos público en el local. Mide el fondo de la consola incluyendo el canto superior, que puede sobresalir unos centímetros del cuerpo del mueble.",
+      "En la casa del comprador hay otra cuestión. El recibidor termina en un giro antes de entrar al salón. Pide una fotografía de ese punto y el ancho libre de paso. Con la autorización del cliente podéis compartirnos los detalles necesarios para la entrega. *Hablar directamente con CargaTaxi* facilita resolver medidas y horarios antes de dar una fecha por cerrada."
+    ]
+  },
+  "services": {
+    "heading": "Encargos que salen del comercio",
+    "cards": [
+      {
+        "id": "goods",
+        "heading": "Pedidos de decoración",
+        "text": "Si el artículo principal lleva lámparas o accesorios, prepara los paquetes por separado. Identifica el material delicado y avisa si debe mantenerse en una posición concreta."
+      },
+      {
+        "id": "furniture",
+        "heading": "Piezas de exposición",
+        "text": "Cuéntanos qué acabados hay que cuidar y si el mueble tiene cajones o partes móviles. Una foto antes de la retirada ayuda a identificar exactamente la pieza vendida."
+      },
+      {
+        "id": "shop",
+        "heading": "Compras particulares",
+        "text": "También puedes encargar el porte como comprador. Pregunta al comercio a qué persona debemos dirigirnos y en qué momento estará disponible tu pedido."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Dos rutas con destinos muy diferentes",
+    "text": [
+      "La CV-865 comunica Santa Pola con @elche@. Si el fabricante o la tienda prepara el pedido allí, comprueba la dirección del almacén e indica si la recogida se realiza con cita. Para un encargo procedente de @alicante@ puede resultar más práctico que nos envíes la referencia del punto de retirada junto a las medidas de cada paquete.",
+      "Por la N-332, el recorrido hacia @guardamar-del-segura@ pasa por el entorno de las salinas. Si tu establecimiento vende muebles a clientes de otras localidades, puedes preguntar por una entrega concreta aunque sea la primera vez que trabajas con nosotros. Describe las direcciones, el volumen y el plazo que te han pedido. Acordaremos el precio y las condiciones antes de organizar el viaje."
+    ]
+  },
+  "sample": "He vendido una consola de madera en mi tienda de Santa Pola. Mide un metro y medio y lleva dos cajones. El comprador vive en Gran Alacant, con entrada por un patio. Podemos prepararla el jueves por la mañana. ¿Qué disponibilidad tenéis?",
+  "faq": [
+    {
+      "question": "¿Quién puede pedir el presupuesto, la tienda o el cliente?",
+      "answer": "Cualquiera de los dos puede iniciar la consulta. Conviene acordar quién coordinará el porte y confirmar que las dos partes conocen el horario previsto."
+    },
+    {
+      "question": "¿Transportáis producto fresco de la lonja?",
+      "answer": "No ofrecemos aquí un servicio frigorífico. Si tu mercancía exige temperatura controlada, busca un transporte que pueda confirmar expresamente esas condiciones para el producto."
+    },
+    {
+      "question": "¿Podéis llevar un espejo con la consola?",
+      "answer": "Pasa sus dimensiones y cómo está embalado. Valoraremos contigo la protección necesaria, la forma de cargarlo y si resulta viable llevar ambos artículos juntos."
+    }
+  ],
+  "near": [
+    "elche",
+    "alicante",
+    "guardamar-del-segura"
+  ],
+  "tips": [
+    "Si cambia el horario de apertura de tu tienda, puedes avisarnos directamente. Revisaremos contigo el margen que queda para coordinar la recogida y la llegada al comprador.",
+    "Cuidamos las superficies del mobiliario de exposición y sujetamos la carga durante el porte. Avísanos si el artículo sale directamente del escaparate sin su embalaje original.",
+    "El cliente puede recibir la compra en la vivienda indicada. Concreta con él hasta dónde necesita la entrega para que ese recorrido figure en lo que acordemos."
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Portes en Cartagena para particulares y comercios",
+  "headline": "Del almacén al centro histórico",
+  "description": "Traslada expositores, cajas y muebles en Cartagena con CargaTaxi. Planifica los accesos del casco histórico y las recogidas en Cabezo Beaza.",
+  "teaser": "Entregas comerciales y portes en el casco histórico.",
+  "cta": "Planifica la entrega en tu local",
+  "photo": "warehouse-loading",
+  "order": "eslr",
+  "alt": "Gradas y escenario del Teatro Romano de Cartagena",
+  "intro": "CargaTaxi en Cartagena transporta mercancías y mobiliario entre almacenes, tiendas y domicilios. Si preparas un escaparate en el centro histórico, podemos organizar la recogida en origen y acordar una entrega que encaje con el trabajo de tu equipo.",
+  "local": {
+    "heading": "Del puerto a las calles comerciales",
+    "text": [
+      "El paseo de Alfonso XII recorre el frente portuario. Un poco más adentro, el Palacio Consistorial, el Teatro Romano y la calle Mayor dibujan un recorrido habitual para quien visita Cartagena. Para quien abre una tienda en esa parte de la ciudad hay una cuestión distinta. ¿Por qué puerta van a entrar las cajas cuando llegue el pedido?",
+      "El movimiento de peatones y la configuración de las calles del casco histórico hacen importante comprobar el acceso de vehículos. Consulta qué condiciones corresponden a tu dirección y en qué punto se puede descargar. Si el tramo final se hace a pie, calcula su longitud aproximada y señala empedrados, escalones o cambios de nivel que puedan influir al mover una pieza grande."
+    ]
+  },
+  "example": {
+    "heading": "El escaparate tiene que quedar libre esta tarde",
+    "text": [
+      "Una tienda de calzado va a cambiar la exposición. En una nave de Cabezo Beaza esperan dos módulos de madera, unas bases metálicas y varias cajas de producto. El personal puede abrir el almacén por la mañana, mientras que en la tienda prefieren recibir cuando termine la primera ronda de ventas. Empieza por comunicarnos las dos franjas.",
+      "Dibuja después el orden en que quieres montar el escaparate. Si necesitas primero las bases, conviene saberlo antes de organizar la carga. Identifica cada pieza con una etiqueta y separa el material que vuelve al almacén del que se queda en el local. *CargaTaxi se ocupa de la carga, el transporte y la descarga* según el trabajo que hayamos acordado."
+    ]
+  },
+  "services": {
+    "heading": "Soluciones para una jornada de cambios",
+    "cards": [
+      {
+        "id": "goods",
+        "heading": "Género de temporada",
+        "text": "Cuenta las cajas por referencia o por sección. Para entregar en un establecimiento abierto, acuerda con el responsable un lugar de recepción que deje libre el recorrido de los clientes."
+      },
+      {
+        "id": "furniture",
+        "heading": "Mostradores y expositores",
+        "text": "Indica el ancho máximo de las bases y si hay cristales o acabados delicados. Una vista lateral del mueble muestra salientes que apenas se aprecian de frente."
+      },
+      {
+        "id": "move",
+        "heading": "Cambio de despacho",
+        "text": "Prepara un inventario por puestos de trabajo, separando las sillas, las mesas y los archivadores vacíos. Puedes consultar el traslado de una oficina completa o solo de un departamento."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Conexiones desde el Campo de Cartagena",
+    "text": [
+      "La A-30 enlaza Cartagena con @murcia@. Si un proveedor de la capital prepara un lote para tu tienda, comprueba cuándo termina de embalarlo y quién autoriza la salida. Un contacto de expediciones suele conocer mejor el punto de recogida que quien tramitó el pedido comercial.",
+      "Para un traslado desde @torre-pacheco@ o una entrega en una segunda residencia de @cabo-de-palos@, la organización cambia. Quizá una persona entregue el material y otra deba comprobarlo al llegar. Detalla el número de piezas y si hay algo que deba mantenerse separado. También organizamos portes particulares entre barrios como el Ensanche y Santa Lucía, con el mismo contacto directo por teléfono o WhatsApp."
+    ]
+  },
+  "sample": "Tengo dos expositores y nueve cajas en Cabezo Beaza. Van a un local próximo a la calle Mayor. El encargado puede abrir el almacén hasta mediodía. Ya he consultado el acceso de la tienda. ¿Qué información necesitáis para darme presupuesto?",
+  "faq": [
+    {
+      "question": "¿Hacéis portes pequeños para una tienda?",
+      "answer": "Sí. Puedes consultar incluso el traslado de un único expositor. Cuéntanos cómo está preparado y si hay personal para identificarlo en el punto de salida."
+    },
+    {
+      "question": "¿El local está en una calle peatonal, cómo lo explico?",
+      "answer": "Indica la entrada exacta del local y el punto autorizado de descarga que conozcas. Añade la distancia aproximada entre ambos para poder valorar el recorrido a pie."
+    },
+    {
+      "question": "¿Podéis llevar una mesa desde una oficina a mi domicilio?",
+      "answer": "Sí. Aclara quién autoriza la retirada del mobiliario, el tamaño del tablero y la planta de tu casa. Si las patas ya están separadas, cuenta también ese paquete."
+    }
+  ],
+  "near": [
+    "murcia",
+    "torre-pacheco",
+    "cabo-de-palos"
+  ],
+  "tips": [
+    "Puedes comentarnos la hora de apertura de tu tienda y el margen que te da el proveedor. Antes de aceptar el encargo revisamos cómo encajan ambos horarios.",
+    "Tenemos en cuenta la forma de los expositores al sujetarlos en la furgoneta. Identifica los acabados lacados y las piezas transparentes para prever su protección.",
+    "Al definir el porte incluimos el recorrido desde la nave y las condiciones reales de llegada al comercio. Así puedes explicar a tu equipo dónde recibirá las cajas."
+  ]
+}

@@ -1,6 +1,6 @@
 ---
-import { ArrowRight, MapPin, Pause, Play, Route, ChevronRight } from '@lucide/astro';
-import { cities } from '../data/cities';
+import { ArrowRight, MapPin, Pause, Play, Route, ArrowUpRight } from '@lucide/astro';
+import { cities, cityPath } from '../data/cities';
 import { translations, type Lang } from '../i18n';
 import '../styles/area.css';
 
@@ -82,10 +82,10 @@ const routes = [
       <div class="province">
        <h3>{t[region]}</h3>
        <ul>
-        {cities.filter(city=>city.region===region).map(({name})=>
-         <li><button type="button" data-town={name} aria-pressed={name===selected.name}>
-          {name}<ChevronRight size={16}/>
-         </button></li>
+        {cities.filter(city=>city.region===region).map(({name,slug})=>
+         <li><a href={cityPath(slug)} lang="es" hreflang="es">
+          <MapPin size={16}/><span>{name}</span><ArrowUpRight size={16}/>
+         </a></li>
         )}
        </ul>
       </div>

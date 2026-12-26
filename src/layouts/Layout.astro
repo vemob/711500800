@@ -9,39 +9,55 @@ import latinFont from '@fontsource-variable/manrope/files/manrope-latin-wght-nor
 import images from '../data/images.json';
 import '../styles/global.css';
 import '../styles/header.css';
-interface Props {lang:Lang; page?:'legal'|'privacy'|'missing'}
-const {lang,page}=Astro.props;
+interface Props {lang:Lang; page?:'legal'|'privacy'|'missing'; local?:{name:string;path:string;title:string;description:string;image:string;alt:string}}
+const {lang,page,local}=Astro.props;
 const t=translations[lang];
 const base=home(lang);
 const url=(path:string)=>new URL(path,Astro.site).href;
-const route=(l:Lang)=>home(l)+(page && page!=='missing'?page+'/':'');
-const title=(page?t[page]:t.title)+' | '+company.name;
-const description=page?title+' · '+company.number:t.description;
+const quoteLink=local?'#presupuesto':base+'#presupuesto';
+const route=(l:Lang)=>local && l==='es'?local.path:home(l)+(page && page!=='missing'?page+'/':'');
+const title=(local?.title ?? (page?t[page]:t.title))+' | '+company.name;
+const description=local?.description ?? (page?title+' · '+company.number:t.description);
 const schema={
  '@context':'https://schema.org','@type':'MovingCompany','@id':url('/#company'),
  name:company.name,telephone:tel.slice(4),url:url(base),logo:url('/logo.png'),
  image:url('/share.jpg'),description:t.description,
  address:{'@type':'PostalAddress',addressLocality:company.base,addressRegion:'Murcia',addressCountry:'ES'},
- areaServed:[{'@type':'Country',name:'España'}, ...cities.map(c=>({'@type':'City',name:c.name}))],
+ areaServed:[{'@type':'Country',name:'España'}, ...cities.map(c=>({'@type':'Place',name:c.name}))],
 };
+const structured=local?{
+ '@context':'https://schema.org','@graph':[
+   schema,
+   {'@type':'Service','@id':url(local.path+'#servicio'),name:title,description,
+     url:url(local.path),image:url(local.image),serviceType:'Portes, mudanzas y transporte de mercancías',
+     provider:{'@id':schema['@id']},areaServed:{'@type':'Place',name:local.name}},
+   {'@type':'BreadcrumbList',itemListElement:[
+     {'@type':'ListItem',position:1,name:t.home,item:url('/')},
+     {'@type':'ListItem',position:2,name:t.area,item:url('/#zonas')},
+     {'@type':'ListItem',position:3,name:local.name,item:url(local.path)}
+   ]}
+ ]
+}:schema;
 ---
+
 <!doctype html>
 <html lang={lang}>
 <head>
  <meta charset="UTF-8"/>
  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
  <link rel="preload" href={latinFont} as="font" type="font/woff2" crossorigin="anonymous" />
- {!page && <link rel="preload" as="image" type="image/avif" fetchpriority="high"
+ {!page && !local && <link rel="preload" as="image" type="image/avif" fetchpriority="high"
     imagesrcset={images['hero-van'].widths.map(w=>'/images/hero-van-'+w+'.avif '+w+'w').join(', ')}
     imagesizes="(min-width: 900px) 65vw, 100vw"/>}
  <meta name="theme-color" content="#19212c"/>
  <title>{title}</title>
  <meta name="description" content={description}/>
  <link rel="icon" type="image/png" href="/favicon.png"/>
- {page==='missing'? <meta name="robots" content="noindex"/> : <>
+ <meta name="robots" content="noindex, nofollow, noarchive"/>
+ {page!=='missing' && <>
    <link rel="canonical" href={url(route(lang))}/>
-   {languages.map(l=><link rel="alternate" hreflang={l} href={url(route(l))}/>)}
-   <link rel="alternate" hreflang="x-default" href={url(route('es'))}/>
+   {!local && languages.map(l=><link rel="alternate" hreflang={l} href={url(route(l))}/>)}
+   {!local && <link rel="alternate" hreflang="x-default" href={url(route('es'))}/>}
  </>}
  <meta property="og:type" content="website"/>
  <meta property="og:title" content={title}/>
@@ -49,9 +65,10 @@ const schema={
  <meta property="og:site_name" content={company.name}/>
  <meta property="og:locale" content={{es:'es_ES',en:'en_GB',fr:'fr_FR',uk:'uk_UA'}[lang]}/>
  <meta property="og:url" content={url(route(lang))}/>
- <meta property="og:image" content={url('/share.jpg')}/>
+ <meta property="og:image" content={url(local?.image ?? '/share.jpg')}/>
+ {local && <meta property="og:image:alt" content={local.alt}/>}
  <meta name="twitter:card" content="summary_large_image"/>
- {!page && <script type="application/ld+json" set:html={JSON.stringify(schema)}/>}
+ {!page && <script type="application/ld+json" set:html={JSON.stringify(structured)}/>}
  <noscript><style>.js{display:none!important}</style></noscript>
 </head>
 <body>
@@ -63,15 +80,15 @@ const schema={
     <a class="headerTel" href={tel}><Phone size={17}/>{company.number}</a>
     <details class="lang">
      <summary aria-label={(lang==='uk'?'UA':lang.toUpperCase())+' · '+t.language+' · '+names[lang]}><Globe size={18}/>{lang==='uk'?'UA':lang.toUpperCase()}<ChevronDown size={15}/></summary>
-     <div>{languages.map(l=><a href={route(l)} lang={l} hreflang={l} aria-current={lang===l?'page':undefined}>{names[l]}</a>)}</div>
+     <div>{languages.map(l=><a href={route(l)} lang={l} hreflang={l} title={local && l!==lang?translations[l].home:undefined} aria-current={lang===l?'page':undefined}>{names[l]}{local && l!==lang && <span class="sr"> · {translations[l].home}</span>}</a>)}</div>
     </details>
-    <a class="btn red headerQuote" href={base+'#presupuesto'}>{t.short}<ArrowUpRight size={19}/></a>
+    <a class="btn red headerQuote" href={quoteLink}>{t.short}<ArrowUpRight size={19}/></a>
     <details class="mobileMenu">
      <summary aria-label={t.menu}><Menu/><X/></summary>
      <nav>
       {sections.map((key,i)=><a href={base+'#'+key}>{t.nav[i]}<ArrowUpRight size={18}/></a>)}
       <a href={tel} class="phone"><Phone size={19}/>{company.number}</a>
-      <a class="btn red" href={base+'#presupuesto'}>{t.quote}<ArrowUpRight/></a>
+      <a class="btn red" href={quoteLink}>{t.quote}<ArrowUpRight/></a>
      </nav>
     </details>
   </div>
@@ -90,7 +107,7 @@ const schema={
   </div>
  </footer>
  <div class="quick">
-   <a class="red" href={base+'#presupuesto'}><FileText/>{t.short}</a>
+   <a class="red" href={quoteLink}><FileText/>{t.short}</a>
    <a class="chat" href={whatsapp}><WhatsApp/>WhatsApp</a>
    <a href={tel}><Phone/>{t.call}</a>
  </div>

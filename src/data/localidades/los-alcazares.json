@@ -1,0 +1,77 @@
+{
+  "title": "Mudanzas y transporte de enseres en Los Alcázares",
+  "headline": "Traslados entre pisos y chalés",
+  "description": "Cambia de vivienda en Los Alcázares o Los Narejos con CargaTaxi. Organiza el transporte de habitaciones, muebles de jardín y enseres de casa.",
+  "teaser": "Cambios de vivienda y mobiliario de exterior en Los Narejos.",
+  "cta": "Organiza el cambio de vivienda",
+  "photo": "moving-chair",
+  "order": "lres",
+  "alt": "Orilla de la playa del Espejo en Los Alcázares",
+  "intro": "CargaTaxi en Los Alcázares te ayuda a cambiar de casa por partes. Puedes empezar por el dormitorio de los niños, trasladar después el salón o pedir un presupuesto conjunto para la vivienda, incluido el mobiliario que tienes en el patio.",
+  "local": {
+    "heading": "Desde la playa del Espejo hasta Los Narejos",
+    "text": [
+      "Los Alcázares se extiende junto a la orilla occidental del Mar Menor. Desde las playas de Carrión y Manzanares hasta el entorno de Las Palmeras, el paseo une zonas de apartamentos, pequeños comercios y terrazas. En Los Narejos también puedes encontrar viviendas con parcela y acceso por jardín. Esa diferencia influye en la forma de sacar los muebles.",
+      "La dirección de un chalé suele señalar la puerta peatonal. A veces el camino desde el patio es más corto por otro lado. Comprueba con la propiedad si se puede utilizar y si hay un peldaño oculto tras la cancela. Para los pisos junto al paseo pregunta por la calle desde la que se accede al zaguán."
+    ]
+  },
+  "example": {
+    "heading": "Patio nuevo, medidas nuevas",
+    "text": [
+      "Un conjunto de jardín parece fácil de mover hasta que juntas la mesa, seis sillas, una sombrilla y su base. Empieza por el objeto más incómodo. Si la mesa es redonda, mide el diámetro y la altura. Si el tablero se entrega separado, explica de qué material es y cómo está preparado. Una base de sombrilla puede ser la pieza más pesada de todo el conjunto.",
+      "Al otro lado del recorrido, piensa en el paso lateral de la nueva casa. Mide el ancho entre la pared y los salientes, incluidas las jardineras fijas. *Una foto con la puerta abierta* nos permite ver los ángulos. Así podemos comentar contigo el recorrido que tendrá que hacer cada pieza desde la furgoneta."
+    ]
+  },
+  "services": {
+    "heading": "Del primer bulto a la última habitación",
+    "cards": [
+      {
+        "id": "move",
+        "heading": "Mudanza por estancias",
+        "text": "Haz una lista breve para cada dormitorio. Indica si las camas viajan en piezas y si hay colchones adicionales guardados en algún armario."
+      },
+      {
+        "id": "furniture",
+        "heading": "Conjuntos de exterior",
+        "text": "Agrupa los cojines secos y las fundas por separado. Cuenta las sillas que se apilan y mide también las tumbonas cuando están completamente plegadas."
+      },
+      {
+        "id": "boxes",
+        "heading": "Cajas del trastero",
+        "text": "Distingue los bultos del trastero de los que están en casa. Si se accede por una rampa o una escalera independiente, coméntalo al pedir precio."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "La casa está en la costa y el trastero en el interior",
+    "text": [
+      "Quizá parte del mobiliario lleve meses guardado en @torre-pacheco@. En ese caso describe primero la recogida en el trastero y después lo que queda en la vivienda. Cuéntanos si ambas llaves las tiene la misma persona. Podemos estudiar el orden de las operaciones y qué desplazamientos implica cada alternativa.",
+      "La AP-7 conecta Los Alcázares con el entorno de @san-javier@ y de @cartagena@. Si estás cambiando la costa por un piso en la ciudad, decide antes qué piezas de jardín conservarás. Reducir el inventario a lo que realmente cabe en el destino permite pedir un presupuesto mucho más ajustado a tus necesidades."
+    ]
+  },
+  "sample": "Nos mudamos de Los Narejos a un piso en Los Alcázares. Hay dos habitaciones y una mesa redonda de patio que mide un metro y veinte. Las habitaciones dan a la entrada principal y el patio tiene salida lateral. ¿Podemos revisar las medidas por WhatsApp?",
+  "faq": [
+    {
+      "question": "¿Cómo cuento un dormitorio con cama nido?",
+      "answer": "Incluye los dos colchones, el bastidor y los cajones. Especifica qué partes están unidas para distinguir entre el volumen del conjunto y el de cada pieza transportable."
+    },
+    {
+      "question": "¿Se puede recoger solo lo que está en el jardín?",
+      "answer": "Sí. Señala si los muebles están bajo techo o en un patio descubierto y cómo se llega desde la calle. Acordaremos el punto de carga contigo."
+    },
+    {
+      "question": "¿Y si aún no tengo acceso a la nueva vivienda?",
+      "answer": "Puedes ir preparando el inventario con fotos. Espera a confirmar cuándo podrás abrir en destino antes de fijar la fecha definitiva de la mudanza."
+    }
+  ],
+  "near": [
+    "torre-pacheco",
+    "san-javier",
+    "cartagena"
+  ],
+  "tips": [
+    "Mándanos una vista general del patio y marca lo que piensas dejar. Al revisar la lista juntos puedes detectar una pieza olvidada antes de cerrar el presupuesto.",
+    "Las patas metálicas pueden rozar el acabado de los tableros. Al preparar la furgoneta tenemos en cuenta las formas de los muebles para protegerlos y sujetarlos bien.",
+    "La carga puede empezar en una planta baja y terminar en un ático. Cuéntanos el recorrido de los dos extremos y concretaremos cómo trasladar tus muebles."
+  ]
+}

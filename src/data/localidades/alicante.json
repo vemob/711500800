@@ -1,0 +1,77 @@
+{
+  "title": "Transporte de muebles y portes en Alicante",
+  "headline": "Muebles de puerta a puerta",
+  "description": "¿Un sofá para tu piso en Alicante? CargaTaxi recoge muebles en tiendas y domicilios y organiza portes al centro, San Blas o la playa de San Juan.",
+  "teaser": "Sofás, compras de segunda mano y entregas urbanas.",
+  "cta": "Consulta si cabe tu sofá",
+  "photo": "loading-sofa",
+  "order": "lsre",
+  "alt": "Puerto y frente marítimo de Alicante desde el castillo",
+  "intro": "CargaTaxi en Alicante recoge el sofá que acabas de comprar y lo lleva a tu salón. Tanto si sale de una tienda como si lo compras de segunda mano, puedes hablar con nosotros antes de cerrar la operación y revisar el acceso a tu piso.",
+  "local": {
+    "heading": "El centro y la playa tienen entradas diferentes",
+    "text": [
+      "Desde el castillo de Santa Bárbara se distingue el frente marítimo con el puerto, la Explanada de España y la playa del Postiguet. A pocas calles del mar, la avenida de Maisonnave concentra gran actividad comercial. En esta parte de Alicante una tienda puede tener el escaparate en una avenida y la salida de pedidos en una calle lateral.",
+      "En barrios como San Blas, la pregunta más útil puede ser si el ascensor arranca a nivel de calle. En la playa de San Juan, una vivienda que parece estar junto a la acera quizá solo tenga acceso desde el interior de una urbanización. Cuéntanos qué hay entre el lugar de descarga y la puerta del edificio."
+    ]
+  },
+  "example": {
+    "heading": "El sofá pasa por la puerta, pero ¿gira?",
+    "text": [
+      "La medida que anuncia el vendedor suele ser el ancho total del sofá. Pídele también el fondo, la altura del respaldo y una foto del lateral. Comprueba si los brazos o las patas vienen ya separados y si hay un mecanismo de apertura. Un sofá cama puede tener una estructura interior que cambie bastante el peso del conjunto.",
+      "Ahora reproduce el recorrido hasta el salón. Deja una cinta métrica abierta en el punto más estrecho del pasillo y haz una foto en la que se vea la pared de enfrente. Si tienes una escalera con vuelta, incluye el techo del rellano. Con *las medidas de la pieza y las del giro* podremos valorar la dificultad real antes de recogerla."
+    ]
+  },
+  "services": {
+    "heading": "Otros portes para completar el salón",
+    "cards": [
+      {
+        "id": "furniture",
+        "heading": "Butacas y sofás modulares",
+        "text": "Identifica los módulos que viajan unidos. Si cambias la disposición de la chaise longue, comprueba con el vendedor qué partes se entregan por separado y cuáles forman una sola pieza."
+      },
+      {
+        "id": "shop",
+        "heading": "Compras en tienda",
+        "text": "Un pedido puede incluir una alfombra enrollada mucho más larga que los paquetes de muebles. Añade la longitud del rollo y la referencia de retirada."
+      },
+      {
+        "id": "boxes",
+        "heading": "Objetos de decoración",
+        "text": "Agrupa por separado lámparas, cuadros y cajas de menaje. Explica cómo están preparados los artículos más delicados para revisar la protección necesaria en el trayecto."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Desde la tienda hasta otra ciudad de la Costa Blanca",
+    "text": [
+      "Si encuentras el sofá en @elche@, confirma la dirección física del almacén antes de pedir el porte a Alicante. La A-70 y la A-7 son referencias para acceder al entorno metropolitano. El horario que nos interesa es el de expedición de compras, que puede ser distinto al de la tienda.",
+      "También puedes necesitar el recorrido contrario, desde un domicilio alicantino hasta una casa en @santa-pola@ o un apartamento de @torrevieja@. Para un mueble de segunda mano, acuerda con el vendedor cuánto tiempo puede guardártelo. Envíanos ese margen junto a las medidas y las plantas de ambos edificios. Así podremos proponer una fecha que tenga sentido para las dos partes."
+    ]
+  },
+  "sample": "Quiero comprar un sofá cama en Alicante y llevarlo a la playa de San Juan. Mide dos metros y diez, el respaldo es fijo y hay un giro antes del salón. Os envío las fotos del pasillo y del ascensor. ¿Podemos estudiar el porte?",
+  "faq": [
+    {
+      "question": "¿Es suficiente la ficha de producto de la tienda?",
+      "answer": "Es un buen comienzo. Si el sofá llega en módulos, pide las medidas de cada paquete. Nos faltarán los accesos, el origen y el destino para valorar la entrega."
+    },
+    {
+      "question": "¿Podéis subirlo por la fachada si no gira en la escalera?",
+      "answer": "No cuentes con una elevación exterior dentro de un porte convencional. Revisemos primero el recorrido interior y si la pieza puede entregarse en módulos manejables."
+    },
+    {
+      "question": "¿Y si solo necesito moverlo entre dos pisos de San Blas?",
+      "answer": "Puedes consultar un porte entre domicilios del mismo barrio. Indica si hay que utilizar escaleras en los dos edificios y dónde se puede realizar la carga."
+    }
+  ],
+  "near": [
+    "elche",
+    "santa-pola",
+    "torrevieja"
+  ],
+  "tips": [
+    "Puedes pasarnos el anuncio del sofá junto a una foto de tu pasillo. Te diremos qué información adicional pedir al vendedor para estudiar la entrada al piso.",
+    "Cuidamos el tapizado y sujetamos los módulos durante el traslado. Avísanos si alguno incorpora un mecanismo móvil o una parte extraíble que haya que tener en cuenta.",
+    "Recogemos la pieza en la dirección que acuerdes con la tienda o el vendedor particular. Revisamos contigo el acceso a tu vivienda para concretar la descarga y el precio."
+  ]
+}

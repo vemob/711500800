@@ -1,0 +1,77 @@
+{
+  "title": "Portes y mudanzas en Santiago de la Ribera",
+  "headline": "Mudanzas junto al Mar Menor",
+  "description": "Desde nuestra base en Santiago de la Ribera llevamos enseres, muebles y cajas entre viviendas del Mar Menor. Consulta fechas con CargaTaxi.",
+  "teaser": "Traslados de temporada junto al paseo de Colón.",
+  "cta": "Prepara tu llegada a La Ribera",
+  "photo": "sofa-apartment",
+  "order": "elsr",
+  "alt": "Edificios junto a la playa en Santiago de la Ribera",
+  "intro": "CargaTaxi en Santiago de la Ribera tiene su base junto al Mar Menor. Cuando vuelves a abrir el apartamento o dejas una vivienda al terminar el verano, llevamos los muebles y las cajas que prefieres no repartir entre varios viajes en coche.",
+  "local": {
+    "heading": "La dirección que se ve desde el paseo",
+    "text": [
+      "Desde el paseo de Colón se reconocen la playa, los embarcaderos y las fachadas que miran al agua. En el barrio de los Pescadores o cerca de la playa de Barnuevo, una foto del balcón puede servir para localizar el edificio. Para una mudanza resulta más útil ver la puerta por la que se entra desde la calle.",
+      "Muchos encargos se preparan a distancia. Si tienes las llaves en otra ciudad, pide a quien atienda la vivienda que te confirme el número del portal, la escalera y la planta. Adjunta el nombre de la calle posterior si allí se encuentra el acceso habitual. *Una ubicación de la entrada* completa muy bien la dirección postal."
+    ]
+  },
+  "example": {
+    "heading": "Abrir el apartamento sin llenar dos coches",
+    "text": [
+      "Piensa en la primera noche de vacaciones. Quieres encontrar la ropa de cama, los utensilios de cocina y la cuna de viaje sin abrir una docena de cajas. Separa lo que vas a necesitar al llegar y marca esos bultos con una cinta de color. Al pedir el transporte, dinos cuáles te interesa tener a mano en destino.",
+      "El resto del equipaje puede agruparse por habitaciones. Si además llevas una butaca de lectura y una mesa plegable, indica cuáles son sus dimensiones cerradas. Para la vuelta tendrás una lista que puedes reutilizar, tachando lo que se queda en el apartamento. Nosotros nos ocupamos de la *carga y descarga* en los puntos que acordemos."
+    ]
+  },
+  "services": {
+    "heading": "Lo que cambia de casa con las estaciones",
+    "cards": [
+      {
+        "id": "boxes",
+        "heading": "Enseres de verano",
+        "text": "Ventiladores en caja, pequeños aparatos y ropa de hogar ocupan volúmenes distintos. Indica cuántos bultos se pueden apilar y cuáles deben ir arriba."
+      },
+      {
+        "id": "furniture",
+        "heading": "Terraza y comedor",
+        "text": "Las sillas encajadas unas en otras ocupan mucho menos. Mide la pila completa y cuenta aparte los respaldos o cojines que lleves en bolsas."
+      },
+      {
+        "id": "move",
+        "heading": "Cambio de residencia",
+        "text": "Al instalarte todo el año quizá quieras traer también el despacho y una cama. Describe cada estancia que vas a trasladar para dimensionar el trabajo."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Cuando una parte del viaje se hace desde el interior",
+    "text": [
+      "Puedes recoger las llaves en @san-javier@ y recibir los muebles en La Ribera. Cuéntanos qué franja tienes para entrar en la vivienda y si otra persona recibirá la carga. Si la hora de entrega de llaves aún es provisional, nos interesa saberlo antes de reservar el transporte.",
+      "La N-332 y la AP-7 comunican esta zona con otras localidades del litoral. Para trasladar enseres entre dos casas familiares, por ejemplo desde @los-alcazares@ o hasta @san-pedro-del-pinatar@, prepara una pequeña lista por domicilio. Si solo se mueve el mobiliario de una habitación, señala expresamente qué piezas se quedan. Así resulta más fácil reconocerlas al abrir la puerta."
+    ]
+  },
+  "sample": "Buenos días, este mes vuelvo al apartamento de Santiago de la Ribera. Quiero llevar ocho cajas, una mesa plegada y una butaca. La entrada está en la calle de atrás del paseo y mi hermana puede abrir por la tarde. ¿Qué fechas podemos valorar?",
+  "faq": [
+    {
+      "question": "¿Puede recibir los enseres quien guarda mis llaves?",
+      "answer": "Podemos coordinarlo contigo. Acuerda antes con esa persona la franja de entrega y confirma que tiene acceso tanto al edificio como a la vivienda."
+    },
+    {
+      "question": "¿Lleváis cajas si ya he trasladado los muebles?",
+      "answer": "Sí. Cuenta las cajas por tamaño y avisa si hay alguna especialmente pesada. Una caja de libros ocupa poco pero requiere un manejo distinto a otra de toallas."
+    },
+    {
+      "question": "¿Tengo que contratar la vuelta al mismo tiempo?",
+      "answer": "Puedes consultar solo la ida. Si prevés regresar con menos cosas, conserva las medidas de los muebles y escríbenos de nuevo cuando sepas qué vas a devolver."
+    }
+  ],
+  "near": [
+    "san-javier",
+    "los-alcazares",
+    "san-pedro-del-pinatar"
+  ],
+  "tips": [
+    "Si organizas la estancia desde otra provincia, habla con nosotros mientras quien tiene las llaves comprueba la entrada. Podemos revisar las dos direcciones en la misma conversación.",
+    "Separamos los enseres más delicados de las piezas voluminosas y aseguramos la carga para el viaje. Indica si algún mueble conserva fundas o protecciones propias.",
+    "Al salir de Santiago de la Ribera conocemos la importancia de coordinar los horarios con las llaves. Acordamos contigo el momento de recogida y la entrega en el apartamento."
+  ]
+}

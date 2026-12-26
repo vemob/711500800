@@ -1,0 +1,130 @@
+---
+import { MapPin, ArrowUpRight, Phone, Package, Boxes, ShoppingBag, Sofa, WashingMachine, Truck, ChevronRight, Plus, MessageCircle, Route, ShieldCheck, MoveRight } from '@lucide/astro';
+import Layout from '../../layouts/Layout.astro';
+import Photo from '../../components/Photo.astro';
+import WhatsApp from '../../components/WhatsApp.astro';
+import Quote from '../../components/Quote.astro';
+import {cities,cityPath} from '../../data/cities';
+import {tel,whatsapp,company} from '../../data/company';
+import localPhotos from '../../data/localPhotos.json';
+import type photos from '../../data/images.json';
+import type Story from '../../data/localidades/san-javier.json';
+import '../../styles/local.css';
+
+export function getStaticPaths(){
+  return cities.map(city=>({params:{slug:city.slug},props:{city}}));
+}
+interface Props {city: typeof cities[number]}
+const {city}=Astro.props;
+const {name,slug}=city;
+const stories=import.meta.glob<typeof Story>('../../data/localidades/*.json',{eager:true,import:'default'});
+const story=(key:string)=>stories['../../data/localidades/'+key+'.json'];
+const data=story(slug);
+const photo=(key:string)=>localPhotos[key as keyof typeof localPhotos];
+const asset=(key:string,w=photo(key).widths.at(-1))=>'/localidades/'+key+'-'+w+'.webp';
+const find=(key:string)=>cities.find(c=>c.slug===key)!;
+const here={name,path:cityPath(slug),title:data.title,description:data.description,image:asset(slug),alt:data.alt};
+const area=city.region==='murcia'?'Región de Murcia':'Provincia de Alicante';
+const icons={move:Truck,furniture:Sofa,shop:ShoppingBag,goods:Boxes,boxes:Package,appliances:WashingMachine};
+const blocks={l:data.local,e:data.example,r:data.routes};
+const label={l:'En la zona',e:'Un caso práctico',r:'Rutas cercanas'};
+const credit=(key:string)=>'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(photo(key).file);
+const phone=tel.slice(4,7)+' '+company.number.match(/.{3}/g)!.join(' ');
+const benefits=[{icon:MessageCircle,title:'Contacto directo'},{icon:ShieldCheck,title:'Carga protegida'},{icon:Truck,title:'De puerta a puerta'}];
+---
+<Layout lang="es" local={here}>
+ <article class="local" id="servicio">
+  <div class="localHero dark">
+   <div class="wrap">
+    <nav class="crumbs" aria-label="Migas de pan"><a href="/">Inicio</a><ChevronRight size={14}/><a href="/#zonas">Zonas de servicio</a><ChevronRight size={14}/><span aria-current="page">{name}</span></nav>
+    <div class="opening">
+     <div>
+      <span class="eyebrow">{area}</span>
+      <h1>CargaTaxi en {name} <span>– {data.headline}</span></h1>
+      <p><strong>CargaTaxi en {name}</strong>{data.intro.slice(('CargaTaxi en '+name).length)}</p>
+      <a class="phone" href={tel}><Phone size={20}/>{phone}</a>
+      <div class="localActions">
+       <a class="btn red" href={tel}>Llamar ahora<ArrowUpRight size={19}/></a>
+       <a class="btn outline" href={whatsapp}><WhatsApp/>Contactar por WhatsApp</a>
+      </div>
+     </div>
+     <figure>
+      <div class="cityScene">
+       <img src={asset(slug)} srcset={photo(slug).widths.map(w=>asset(slug,w)+' '+w+'w').join(', ')}
+        sizes="(min-width: 900px) 44vw, 100vw" alt={data.alt} width={photo(slug).width} height={photo(slug).height} fetchpriority="high"/>
+       <span><MapPin size={19}/>{name}</span>
+      </div>
+      <figcaption><a href={credit(slug)}>{photo(slug).author} · Wikimedia Commons</a> · <a href={photo(slug).terms}>{photo(slug).license}</a> · WebP, encuadre adaptado</figcaption>
+     </figure>
+    </div>
+   </div>
+  </div>
+  {data.order.split('').map((code,index)=>{
+   const key=code as keyof typeof blocks;
+   const block=blocks[key];
+   return <>
+    {code==='s'?
+     <section class="localServices section">
+      <div class="wrap">
+       <span class="eyebrow">Servicios de CargaTaxi</span>
+       <h2>{data.services.heading}</h2>
+       <div class="localGrid">
+        {data.services.cards.map(({id,heading,text})=>{
+         const Icon=icons[id as keyof typeof icons];
+         return <a class="serviceCard" href="#presupuesto" data-service={id}>
+          <div><Icon size={28}/><ArrowUpRight size={20}/></div>
+          <h3>{heading}</h3><p>{text}</p>
+         </a>
+        })}
+       </div>
+      </div>
+     </section>:
+     <section class:list={['wrap','section','story',key,{'reverse':index%2===1}]}>
+      <div>
+       <span class="eyebrow">{label[key]}</span>
+       <h2>{block.heading}</h2>
+       {block.text.map(paragraph=><p>{paragraph.split(/(@[a-z-]+@|\*[^*]+\*)/).map(piece=>
+        piece.startsWith('@')?<a href={cityPath(piece.slice(1,-1))}>{find(piece.slice(1,-1)).name}</a>:
+        piece.startsWith('*')?<strong>{piece.slice(1,-1)}</strong>:piece)}</p>)}
+      </div>
+      {key==='r' ? <aside class="routePanel dark">
+        <Route size={34}/><h3>Desde {name}</h3>
+        {data.near.map(town=><a href={cityPath(town)}><MoveRight size={20}/>{find(town).name}<ArrowUpRight size={18}/></a>)}
+      </aside>:<Photo name={key==='e'?data.photo as keyof typeof photos:data.photo==='hero-van'?'van-mountain':'hero-van'} lang="es"/>}
+     </section>}
+    {index===1 && <section class="localBanner dark">
+      <div class="wrap">
+       <div><span class="eyebrow">CargaTaxi · {name}</span><h2>{data.cta}</h2></div>
+       <div class="localActions"><a class="btn red" href="#presupuesto">Pedir presupuesto<ArrowUpRight size={18}/></a><a href={whatsapp} class="btn outline"><WhatsApp/>WhatsApp</a></div>
+      </div>
+    </section>}
+   </>
+  })}
+  <section class="request section" aria-label="Ventajas de CargaTaxi">
+   <div class="wrap">
+    <h2>Por qué elegir CargaTaxi</h2>
+    <div class="localGrid strengths">{benefits.map(({icon:Icon,title},i)=><div><Icon/><h3>{title}</h3><p>{data.tips[i]}</p></div>)}</div>
+    <div class="sample"><MessageCircle size={26}/><div><h2>Ejemplo de solicitud en {name}</h2><p>{data.sample}</p></div></div>
+   </div>
+  </section>
+  <section class="section wrap questions" id="faq">
+   <div><span class="eyebrow">Antes de contratar</span><h2>Preguntas sobre el transporte en {name}</h2></div>
+   <div>{data.faq.map(({question,answer})=><details><summary>{question}<Plus size={20}/></summary><p>{answer}</p></details>)}</div>
+  </section>
+ </article>
+ <Quote lang="es" origin={name}/>
+ <section class="section dark nearby">
+  <div class="wrap">
+   <span class="eyebrow">Otras localidades</span>
+   <h2>También ofrecemos nuestros servicios en</h2>
+   <div class="localGrid">
+    {data.near.map(key=><a class="place" href={cityPath(key)}>
+     <div><img src={asset(key,440)} srcset={photo(key).widths.slice(0,2).map(w=>asset(key,w)+' '+w+'w').join(', ')} sizes="(min-width: 800px) 32vw, 100vw" width={photo(key).width} height={photo(key).height} loading="lazy" decoding="async" alt={story(key).alt}/></div>
+     <h3>{find(key).name}<ArrowUpRight size={22}/></h3><p>{story(key).teaser}</p>
+    </a>)}
+   </div>
+   <details class="creditsLocal"><summary>Créditos de las fotografías de otras localidades</summary>
+   {data.near.map(key=><div>{find(key).name} · <a href={credit(key)}>{photo(key).author} · Wikimedia Commons</a> · <a href={photo(key).terms}>{photo(key).license}</a> · WebP, encuadre adaptado</div>)}</details>
+  </div>
+ </section>
+</Layout>

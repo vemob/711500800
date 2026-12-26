@@ -69,7 +69,7 @@ export const fr: typeof es = {
   area: 'Zone desservie',
   areaTitle: 'Murcie et Alicante',
   areaText:
-    'Choisissez la commune de départ sur la carte ou dans la liste. Pour un autre trajet, indiquez le départ dans le formulaire.',
+    'Consultez les guides locaux en espagnol. Choisissez le départ sur la carte ou indiquez-le dans le formulaire.',
   map: 'Carte régionale de Murcie et d’Alicante',
   routes: 'Trajets indicatifs, sans suivi en direct',
   pause: 'Suspendre l’animation',

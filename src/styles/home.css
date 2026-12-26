@@ -74,7 +74,7 @@
     background 0.25s;
 }
 .service p,
-li p,
+ol li p,
 .benefit p {
   margin: 0;
   font-size: 1rem;
@@ -96,7 +96,7 @@ li p,
   color: #ff6672;
 }
 .benefit h3,
-li h3 {
+ol li h3 {
   margin-bottom: 8px;
   font-size: 1.22rem;
 }
@@ -105,11 +105,11 @@ ol {
   padding: 0;
   margin-top: 36px;
 }
-li {
+ol li {
   position: relative;
   padding: 0 0 28px 66px;
 }
-li:not(:last-child)::before {
+ol li:not(:last-child)::before {
   content: '';
   position: absolute;
   left: 22px;
@@ -118,7 +118,7 @@ li:not(:last-child)::before {
   width: 1px;
   background: #bcc4cb;
 }
-li span {
+ol li span {
   position: absolute;
   left: 0;
   top: 0;
@@ -270,14 +270,14 @@ blockquote {
     grid-template-columns: repeat(4, 1fr);
     margin-top: 42px;
   }
-  li {
+  ol li {
     padding: 0 24px 0 0;
   }
-  li span {
+  ol li span {
     position: static;
     margin-bottom: 22px;
   }
-  li:not(:last-child)::before {
+  ol li:not(:last-child)::before {
     top: 22px;
     left: 45px;
     width: calc(100% - 45px);

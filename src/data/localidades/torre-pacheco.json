@@ -1,0 +1,77 @@
+{
+  "title": "Transporte de mercancías y portes en Torre-Pacheco",
+  "headline": "De la nave al punto de entrega",
+  "description": "CargaTaxi transporta cajas, mobiliario y material de exposición en Torre-Pacheco, Balsicas y el Campo de Cartagena. Consulta la recogida de tu pedido.",
+  "teaser": "Cargas comerciales y material de exposición en el interior.",
+  "cta": "Describe el material de tu próxima feria",
+  "photo": "van-interior",
+  "order": "rels",
+  "alt": "Molino de viento de Torre-Pacheco al atardecer",
+  "intro": "CargaTaxi en Torre-Pacheco organiza la recogida de mercancías preparadas, mobiliario de oficina y material de exposición. Una lista de bultos y las condiciones de entrada al recinto nos permiten estudiar el viaje desde el almacén hasta el lugar donde vas a trabajar.",
+  "local": {
+    "heading": "Un municipio con varios puntos de partida",
+    "text": [
+      "La silueta del Cabezo Gordo y los molinos de viento forman parte del paisaje de Torre-Pacheco. La actividad comercial se reparte entre el núcleo urbano, pedanías como Balsicas y Dolores de Pacheco y espacios industriales como La Estrella y La Hita. La diferencia entre dos recogidas puede estar en el número de la nave o en la población que figura en el albarán.",
+      "Si el punto está en un camino fuera del casco, envía una ubicación y una referencia que pueda verse desde la carretera. Explica si la furgoneta puede entrar en el recinto y girar dentro. En un polígono, indica la calle interior y la puerta de expediciones, especialmente si varias empresas comparten una misma dirección."
+    ]
+  },
+  "example": {
+    "heading": "Preparar un expositor para IFEPA",
+    "text": [
+      "Una empresa que participa en una feria puede tener el mostrador en su oficina, los catálogos en cajas y los paneles guardados en un almacén. Antes de pedir el porte, reúne el material que saldrá del mismo sitio y separa lo que llegará por otros medios. El objeto que suele condicionar el espacio necesario es el panel más largo.",
+      "Consulta con la organización del recinto qué puerta te corresponde y en qué horario se puede descargar. Si el acceso exige una acreditación, indícalo al hablar con nosotros. *El montaje del puesto y el transporte son tareas distintas*. Podemos concretar hasta dónde llevamos el material y quién estará allí para recibirlo antes de que empiece el montaje."
+    ]
+  },
+  "services": {
+    "heading": "Del almacén al espacio de trabajo",
+    "cards": [
+      {
+        "id": "goods",
+        "heading": "Muestras y catálogos",
+        "text": "Reparte el papel en cajas manejables. El volumen de los catálogos dice poco de su peso, así que facilita una estimación por caja si la tienes."
+      },
+      {
+        "id": "furniture",
+        "heading": "Mostradores desmontados",
+        "text": "Mide el elemento más largo y agrupa los soportes del mismo conjunto. Añade una foto de las superficies que necesitan protección especial durante el trayecto."
+      },
+      {
+        "id": "boxes",
+        "heading": "Material auxiliar",
+        "text": "Enumera por separado las cajas de rótulos, textiles y accesorios. Señala en qué orden vas a necesitarlas al llegar al recinto para poder organizar la descarga."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Enlaces con el Mar Menor y la ciudad portuaria",
+    "text": [
+      "La RM-2 y la RM-19 son dos referencias útiles para situar las conexiones por carretera de esta zona. Para un pedido que llega desde @cartagena@, la persona que vende puede trabajar en la tienda mientras que la mercancía sale de otro punto. Comprueba en qué dirección está físicamente la carga antes de pedir el transporte.",
+      "También puedes necesitar un porte a un comercio de @los-alcazares@ o llevar a @san-javier@ muebles que han quedado disponibles al renovar una oficina. En ambos casos dinos si hay que recogerlos dentro del edificio o si estarán preparados junto a la salida. Podemos valorar desde un único mueble hasta un conjunto de piezas y cajas."
+    ]
+  },
+  "sample": "Vamos a exponer en Torre-Pacheco. El mostrador va en dos piezas, el panel más largo mide dos metros y tenemos ocho cajas de catálogos. La organización nos ha asignado puerta y horario. ¿Podemos consultar también la recogida al acabar?",
+  "faq": [
+    {
+      "question": "¿Podéis recoger el material después de la feria?",
+      "answer": "Podemos estudiar la vuelta si conocemos el horario de desmontaje, el momento en que estará todo embalado y la dirección a la que debe regresar."
+    },
+    {
+      "question": "¿Se admite cualquier mercancía que salga de una nave?",
+      "answer": "Necesitamos conocer el contenido, el peso y cómo está preparada. Si requiere frío, medios de elevación u otras condiciones especiales, consulta la viabilidad antes de contar con el traslado."
+    },
+    {
+      "question": "¿Hace falta facilitar el albarán completo para pedir precio?",
+      "answer": "Para empezar, resume los datos de recogida, las cantidades y las medidas. Evita compartir información comercial o personal que no sea necesaria para valorar el porte."
+    }
+  ],
+  "near": [
+    "cartagena",
+    "los-alcazares",
+    "san-javier"
+  ],
+  "tips": [
+    "Una vez que conozcas el horario de entrada al recinto, consulta el porte directamente con nosotros. Avísanos si la organización modifica el turno asignado a tu empresa.",
+    "Un panel impreso puede dañarse por presión aunque pese poco. Coméntanos el material y cómo está embalado para preparar su posición junto al resto de la carga.",
+    "Acordamos el punto de entrega autorizado con la información que te dé la organización. Indica quién recibirá las piezas si tú estás preparando otra parte del puesto."
+  ]
+}

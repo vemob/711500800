@@ -1,3 +1,2 @@
 User-agent: *
-Allow: /
-Sitemap: https://711500800.es/sitemap.xml
+Disallow: /

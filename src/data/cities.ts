@@ -27,6 +27,9 @@ export const cities = [
   { name: 'Alicante', region: 'alicante', lat: 38.3437, lon: -0.4882, tx: 608, ty: 66 },
 ].map((city) => ({
   ...city,
+  slug: city.name.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replaceAll(' ', '-'),
   x: Math.round(420 + (city.lon + 0.83) * 655),
   y: Math.round(370 + (mercator(37.977) - mercator(city.lat)) * 655),
 }));
+
+export const cityPath = (slug: string) => '/transporte/' + slug + '/';

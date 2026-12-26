@@ -1,0 +1,76 @@
+{
+  "title": "Portes y transporte de muebles en Cabo de Palos",
+  "headline": "Mobiliario para casas y terrazas",
+  "description": "¿Renuevas una terraza en Cabo de Palos? Consulta con CargaTaxi el traslado de mesas, sillas y cajas a viviendas y locales cerca del puerto.",
+  "teaser": "Renovación de terrazas, viviendas y locales cerca del puerto.",
+  "cta": "Vamos a contar las mesas y las sillas",
+  "photo": "furniture-packing",
+  "order": "lesr",
+  "alt": "Faro de Cabo de Palos sobre el promontorio rocoso",
+  "intro": "CargaTaxi en Cabo de Palos traslada el mobiliario que da vida a una terraza, desde una pareja de sillones para el porche hasta un conjunto de mesas para un local junto al puerto. Podemos recogerlo en una tienda o en otro domicilio.",
+  "local": {
+    "heading": "Un puerto, una playa y un faro",
+    "text": [
+      "El puerto pesquero reúne restaurantes, visitantes y actividad náutica. Al otro lado del núcleo urbano, la playa de Levante se extiende hacia La Manga. El faro domina el extremo rocoso del cabo. Quien conoce la zona puede explicar una dirección con cualquiera de esas referencias, pero para descargar una mesa grande importa la calle por la que se entra.",
+      "En el paseo marítimo coinciden horas de comida, paseos y proveedores. Si gestionas un restaurante, pregunta al personal por dónde recibe los pedidos de mayor tamaño. Quizá la entrada habitual de cajas pequeñas tenga un giro que no permita pasar un tablero. Antes de acordar el porte, mide también el recorrido desde la puerta hasta la terraza."
+    ]
+  },
+  "example": {
+    "heading": "Renovar el comedor antes de abrir",
+    "text": [
+      "Vas a recibir seis mesas de exterior con patas centrales. El proveedor te ofrece recogerlas montadas o con los tableros separados. Pide las dimensiones de ambas opciones y consulta qué preparación incluye la compra. Hay bases que pesan bastante más de lo que su tamaño sugiere y tableros que requieren protección en los cantos.",
+      "Reserva dentro del local una zona libre para recibir el material e indica quién puede comprobar el pedido. Si también has comprado sillas, averigua cuántas se pueden apilar sin que los asientos rocen. En *CargaTaxi sujetamos la carga y protegemos el mobiliario* durante el trayecto. Saber de antemano qué acabados llevan las piezas ayuda a preparar el espacio."
+    ]
+  },
+  "services": {
+    "heading": "Qué podemos llevar al cabo",
+    "cards": [
+      {
+        "id": "furniture",
+        "heading": "Mesas con tablero suelto",
+        "text": "Cuenta cada tablero y cada pie. Si hay piezas de piedra, pasa su peso aproximado y una foto para estudiar cómo manipularlas y si el traslado es viable."
+      },
+      {
+        "id": "goods",
+        "heading": "Pedidos para hostelería",
+        "text": "Consulta el transporte de material seco y embalado, como mantelería o cartas impresas. Distingue las cajas que pueden apilarse de aquellas que contienen objetos frágiles."
+      },
+      {
+        "id": "appliances",
+        "heading": "Aparatos para casa",
+        "text": "Una nevera puede tener que atravesar un porche con techo bajo. Además de la medida del aparato, indica la altura libre del paso y si hay escalones."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Desde la RM-12 hasta la puerta del local",
+    "text": [
+      "La carretera de La Manga, la RM-12, permite llegar a Cabo de Palos desde el entorno de @cartagena@. Si haces una compra en la ciudad, pregunta por el punto de retirada antes de organizar el viaje. No siempre coincide con la dirección que aparece en el escaparate o en el justificante de pago.",
+      "A veces el traslado es mucho más corto. Para pasar un juego de terraza desde @la-manga-del-mar-menor@ a una casa junto a Levante necesitamos el kilómetro de origen, el bloque y los datos del patio de destino. Si hay que entrar por un lateral, una foto del paso entre la pared y el jardín puede resolver la duda sobre la mesa más ancha."
+    ]
+  },
+  "sample": "Quiero llevar seis mesas y dieciocho sillas a un local de Cabo de Palos. El proveedor me da los tableros separados. Tengo el peso de las bases y el horario para recibir antes de abrir la terraza. ¿Cómo organizamos el transporte?",
+  "faq": [
+    {
+      "question": "¿Podéis recoger sillas de dos modelos distintos?",
+      "answer": "Sí. Cuenta cada modelo y facilita una foto de las pilas que forma. Si unas llevan brazos y otras no, es probable que ocupen espacios diferentes."
+    },
+    {
+      "question": "¿Qué pasa si llueve el día previsto?",
+      "answer": "Indica si el material estará a cubierto y si existe un acceso protegido. Podemos revisar las condiciones contigo antes de iniciar el desplazamiento."
+    },
+    {
+      "question": "¿Trabajáis también con particulares cerca del faro?",
+      "answer": "Atendemos consultas para viviendas de Cabo de Palos. Pasa el punto exacto y el tipo de carga para acordar cómo llegar y dónde entregar tus muebles."
+    }
+  ],
+  "near": [
+    "cartagena",
+    "la-manga-del-mar-menor"
+  ],
+  "tips": [
+    "Antes de hablar con el proveedor puedes consultarnos las dos opciones de entrega de las mesas. Revisamos contigo qué medidas necesitamos para comparar los conjuntos preparados.",
+    "Las superficies de madera y las bases metálicas viajan con necesidades diferentes. Organizamos la protección y la sujeción teniendo en cuenta qué piezas podrían rozarse en el camino.",
+    "Puedes acordar la recogida en un comercio y la entrega en el punto de acceso a tu terraza. Si compartes el paso con otro local, explícanos la situación."
+  ]
+}

@@ -63,7 +63,7 @@ export const en: typeof es = {
   area: 'Service area',
   areaTitle: 'Murcia and Alicante',
   areaText:
-    'Choose a pickup location on the map or in the list. For other routes, enter the pickup location in the form.',
+    'Open a local transport guide in Spanish. Select your pickup point on the map or enter it in the form.',
   map: 'Regional map of Murcia and Alicante',
   routes: 'Illustrative routes, no live tracking',
   pause: 'Pause animation',

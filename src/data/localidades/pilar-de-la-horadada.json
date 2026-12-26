@@ -1,0 +1,77 @@
+{
+  "title": "Portes en Pilar de la Horadada y Torre de la Horadada",
+  "headline": "De la tienda a la costa",
+  "description": "CargaTaxi recoge camas, mesas y otras compras en Pilar de la Horadada y las entrega en la costa. Consulta tu porte a Torre de la Horadada o Mil Palmeras.",
+  "teaser": "Dormitorios y compras entre el casco urbano y la playa.",
+  "cta": "Consulta las medidas de tu nueva cama",
+  "photo": "hero-van",
+  "order": "ersl",
+  "alt": "Veleros en el puerto deportivo de Torre de la Horadada",
+  "intro": "CargaTaxi en Pilar de la Horadada te ayuda a amueblar una segunda vivienda con compras de proximidad. Recogemos el pedido en el establecimiento y lo llevamos a la dirección acordada, tanto en el casco urbano como en los núcleos de la costa.",
+  "local": {
+    "heading": "El Pilar, la Torre y Mil Palmeras",
+    "text": [
+      "El centro de Pilar de la Horadada se organiza en torno a la plaza de la Iglesia y la calle Mayor. A unos kilómetros, Torre de la Horadada se reconoce por la torre vigía y el puerto deportivo. Las Higuericas y Mil Palmeras son otras referencias habituales cuando se habla de entregas en esta parte de la Costa Blanca.",
+      "Al rellenar una dirección es fácil escribir solo el municipio. Para recibir muebles junto al mar, añade también la zona, el nombre del residencial y la escalera. Dinos si la puerta que da a la calle es la del apartamento o si después hay que cruzar un jardín comunitario. Esa distancia influye al mover una pieza larga."
+    ]
+  },
+  "example": {
+    "heading": "La compra de un dormitorio, pieza por pieza",
+    "text": [
+      "Has elegido una cama con canapé para recibir visitas. Pregunta si la base se entrega entera o dividida, cuántas piezas componen el cabecero y en qué formato viene el colchón. Un colchón enrollado de fábrica ocupa un espacio muy distinto del que ya utilizas en casa. Para el segundo conviene contar con sus medidas extendidas.",
+      "Comprueba el giro del distribuidor a la entrada del dormitorio. Una puerta de ancho suficiente puede quedar justo enfrente de un armario empotrado. Pasa una foto tomada desde el pasillo y señala la distancia entre ambos. *Antes de concretar el porte* podemos revisar contigo qué pieza plantea la mayor dificultad y qué información falta por pedir al vendedor."
+    ]
+  },
+  "services": {
+    "heading": "Compras que puedes incluir en la consulta",
+    "cards": [
+      {
+        "id": "shop",
+        "heading": "Conjuntos de dormitorio",
+        "text": "Incluye las dos mesitas aunque se entreguen en paquetes pequeños. Confirma con la tienda si el cabecero llega con el resto o tiene otra fecha de retirada."
+      },
+      {
+        "id": "furniture",
+        "heading": "Muebles que ya tienes",
+        "text": "Una cómoda familiar puede completar el dormitorio nuevo. Si sale de otra vivienda, explica dónde está y quién puede abrir para la recogida."
+      },
+      {
+        "id": "boxes",
+        "heading": "Textiles y complementos",
+        "text": "Agrupa por habitación la ropa de cama, las almohadas y las cortinas. Identifica los bultos más blandos para evitar que queden debajo de objetos pesados."
+      }
+    ]
+  },
+  "routes": {
+    "heading": "Entre Alicante y la Región de Murcia",
+    "text": [
+      "La N-332 y la AP-7 articulan los desplazamientos por esta zona limítrofe. Si compras el conjunto en @san-pedro-del-pinatar@ y lo recibes en Torre de la Horadada, puedes pedir el traslado completo en una misma consulta. Indica qué documentación pide la tienda para entregar la compra a quien vaya a recogerla.",
+      "En sentido norte, una tienda de @torrevieja@ puede preparar el pedido en un almacén distinto. Confirma el punto exacto y la hora límite de salida. Si piensas añadir un cabecero procedente de @orihuela@, describe esa recogida por separado. De ese modo podemos valorar si encaja en el recorrido y cómo afectaría al presupuesto."
+    ]
+  },
+  "sample": "He comprado una cama en Pilar de la Horadada y necesito llevarla a Mil Palmeras. Son dos bases, un colchón enrollado y un cabecero de una pieza. El piso tiene ascensor y se entra por un jardín. ¿Podéis valorar la entrega?",
+  "faq": [
+    {
+      "question": "¿Tengo que medir el colchón si viene enrollado?",
+      "answer": "Envía la medida del paquete tal y como lo entrega el comercio. Anota también si el fabricante indica precauciones para mantener el embalaje hasta llegar a la vivienda."
+    },
+    {
+      "question": "¿Lleváis el dormitorio si todavía falta una mesita?",
+      "answer": "Podemos valorar la recogida de lo disponible. Pregunta al vendedor cuándo llegará la pieza pendiente para decidir si te interesa esperar o consultar dos portes."
+    },
+    {
+      "question": "¿Puedo cambiar la dirección del presupuesto a la Torre?",
+      "answer": "Indícalo antes de confirmar el servicio. Revisaremos la nueva ruta, la planta y las condiciones de entrada para actualizar la propuesta si hace falta."
+    }
+  ],
+  "near": [
+    "san-pedro-del-pinatar",
+    "torrevieja",
+    "orihuela"
+  ],
+  "tips": [
+    "Si te quedan dudas sobre la ficha del canapé, mándanos la información del vendedor. Podemos indicar qué dimensiones faltan para valorar el paso por la escalera.",
+    "El cabecero tapizado y los tableros rígidos requieren cuidados distintos. Organizamos las piezas dentro de la furgoneta para proteger las superficies y mantener estable el conjunto.",
+    "Cuéntanos en qué planta está el dormitorio y por dónde se entra al residencial. Podemos incluir la carga en tienda y la descarga en el domicilio acordado."
+  ]
+}
