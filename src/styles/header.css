@@ -147,9 +147,11 @@ header {
   inset: auto 0 0;
   background: white;
   display: grid;
-  grid-template-columns: 1fr 1.15fr 1fr;
-  padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
-  box-shadow: 0 -4px 20px #19212c15;
+  grid-template-columns: 1.1fr 1fr 1fr;
+  gap: 4px;
+  height: var(--dock);
+  padding: 8px max(8px, env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+  box-shadow: 0 -1px 0 #19212c0f, 0 -4px 16px #19212c10;
 }
 .quick a {
   display: flex;
@@ -157,8 +159,8 @@ header {
   justify-content: center;
   flex-direction: column;
   gap: 3px;
-  height: 60px;
-  font-size: clamp(0.69rem, 3vw, 0.84rem);
+  font-size: clamp(0.75rem, 3.2vw, 0.84rem);
+  line-height: 1.25;
   font-weight: 800;
   border-radius: 10px;
 }
@@ -166,8 +168,11 @@ header {
   width: 21px;
   height: 21px;
 }
-.quick a:last-child svg {
-  color: #14794d;
+.quick .chat svg {
+  color: #12854f;
+}
+.quick a:not(.red):active {
+  background: var(--paper);
 }
 .progress {
   position: fixed;
@@ -275,40 +280,7 @@ footer a:hover {
   }
 }
 
-/* Keep the Netlify Free badge and the quick actions separately tappable. */
-@media (max-width: 599px) {
-  :root:has(#nl-badge-frame) {
-    --dock: calc(116px + env(safe-area-inset-bottom));
-  }
-  body:has(#nl-badge-frame) .quick {
-    grid-template-columns: 1fr 1fr;
-    grid-template-areas: 'quote chat' 'call call';
-    grid-template-rows: 46px 58px;
-  }
-  body:has(#nl-badge-frame) .quick a {
-    flex-direction: row;
-    gap: 7px;
-    font-size: clamp(0.78rem, 3.45vw, 0.94rem);
-    height: 100%;
-  }
-  body:has(#nl-badge-frame) .quick a:first-child {
-    grid-area: call;
-    margin-right: 202px;
-  }
-  body:has(#nl-badge-frame) .quick a.red {
-    grid-area: quote;
-  }
-  body:has(#nl-badge-frame) .quick a:last-child {
-    grid-area: chat;
-  }
-}
-@media (min-width: 600px) and (max-width: 899px) {
-  body:has(#nl-badge-frame) .quick {
-    padding-right: 216px;
-  }
-}
-@media (min-width: 900px) {
-  body:has(#nl-badge-frame) footer .bottom {
-    padding-right: 212px;
-  }
+/* A clipped frame left uninitialized by CSP must not take keyboard focus. */
+#nl-badge-frame:not([data-nl-ready]) {
+  visibility: hidden;
 }
